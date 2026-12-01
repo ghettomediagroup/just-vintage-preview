@@ -1,0 +1,31 @@
+// Just Vintage, Not Forgotten: one Worker serves the built site (dist/) and the store API (/api/*).
+// API contract: docs/COMMERCE-API.md. Secrets (ADMIN_PASSWORD, SESSION_SECRET, STRIPE_SECRET_KEY,
+// RESEND_KEY, OWNER_EMAIL, EMAIL_FROM) are set with `wrangler secret put`, or in .dev.vars locally.
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "just-vintage",
+  "main": "worker/index.ts",
+  "compatibility_date": "2026-11-30",
+  "account_id": "1e64dde81e8ac8aadc4ae4b638a3b2a8",
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application",
+    "run_worker_first": ["/api/*"]
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "just-vintage",
+      // Placeholder: replaced with the real id when the database is created at deploy.
+      "database_id": "ca0f4567-02b8-4619-9b30-386703cf0ef3"
+    }
+  ],
+  "vars": {
+    "APP_URL": "https://just-vintage.ghettomediagroup.workers.dev",
+    "ALLOWED_ORIGINS": "https://ghettomediagroup.github.io,https://just-vintage.ghettomediagroup.workers.dev,http://localhost:5173,http://localhost:4317"
+  },
+  "observability": {
+    "enabled": true
+  }
+}

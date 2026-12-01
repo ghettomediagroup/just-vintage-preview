@@ -5,10 +5,11 @@
 import { useEffect, useId, useMemo, useRef, useState, type CSSProperties } from 'react';
 import { Link } from 'react-router';
 import { getCollection, getGarment, getPerson, getQuote, getQuoteTypeLabel, isQuoteCompatible } from '../../data/catalog';
+import { addToCart } from '../../lib/cart';
 import { buildDesignPath } from '../../lib/designUrl';
 import { resolveDesign } from '../../lib/resolveDesign';
 import { deleteSavedDesign, isStorageAvailable, restoreSavedDesign, useSavedDesigns } from '../../lib/storage';
-import { attributionFor, buildDesignShareUrl, buildDesignSummary } from '../../lib/summary';
+import { attributionFor, buildDesignShareUrl, buildDesignSummary, completeSelection } from '../../lib/summary';
 import { ShirtPreview } from '../../preview';
 import type { ResolvedDesign, SavedDesign } from '../../types/catalog';
 import { copyText } from './clipboard';
@@ -50,6 +51,8 @@ interface Deleted {
 interface Status {
   id: number;
   text: string;
+  /** Show a link to the cart next to the message. */
+  cartLink?: boolean;
 }
 
 export function SavedPage() {
@@ -62,9 +65,20 @@ export function SavedPage() {
   const undoRef = useRef<HTMLButtonElement>(null);
   const focusAfterUndo = useRef<string | null>(null);
 
-  const announce = (text: string) => {
+  const announce = (text: string, cartLink = false) => {
     counter.current += 1;
-    setStatus({ id: counter.current, text });
+    setStatus({ id: counter.current, text, cartLink });
+  };
+
+  const onAddToCart = (design: SavedDesign, resolved: ResolvedDesign) => {
+    const selection = completeSelection(resolved);
+    if (!selection) return;
+    const result = addToCart(selection);
+    if (!result.ok) {
+      announce(result.reason);
+      return;
+    }
+    announce(`Added ${designName(design)} to your cart.`, true);
   };
 
   useEffect(() => {
@@ -129,6 +143,11 @@ export function SavedPage() {
         <p className="sv-toast__text" role="status" aria-live="polite" aria-atomic="true" data-testid="saved-status">
           {status ? <span key={status.id}>{status.text}</span> : null}
         </p>
+        {status?.cartLink ? (
+          <Link className="btn btn-secondary btn-small sv-toast__cart" to="/cart">
+            View cart
+          </Link>
+        ) : null}
         {deleted ? (
           <button type="button" className="btn btn-secondary sv-toast__undo" ref={undoRef} onClick={onUndo}>
             Undo delete
@@ -167,6 +186,7 @@ export function SavedPage() {
                 fallbackText={fallback?.id === design.id ? fallback.text : undefined}
                 onCopy={onCopy}
                 onDelete={onDelete}
+                onAddToCart={onAddToCart}
                 onCloseFallback={() => setFallback(null)}
               />
             ))}
@@ -183,10 +203,11 @@ interface SavedItemProps {
   fallbackText?: string;
   onCopy: (saved: SavedDesign, resolved: ResolvedDesign) => void;
   onDelete: (saved: SavedDesign) => void;
+  onAddToCart: (saved: SavedDesign, resolved: ResolvedDesign) => void;
   onCloseFallback: () => void;
 }
 
-function SavedItem({ uid, saved, fallbackText, onCopy, onDelete, onCloseFallback }: SavedItemProps) {
+function SavedItem({ uid, saved, fallbackText, onCopy, onDelete, onAddToCart, onCloseFallback }: SavedItemProps) {
   const problem = savedDesignProblem(saved);
   const resolved = useMemo(() => (problem === 'person' ? null : resolveDesign(saved)), [problem, saved]);
   const headingId = `${uid}-saved-${saved.id}`;
@@ -310,7 +331,21 @@ function SavedItem({ uid, saved, fallbackText, onCopy, onDelete, onCloseFallback
         ) : null}
 
         <div className="sv-item__actions">
-          <Link className="btn btn-primary" to={openPath} data-testid={`saved-open-${saved.id}`}>
+          {quote && size ? (
+            <button
+              type="button"
+              className="btn btn-primary"
+              data-testid={`saved-add-${saved.id}`}
+              onClick={() => onAddToCart(saved, resolved)}
+            >
+              Add to cart<span className="visually-hidden">: {person.displayName} design</span>
+            </button>
+          ) : null}
+          <Link
+            className={`btn ${quote && size ? 'btn-secondary' : 'btn-primary'}`}
+            to={openPath}
+            data-testid={`saved-open-${saved.id}`}
+          >
             Open <span className="visually-hidden">{person.displayName} design</span>
           </Link>
           {quote ? (

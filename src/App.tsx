@@ -68,10 +68,58 @@ export const routes: RouteObject[] = [
             handle: handle('Saved designs'),
           },
           { path: 'about', element: <AboutPage />, handle: handle('About') },
+          {
+            path: 'cart',
+            lazy: async () => ({ Component: (await import('./features/shop/CartPage')).CartPage }),
+            handle: handle('Your cart'),
+          },
+          {
+            path: 'ordered',
+            lazy: async () => ({ Component: (await import('./features/shop/OrderedPage')).OrderedPage }),
+            handle: handle('Order confirmation'),
+          },
+          {
+            path: 'orders',
+            lazy: async () => ({ Component: (await import('./features/shop/TrackOrderPage')).TrackOrderPage }),
+            handle: handle('Track your order'),
+          },
+          {
+            path: 'orders/:orderId',
+            lazy: async () => ({ Component: (await import('./features/shop/OrderPage')).OrderPage }),
+            handle: handle((params) => `Order ${params.orderId ?? ''}`.trim()),
+          },
+          {
+            path: 'size-guide',
+            lazy: async () => ({ Component: (await import('./features/shop/policies/SizeGuidePage')).SizeGuidePage }),
+            handle: handle('Size guide'),
+          },
+          {
+            path: 'shipping-returns',
+            lazy: async () => ({ Component: (await import('./features/shop/policies/ShippingReturnsPage')).ShippingReturnsPage }),
+            handle: handle('Shipping and returns'),
+          },
+          {
+            path: 'privacy',
+            lazy: async () => ({ Component: (await import('./features/shop/policies/PrivacyPage')).PrivacyPage }),
+            handle: handle('Privacy'),
+          },
+          {
+            path: 'terms',
+            lazy: async () => ({ Component: (await import('./features/shop/policies/TermsPage')).TermsPage }),
+            handle: handle('Terms of sale'),
+          },
           { path: '*', element: <NotFoundPage />, handle: handle('Page not found') },
         ],
       },
     ],
+  },
+  {
+    // The store admin has its own layout (no storefront header or footer) and loads on demand.
+    path: '/admin/*',
+    lazy: async () => ({ Component: (await import('./features/admin/AdminApp')).AdminApp }),
+    errorElement: <ErrorPage standalone />,
+    hydrateFallbackElement: <PageLoading />,
+    handle: handle('Store admin'),
   },
 ];
 

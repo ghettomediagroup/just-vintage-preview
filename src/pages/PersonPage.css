@@ -306,6 +306,31 @@
   font-size: 0.9rem;
   color: var(--color-ink-muted);
 }
+/* Price line above "Customize this shirt" (shop agent). */
+.person-hero__price {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 var(--space-2);
+  margin: 0 0 var(--space-3);
+}
+.person-hero__price-from {
+  font: 700 0.75rem/1.3 var(--font-sans);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-ink-muted);
+}
+.person-hero__price-amount {
+  font: 700 1.7rem/1.1 var(--font-serif);
+  font-variant-numeric: tabular-nums;
+}
+.person-hero__price[aria-busy='true'] .person-hero__price-amount {
+  opacity: 0.55;
+}
+.person-hero__price-note {
+  font-size: 0.92rem;
+  color: var(--color-ink-muted);
+}
 
 @media (min-width: 60em) {
   .person-hero {

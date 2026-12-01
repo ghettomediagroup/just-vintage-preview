@@ -8,3 +8,7 @@ playwright-report
 # Full-resolution portrait originals and cutouts (about 230 MB). Kept on the build machine;
 # research/portraits/<id>.json records where each original came from.
 assets-src/
+
+# Local Worker secrets and state
+.dev.vars
+.wrangler/

@@ -15,7 +15,10 @@
     "catalog": "node scripts/build-catalog.mjs",
     "images": "node scripts/build-images.mjs",
     "portraits": "node scripts/process-portraits.mjs",
-    "build:pages": "node scripts/build-pages.mjs"
+    "build:pages": "node scripts/build-pages.mjs",
+    "dev:api": "wrangler dev --local --port 8787 --persist-to .wrangler/state",
+    "db:local": "wrangler d1 execute just-vintage --local --persist-to .wrangler/state --file db/schema.sql",
+    "test:api": "node --test --test-concurrency=1 tests/api/*.test.ts"
   },
   "dependencies": {
     "@fontsource-variable/libre-franklin": "^5.3.0",
@@ -26,6 +29,7 @@
   },
   "devDependencies": {
     "@axe-core/playwright": "^4.14.1",
+    "@cloudflare/workers-types": "^5.20261129.1",
     "@playwright/test": "^1.65.1",
     "@testing-library/dom": "^10.4.2",
     "@testing-library/jest-dom": "^8.0.0",
@@ -39,7 +43,8 @@
     "sharp": "^0.35.6",
     "typescript": "^7.0.2",
     "vite": "^8.4.0",
-    "vitest": "^5.1.2"
+    "vitest": "^5.1.2",
+    "wrangler": "^4.170.0"
   },
   "engines": {
     "node": ">=22.22.0"

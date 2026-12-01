@@ -175,15 +175,16 @@ export function AboutPage() {
           <section id="checkout" className="about-section" aria-labelledby="checkout-title">
             <h2 id="checkout-title">Checkout and production</h2>
             <p>
-              Online checkout is not open yet. Pricing, ordering and production details will follow. Until then you can
-              design shirts and save them in this browser. Saved designs stay on this device and are not sent anywhere.
+              Every shirt is printed to order after you check out. Add your designs to the cart, check out, and follow
+              your order from printing to delivery on its order page. Saved designs and your cart stay in this browser
+              until you place an order.
             </p>
             <div className="button-row">
               <Link to="/design" className="btn btn-primary">
                 Design your shirt
               </Link>
-              <Link to="/saved" className="btn btn-secondary">
-                See saved designs
+              <Link to="/shipping-returns" className="btn btn-secondary">
+                Shipping and returns
               </Link>
             </div>
           </section>

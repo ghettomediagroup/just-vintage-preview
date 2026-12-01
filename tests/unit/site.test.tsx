@@ -165,7 +165,7 @@ describe('layout', () => {
     }
     expect(screen.getByRole('link', { name: 'Saved, 0 designs' })).toHaveAttribute('href', '/saved');
     const footer = screen.getByRole('contentinfo');
-    expect(within(footer).getByText(/online checkout is not open yet/i)).toBeInTheDocument();
+    expect(within(footer).getByText(/every shirt is printed to order/i)).toBeInTheDocument();
     expect(within(footer).getByText(/stay in this browser on this device/i)).toBeInTheDocument();
   });
 

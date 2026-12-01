@@ -42,7 +42,7 @@
 
 .site-footer__nav {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr));
   gap: var(--space-5);
 }
 
@@ -89,7 +89,33 @@
 
 @media (min-width: 52em) {
   .site-footer__inner {
-    grid-template-columns: minmax(0, 1.2fr) minmax(0, 1.4fr) minmax(0, 1fr);
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
     align-items: start;
+  }
+  .site-footer__nav {
+    grid-column: 1 / -1;
+    grid-row: 2;
+  }
+}
+
+/* Wide screens: the brand and the ordering note on the left, the three link groups on the right. */
+@media (min-width: 72em) {
+  .site-footer__inner {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.9fr);
+    grid-template-rows: auto 1fr;
+    column-gap: var(--space-8);
+  }
+  .site-footer__brand {
+    grid-column: 1;
+    grid-row: 1;
+  }
+  .site-footer__note {
+    grid-column: 1;
+    grid-row: 2;
+  }
+  .site-footer__nav {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }

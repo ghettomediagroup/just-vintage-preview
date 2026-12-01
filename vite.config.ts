@@ -5,7 +5,11 @@ export default defineConfig({
   // Set VITE_BASE=/repo-name/ when hosting from a subfolder (GitHub Pages). Defaults to the root.
   base: process.env.VITE_BASE || '/',
   plugins: [react()],
-  server: { port: 5173 },
+  server: {
+    port: 5173,
+    // In development, /api goes to a local Worker (npx wrangler dev). Override with VITE_DEV_API.
+    proxy: { '/api': { target: process.env.VITE_DEV_API || 'http://localhost:8787', changeOrigin: false } },
+  },
   preview: { port: 4317 },
   build: {
     rolldownOptions: {

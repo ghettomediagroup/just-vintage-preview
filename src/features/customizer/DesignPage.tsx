@@ -9,7 +9,8 @@
  * "Full preview" opens the whole panel (description and style reference included).
  */
 import { useCallback, useEffect, useId, useLayoutEffect, useRef, useState, type RefObject } from 'react';
-import { Link } from 'react-router';
+import { Link, useLocation } from 'react-router';
+import { addToCart, removeFromCart, restoreCartLine, useCart } from '../../lib/cart';
 import { PreviewPanel } from '../../preview';
 import { DEFAULT_FILTERS, type PersonFilters } from '../../lib/search';
 import {
@@ -57,6 +58,14 @@ interface StatusMessage {
   /** Show a link to the saved designs page next to the message. */
   savedLink?: boolean;
 }
+
+interface CartMessage {
+  id: number;
+  text: string;
+}
+
+/** How long the Add to cart button shows its check mark after adding. */
+const ADDED_MS = 2400;
 
 function prefersReducedMotion(): boolean {
   return typeof window.matchMedia === 'function' && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -162,6 +171,17 @@ export function DesignPage() {
   const [step, setStep] = useState<StepId>(() => initialStep(selection));
   const [filters, setFilters] = useState<PersonFilters>(DEFAULT_FILTERS);
   const [message, setMessage] = useState<StatusMessage | null>(null);
+  const [cartMessage, setCartMessage] = useState<CartMessage | null>(null);
+  const [justAdded, setJustAdded] = useState(false);
+  const cart = useCart();
+  const cartCount = cart.reduce((n, l) => n + l.qty, 0);
+  const location = useLocation();
+  /** Opened from "Edit design" in the cart: Add to cart then updates that cart line instead of adding another. */
+  const [editLineId, setEditLineId] = useState<string | null>(() => {
+    const id = (location.state as { cartLineId?: unknown } | null)?.cartLineId;
+    return typeof id === 'string' ? id : null;
+  });
+  const editingLine = editLineId ? cart.find((l) => l.id === editLineId) : undefined;
   /** Phones and tablets: the whole preview panel instead of the compact pinned one. */
   const [expanded, setExpanded] = useState(false);
   const messageCounter = useRef(0);
@@ -189,8 +209,21 @@ export function DesignPage() {
 
   const announce = useCallback((text: string, savedLink = false) => {
     messageCounter.current += 1;
+    setCartMessage(null);
     setMessage({ id: messageCounter.current, text, savedLink });
   }, []);
+
+  const announceCart = useCallback((text: string) => {
+    messageCounter.current += 1;
+    setMessage(null);
+    setCartMessage({ id: messageCounter.current, text });
+  }, []);
+
+  useEffect(() => {
+    if (!justAdded) return;
+    const timer = window.setTimeout(() => setJustAdded(false), ADDED_MS);
+    return () => window.clearTimeout(timer);
+  }, [justAdded]);
 
   useEffect(() => {
     if (!focusPending.current) return;
@@ -248,6 +281,7 @@ export function DesignPage() {
   const goTo = (target: StepId) => {
     if (!canOpenStep(target, status)) return;
     setMessage(null);
+    setCartMessage(null);
     setExpanded(false);
     setStep(target);
     requestHeadingFocus();
@@ -275,6 +309,8 @@ export function DesignPage() {
   const { selectPerson: choosePerson, selectQuote: chooseQuote, selectGarment: chooseGarment, selectSize: chooseSize } = state;
   const beforeChoice = useCallback((testId: string) => {
     setMessage(null);
+    setCartMessage(null);
+    setJustAdded(false);
     const option = document.querySelector(`[data-testid="${testId}"]`);
     anchorRef.current = option ? { el: option, top: option.getBoundingClientRect().top, reveal: true, at: Date.now() } : null;
     if (expandedRef.current) setExpanded(false);
@@ -322,6 +358,44 @@ export function DesignPage() {
     }
   };
 
+  /**
+   * Adds the finished design to the cart (the same design and size again raises its quantity).
+   * Opened from the cart's "Edit design", it replaces that cart line, keeping its quantity.
+   */
+  const addDesignToCart = () => {
+    if (!complete) {
+      announce(getStepHint('customize', selection) ?? 'Finish your design to add it to your cart.');
+      return;
+    }
+    if (editingLine) {
+      const unchanged =
+        editingLine.personId === complete.personId &&
+        editingLine.quoteId === complete.quoteId &&
+        editingLine.garmentId === complete.garmentId &&
+        editingLine.size === complete.size;
+      if (!unchanged) {
+        const old = removeFromCart(editingLine.id);
+        const result = addToCart(complete, editingLine.qty);
+        if (!result.ok) {
+          if (old) restoreCartLine(old);
+          announce(result.reason);
+          return;
+        }
+        setEditLineId(result.line.id);
+      }
+      setJustAdded(true);
+      announceCart('Cart updated');
+      return;
+    }
+    const result = addToCart(complete);
+    if (!result.ok) {
+      announce(result.reason);
+      return;
+    }
+    setJustAdded(true);
+    announceCart('Added to cart');
+  };
+
   /** "Save as a new design instead" disappears once used, so focus moves to the save button (now "Update design"). */
   const saveAsNew = () => {
     save(true);
@@ -351,6 +425,7 @@ export function DesignPage() {
 
   const startNewDesign = () => {
     state.startOver();
+    setEditLineId(null);
     setFilters(DEFAULT_FILTERS);
     setExpanded(false);
     announce('Started a new design');
@@ -382,7 +457,7 @@ export function DesignPage() {
         : currentStep === 'customize' && complete
           ? state.savedId && !state.hasUnsavedChanges
             ? 'All changes saved on this device.'
-            : 'Ready to save.'
+            : 'Ready to save or add to your cart.'
           : '';
 
   const layoutClass = [
@@ -503,14 +578,27 @@ export function DesignPage() {
                   View saved designs
                 </Link>
               ) : null}
-              {!message ? (
+              <p className="cz-status cz-status--cart" data-testid="cart-status" role="status" aria-live="polite" aria-atomic="true">
+                {cartMessage ? (
+                  <span key={cartMessage.id} className="cz-status__cart">
+                    <CheckGlyph />
+                    {cartMessage.text}
+                  </span>
+                ) : null}
+              </p>
+              {cartMessage ? (
+                <Link className="cz-actionbar__link" to="/cart" data-testid="view-cart">
+                  View cart ({cartCount})
+                </Link>
+              ) : null}
+              {!message && !cartMessage ? (
                 <p className={`cz-actionbar__hint${hint ? ' is-needed' : ''}`} id={hintId}>
                   {hint ?? selectionNote}
                 </p>
               ) : null}
             </div>
           </div>
-          <div className="cz-actionbar__buttons">
+          <div className={`cz-actionbar__buttons${currentStep === 'customize' ? ' cz-actionbar__buttons--cart' : ''}`}>
             {stepIndex > 0 ? (
               <button type="button" className="btn btn-quiet cz-actionbar__back" onClick={goBack}>
                 <span aria-hidden="true">←</span>
@@ -534,22 +622,55 @@ export function DesignPage() {
                 <span aria-hidden="true">→</span>
               </button>
             ) : (
-              <button
-                type="button"
-                ref={saveButtonRef}
-                className={`btn ${state.savedId && !state.hasUnsavedChanges ? 'btn-secondary' : 'btn-primary'} cz-actionbar__next`}
-                data-testid="save-design"
-                aria-disabled={complete ? undefined : true}
-                aria-describedby={!complete && !message ? hintId : undefined}
-                onClick={() => save()}
-              >
-                {saveLabel}
-              </button>
+              <div className="cz-actionbar__pair">
+                <button
+                  type="button"
+                  ref={saveButtonRef}
+                  className={`btn ${state.savedId && !state.hasUnsavedChanges ? 'btn-quiet' : 'btn-secondary'} cz-actionbar__save`}
+                  data-testid="save-design"
+                  aria-disabled={complete ? undefined : true}
+                  aria-describedby={!complete && !message && !cartMessage ? hintId : undefined}
+                  onClick={() => save()}
+                >
+                  <span>
+                    {saveLabel.split(' ')[0]}{' '}
+                    <span className="cz-actionbar__save-noun">{saveLabel.split(' ').slice(1).join(' ')}</span>
+                  </span>
+                </button>
+                <button
+                  type="button"
+                  className={`btn btn-primary cz-actionbar__cart${justAdded ? ' is-added' : ''}`}
+                  data-testid="add-to-cart"
+                  aria-disabled={complete ? undefined : true}
+                  aria-describedby={!complete && !message && !cartMessage ? hintId : undefined}
+                  onClick={addDesignToCart}
+                >
+                  {justAdded ? <CheckGlyph /> : <CartGlyph />}
+                  <span>{editingLine ? 'Update cart' : 'Add to cart'}</span>
+                </button>
+              </div>
             )}
           </div>
         </div>
       </div>
     </div>
+  );
+}
+
+function CartGlyph() {
+  return (
+    <svg className="cz-btn-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" focusable="false">
+      <path d="M5 8h14l-1 12a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1L5 8z" />
+      <path d="M9 10V7a3 3 0 0 1 6 0v3" />
+    </svg>
+  );
+}
+
+function CheckGlyph() {
+  return (
+    <svg className="cz-btn-icon cz-btn-icon--check" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" focusable="false">
+      <path d="M5 12.5l4.5 4.5L19 7.5" />
+    </svg>
   );
 }
 

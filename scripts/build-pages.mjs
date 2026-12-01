@@ -27,7 +27,13 @@ const outDir = path.join(root, 'dist-pages');
 execFileSync('npx', ['vite', 'build', '--outDir', outDir, '--emptyOutDir'], {
   cwd: root,
   stdio: 'inherit',
-  env: { ...process.env, VITE_BASE: `/${repo}/`, VITE_SITE_URL: `https://${owner}.github.io/${repo}` },
+  env: {
+    ...process.env,
+    VITE_BASE: `/${repo}/`,
+    VITE_SITE_URL: `https://${owner}.github.io/${repo}`,
+    // The cart, checkout and order pages on this static copy talk to the store Worker.
+    VITE_API_BASE: process.env.VITE_API_BASE || 'https://just-vintage.ghettomediagroup.workers.dev',
+  },
 });
 
 const indexHtml = fs.readFileSync(path.join(outDir, 'index.html'), 'utf8');
@@ -37,7 +43,7 @@ fs.writeFileSync(path.join(outDir, '404.html'), indexHtml);
 // Writing one copy of the app shell per known route means shared links such as
 // /design?person=... and /people/<id> return 200, so link previews work.
 const people = JSON.parse(fs.readFileSync(path.join(root, 'src/data/catalog/people.json'), 'utf8'));
-const routes = ['design', 'saved', 'about', 'collections/black-history', 'collections/divine-nine', ...people.map((p) => `people/${p.id}`)];
+const routes = ['design', 'saved', 'about', 'collections/black-history', 'collections/divine-nine', 'cart', 'ordered', 'orders', 'size-guide', 'shipping-returns', 'privacy', 'terms', 'admin', ...people.map((p) => `people/${p.id}`)];
 for (const route of routes) {
   const file = path.join(outDir, `${route}.html`);
   fs.mkdirSync(path.dirname(file), { recursive: true });

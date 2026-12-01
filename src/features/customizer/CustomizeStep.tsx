@@ -1,7 +1,10 @@
 import { useId, type CSSProperties, type ReactNode } from 'react';
+import { Link } from 'react-router';
 import { getCollection, getGarmentsForCollection, sizes } from '../../data/catalog';
+import { useStoreConfig } from '../shop/useStoreConfig';
 import { formatRatio } from '../../lib/contrast';
 import { MIN_INK_CONTRAST, pickInk } from '../../lib/ink';
+import { formatMoney, fromPriceCents, unitPriceCents } from '../../lib/pricing';
 import type { ResolvedDesign, SizeId } from '../../types/catalog';
 import { StepHeader } from './StepHeader';
 
@@ -23,6 +26,8 @@ export function CustomizeStep({ headingId, design, onSelectGarment, onSelectSize
   const collectionName = getCollection(person.collection).name;
   const sizeHintId = `${uid}-size-hint`;
   const inkId = `${uid}-ink`;
+  const { pricing, loading: pricesLoading } = useStoreConfig();
+  const threshold = pricing.freeShippingThresholdCents;
 
   return (
     <section className="cz-step" data-testid="step-customize" aria-labelledby={headingId}>
@@ -103,6 +108,7 @@ export function CustomizeStep({ headingId, design, onSelectGarment, onSelectSize
         <div className="cz-sizes">
           {sizes.map((option) => {
             const inputId = `${uid}-size-${option.id}`;
+            const extra = pricing.sizeUpchargeCents[option.id] ?? 0;
             return (
               <div key={option.id} className="cz-size" data-testid={`size-option-${option.id}`}>
                 <input
@@ -119,12 +125,36 @@ export function CustomizeStep({ headingId, design, onSelectGarment, onSelectSize
                   <span className="cz-size__id">{option.id}</span>
                   <span className="visually-hidden">,</span>{' '}
                   <span className="cz-size__name">{option.label}</span>
+                  {extra > 0 ? (
+                    <span className="cz-size__extra" data-testid={`size-upcharge-${option.id}`}>
+                      <span aria-hidden="true">+{formatMoney(extra)}</span>
+                      <span className="visually-hidden">, {formatMoney(extra)} more</span>
+                    </span>
+                  ) : null}
                 </label>
               </div>
             );
           })}
         </div>
+        <p className="cz-size-foot">
+          <Link to="/size-guide" className="cz-size-foot__link" data-testid="size-guide-link">
+            Size guide
+          </Link>
+          <span className="cz-size-foot__text">Chest width and body length for each size.</span>
+        </p>
       </fieldset>
+
+      <div className="cz-price" data-testid="unit-price" aria-busy={pricesLoading || undefined}>
+        <p className="cz-price__line">
+          <span className="cz-price__label">{size ? 'Price' : 'From'}</span>{' '}
+          <strong className="cz-price__amount">{formatMoney(size ? unitPriceCents(size, pricing) : fromPriceCents(pricing))}</strong>{' '}
+          <span className="cz-price__per">{size ? `per shirt in ${size}` : 'per shirt'}</span>
+        </p>
+        <p className="cz-price__note">
+          {pricing.productionTimeText}
+          {threshold !== null ? ` Free shipping on orders of ${formatMoney(threshold)} or more.` : ''}
+        </p>
+      </div>
 
       {children}
     </section>

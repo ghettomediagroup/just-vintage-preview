@@ -26,7 +26,9 @@ import {
   getQuoteOptions,
   getQuoteTypeLabel,
 } from '../data/catalog';
+import { useStoreConfig } from '../features/shop/useStoreConfig';
 import { buildDesignPath } from '../lib/designUrl';
+import { formatMoney, fromPriceCents } from '../lib/pricing';
 import { resolveDesign } from '../lib/resolveDesign';
 import { PreviewPanel, ShirtPreview } from '../preview';
 import type { Organization, Person, PreviewView, Quote } from '../types/catalog';
@@ -64,6 +66,7 @@ function PersonDetail({ person }: { person: Person }) {
     }
   }, [person.id, featured?.id]);
   const [view, setView] = useState<PreviewView>('sleeves');
+  const store = useStoreConfig();
   // A product page has no quote picker, so a shirt without a documented line never says "Choose a quote".
   const previewPlaceholder = featured ? undefined : 'No documented quote yet';
   const hasQuotes = personal.length + slogans.length > 0;
@@ -207,6 +210,13 @@ function PersonDetail({ person }: { person: Person }) {
           </section>
 
           <div className="person-hero__actions">
+            {hasQuotes ? (
+              <p className="person-hero__price" data-testid="person-price" aria-busy={store.loading || undefined}>
+                <span className="person-hero__price-from">From</span>{' '}
+                <strong className="person-hero__price-amount">{formatMoney(fromPriceCents(store.pricing))}</strong>
+                <span className="person-hero__price-note"> · Printed to order</span>
+              </p>
+            ) : null}
             <Link to={designPath} className="btn btn-primary btn-large">
               Customize this shirt
               <ArrowRightIcon />

@@ -3,7 +3,8 @@
  * (for example GitHub Pages at /just-vintage-not-forgotten/). Vite sets BASE_URL from the
  * `base` option, which comes from the VITE_BASE environment variable at build time.
  */
-const RAW_BASE: string = import.meta.env.BASE_URL || '/';
+// import.meta.env exists only in Vite builds; the Worker and Node scripts get the root.
+const RAW_BASE: string = (import.meta as { env?: { BASE_URL?: string } }).env?.BASE_URL || '/';
 
 /** Base with a trailing slash, e.g. "/" or "/just-vintage-not-forgotten/". */
 export const BASE_URL = RAW_BASE.endsWith('/') ? RAW_BASE : `${RAW_BASE}/`;

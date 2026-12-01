@@ -132,6 +132,10 @@
   line-height: 1;
   font-variant-numeric: tabular-nums;
 }
+.count-badge--cart {
+  background: var(--color-brick);
+  color: #fff;
+}
 .count-badge--empty {
   background: transparent;
   color: var(--color-ink-muted);
@@ -236,6 +240,52 @@
   }
   .site-header__actions .site-saved {
     padding: 0 0.4rem;
+  }
+}
+
+/*
+ * Compact Saved and Cart links (with the cart, the bar holds two count links): the icon with its
+ * count on the corner, in a 44px square. Their text stays for screen readers. Used on phones and
+ * small tablets, and on the narrowest desktop bars, where the full navigation also needs the room.
+ */
+@media (max-width: 47.99em), (min-width: 68em) and (max-width: 74.99em) {
+  .site-header__actions .site-saved {
+    position: relative;
+    justify-content: center;
+    width: 44px;
+    min-width: 44px;
+    padding: 0;
+    gap: 0;
+  }
+  .site-header__actions .site-saved__label {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+  }
+  .site-header__actions .site-saved .count-badge {
+    position: absolute;
+    top: 2px;
+    right: -2px;
+    min-width: 1.2rem;
+    height: 1.2rem;
+    padding: 0 0.28rem;
+    font-size: 0.7rem;
+    box-shadow: 0 0 0 2px var(--color-oatmeal);
+  }
+  /* No count bubble when there is nothing saved or in the cart (the link's name still says 0). */
+  .site-header__actions .site-saved .count-badge--empty {
+    display: none;
+  }
+}
+
+/* Small phones: the links sit closer together. */
+@media (max-width: 22.49em) {
+  .site-header__actions {
+    gap: 2px;
   }
 }
 

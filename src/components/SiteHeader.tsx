@@ -1,9 +1,10 @@
 import { useCallback, useEffect, useId, useRef, useState } from 'react';
 import { Link, NavLink, useLocation, useMatch } from 'react-router';
 import { getCollection, getPerson } from '../data/catalog';
+import { useCartCount } from '../lib/cart';
 import { useSavedDesignCount } from '../lib/storage';
 import { DesignLink } from './DesignLink';
-import { BookmarkIcon, CloseIcon, MenuIcon } from './Icons';
+import { BagIcon, BookmarkIcon, CloseIcon, MenuIcon } from './Icons';
 import { PRIMARY_NAV, SAVED_PATH } from './navigation';
 import { Wordmark } from './Wordmark';
 import './SiteHeader.css';
@@ -29,10 +30,22 @@ function SavedLink({ count, className }: { count: number; className: string }) {
   );
 }
 
+function CartLink({ count, className, testId }: { count: number; className: string; testId?: string }) {
+  return (
+    // Same pattern as Saved: the name starts with the visible text ("Cart 2").
+    <NavLink to="/cart" className={className} data-testid={testId} aria-label={`Cart, ${count} ${count === 1 ? 'item' : 'items'}`}>
+      <BagIcon className="site-saved__icon" />
+      <span className="site-saved__label">Cart</span>{' '}
+      <span className={count > 0 ? 'count-badge count-badge--cart' : 'count-badge count-badge--empty'}>{count}</span>
+    </NavLink>
+  );
+}
+
 export function SiteHeader() {
   const location = useLocation();
   const sectionPath = useSectionPath();
   const savedCount = useSavedDesignCount();
+  const cartCount = useCartCount();
   const panelId = useId();
   const toggleRef = useRef<HTMLButtonElement>(null);
   const panelRef = useRef<HTMLDivElement>(null);
@@ -104,6 +117,7 @@ export function SiteHeader() {
         <div className="site-header__actions">
           <DesignLink className="btn btn-primary btn-small site-header__cta">Design your shirt</DesignLink>
           <SavedLink count={savedCount} className="site-saved" />
+          <CartLink count={cartCount} className="site-saved site-cart" testId="header-cart" />
           <button
             ref={toggleRef}
             type="button"
@@ -138,6 +152,7 @@ export function SiteHeader() {
           <div className="site-menu__actions">
             <DesignLink className="btn btn-primary site-menu__cta">Design your shirt</DesignLink>
             <SavedLink count={savedCount} className="btn btn-quiet site-menu__saved" />
+            <CartLink count={cartCount} className="btn btn-quiet site-menu__saved site-menu__cart" testId="menu-cart" />
           </div>
         </nav>
       </div>
