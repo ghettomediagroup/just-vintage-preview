@@ -30,7 +30,20 @@ execFileSync('npx', ['vite', 'build', '--outDir', outDir, '--emptyOutDir'], {
   env: { ...process.env, VITE_BASE: `/${repo}/`, VITE_SITE_URL: `https://${owner}.github.io/${repo}` },
 });
 
-fs.copyFileSync(path.join(outDir, 'index.html'), path.join(outDir, '404.html'));
+const indexHtml = fs.readFileSync(path.join(outDir, 'index.html'), 'utf8');
+fs.writeFileSync(path.join(outDir, '404.html'), indexHtml);
+
+// GitHub Pages serves /about from about.html with a 200 status (no redirect, query string kept).
+// Writing one copy of the app shell per known route means shared links such as
+// /design?person=... and /people/<id> return 200, so link previews work.
+const people = JSON.parse(fs.readFileSync(path.join(root, 'src/data/catalog/people.json'), 'utf8'));
+const routes = ['design', 'saved', 'about', 'collections/black-history', 'collections/divine-nine', ...people.map((p) => `people/${p.id}`)];
+for (const route of routes) {
+  const file = path.join(outDir, `${route}.html`);
+  fs.mkdirSync(path.dirname(file), { recursive: true });
+  fs.writeFileSync(file, indexHtml);
+}
+console.log(`Wrote ${routes.length} route pages`);
 fs.writeFileSync(path.join(outDir, '.nojekyll'), '');
 fs.rmSync(path.join(outDir, '_redirects'), { force: true });
 fs.rmSync(path.join(outDir, 'portraits', '_lab'), { recursive: true, force: true });
