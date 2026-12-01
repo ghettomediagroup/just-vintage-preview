@@ -1,0 +1,14 @@
+{
+  "personId": "shirley-chisholm",
+  "status": "accepted",
+  "file": "assets-src/portraits/original/shirley-chisholm.jpg",
+  "sourcePage": "https://commons.wikimedia.org/wiki/File:Shirley_Chisholm.jpg",
+  "originalSource": "Library of Congress, Prints and Photographs Division, U.S. News & World Report Magazine Photograph Collection (LC-DIG-ds-07135; https://www.loc.gov/item/2003688123/)",
+  "author": "Thomas J. O'Halloran (U.S. News & World Report); restoration by Adam Cuerden",
+  "date": "1972-01-25",
+  "license": "Public domain",
+  "licenseEvidence": "Commons extmetadata LicenseShortName = Public domain; file page tag PD-USNWR. Library of Congress rights advisory on record 2003688123: No known restrictions on publication.",
+  "credit": "Library of Congress, Prints and Photographs Division",
+  "notes": "Announcing her candidacy for the presidential nomination (LOC title). Glasses, patterned top, looking toward screen right, matching the approved mockup pose. Restored on Commons (dust and scratches removed). File on disk: the Commons original, 3014x4492, SHA-1 verified against Commons. Fetched from the Internet Archive copy of the Commons file (snapshot 20260808220051) because Wikimedia rate-limited original downloads during sourcing.",
+  "rejectReason": null
+}

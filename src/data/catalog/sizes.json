@@ -1,0 +1,26 @@
+[
+  {
+    "id": "S",
+    "label": "Small"
+  },
+  {
+    "id": "M",
+    "label": "Medium"
+  },
+  {
+    "id": "L",
+    "label": "Large"
+  },
+  {
+    "id": "XL",
+    "label": "Extra large"
+  },
+  {
+    "id": "2XL",
+    "label": "2X large"
+  },
+  {
+    "id": "3XL",
+    "label": "3X large"
+  }
+]

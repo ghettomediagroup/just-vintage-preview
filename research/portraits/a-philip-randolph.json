@@ -1,0 +1,14 @@
+{
+  "personId": "a-philip-randolph",
+  "status": "accepted",
+  "file": "assets-src/portraits/original/a-philip-randolph.jpg",
+  "sourcePage": "https://commons.wikimedia.org/wiki/File:A._Philip_Randolph_1963_NYWTS.jpg",
+  "originalSource": "Library of Congress, Prints and Photographs Division, New York World-Telegram and the Sun Newspaper Photograph Collection, LC-USZ62-119495 (digital ID cph.3c19495; https://www.loc.gov/item/97519529/)",
+  "author": "John Bottega, New York World-Telegram and Sun staff photographer",
+  "date": "1963",
+  "license": "Public domain",
+  "licenseEvidence": "Commons extmetadata LicenseShortName = Public domain, Copyrighted = False; file page tag PD-NYWT&S. LOC rights advisory on record 97519529: No known restrictions on publication for NYWT&S staff photographs (the record says NYWT&S staff photo).",
+  "credit": "Library of Congress, Prints and Photographs Division",
+  "notes": "Half length, seated, frontal gaze, houndstooth jacket and dark tie, plain light background. Apple Vision lifts him cleanly (face box about 568 px). File on disk: the Commons 1920 px rendition (1920x2569) of the 2767x3702 original, fetched through the Commons imageinfo API at a standard thumbnail width because Wikimedia throttled original downloads (HTTP 429) during sourcing.",
+  "rejectReason": null
+}

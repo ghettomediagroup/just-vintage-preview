@@ -1,0 +1,47 @@
+/* Collar-print wordmark: two stacked lines of bold serif capitals, set to the same width. */
+.wordmark {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  font-family: var(--font-serif);
+  font-weight: 800;
+  font-variation-settings: 'opsz' 32;
+  text-transform: uppercase;
+  line-height: 0.98;
+  color: inherit;
+  white-space: nowrap;
+}
+
+.wordmark__line {
+  display: block;
+}
+
+/* JUST VINTAGE is one letter shorter, so it is tracked out to match NOT FORGOTTEN. */
+.wordmark__line--top {
+  letter-spacing: 0.135em;
+  margin-right: -0.135em;
+}
+.wordmark__line--bottom {
+  letter-spacing: 0.06em;
+  margin-right: -0.06em;
+}
+
+.wordmark__size {
+  display: block;
+  margin-top: 0.45em;
+  font-family: var(--font-sans);
+  font-weight: 700;
+  font-size: 0.62em;
+  letter-spacing: 0.2em;
+  margin-right: -0.2em;
+}
+
+.wordmark--sm {
+  font-size: 0.82rem;
+}
+.wordmark--md {
+  font-size: 1.05rem;
+}
+.wordmark--lg {
+  font-size: clamp(1.35rem, 1rem + 1.6vw, 2.1rem);
+}

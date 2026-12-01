@@ -1,0 +1,552 @@
+{
+  "slice": "bh-1",
+  "people": [
+    {
+      "personId": "james-baldwin",
+      "displayName": "James Baldwin",
+      "born": 1924,
+      "died": 1987,
+      "role": "Novelist, essayist and social critic",
+      "bio": "James Baldwin was born in New York City in 1924 and grew up in Harlem, the eldest of nine children. His first novel, Go Tell It on the Mountain (1953), is considered an American classic, but he is best remembered as an essayist and social critic. He died at his home in France in 1987.",
+      "bioSourceUrl": "https://blogs.loc.gov/loc/2017/08/this-day-in-history-james-baldwin/",
+      "mockupQuote": {
+        "printedText": "I can’t believe what you say, because I see what you do.",
+        "status": "verified-exact",
+        "documentedText": "The blacks have a song which says, I can’t believe what you say, because I see what you do.",
+        "notes": "Wording matches Baldwin’s The Devil Finds Work (1976), confirmed in the 1976 Dial Press first edition, The Price of the Ticket (1985) and the Library of America Collected Essays (1998). OWNER DECISION: Baldwin introduces the line as a song lyric (“The blacks have a song which says”), so it is his published wording but not his own coinage. Cataloged as an excerpt with that context. Suggested product-page credit: James Baldwin, quoting a song in The Devil Finds Work (1976). If the owner wants only lines Baldwin originated, feature james-baldwin-trapped-in-history instead. Baldwin does not name the song."
+      },
+      "quotes": [
+        {
+          "id": "james-baldwin-see-what-you-do",
+          "text": "I can’t believe what you say, because I see what you do.",
+          "type": "excerpt",
+          "sourceUrl": "https://archive.org/details/collectedessays0000bald?q=%22have+a+song+which+says%22",
+          "sourceTitle": "James Baldwin, The Devil Finds Work (1976), in Collected Essays (Library of America, 1998)",
+          "context": "From The Devil Finds Work, Baldwin’s 1976 book-length essay on American movies (first published by Dial Press). Baldwin presents the line as a song, not as his own saying: “The blacks have a song which says, I can’t believe what you say, because I see what you do.” He then argues that no American film about Black life could take in that observation, and later in the book he repeats the line as what “the song goes.” First-edition scan: https://archive.org/details/devilfindswork00jame",
+          "onApprovedDesign": true,
+          "evidence": "The blacks have a song which says, I can’t believe what you say, because I see what you do.",
+          "sourceKind": "primary"
+        },
+        {
+          "id": "james-baldwin-trapped-in-history",
+          "text": "People are trapped in history and history is trapped in them.",
+          "type": "personal",
+          "sourceUrl": "https://harpers.org/archive/1953/10/stranger-in-the-village/",
+          "sourceTitle": "James Baldwin, “Stranger in the Village,” Harper’s Magazine, October 1953",
+          "context": "From Baldwin’s essay “Stranger in the Village,” written about his stay in a Swiss village and published in Harper’s Magazine in October 1953.",
+          "onApprovedDesign": false,
+          "evidence": "People are trapped in history and history is trapped in them.",
+          "sourceKind": "primary"
+        }
+      ],
+      "featuredQuoteId": "james-baldwin-see-what-you-do",
+      "noQuoteNote": null
+    },
+    {
+      "personId": "frederick-douglass",
+      "displayName": "Frederick Douglass",
+      "born": 1818,
+      "died": 1895,
+      "role": "Abolitionist, orator and author",
+      "bio": "Frederick Douglass was born into slavery on Maryland’s Eastern Shore in February 1818 and taught himself to read and write. He escaped in 1838, gained a reputation as an antislavery orator, and in 1845 published his first autobiography, the Narrative of the Life of Frederick Douglass.",
+      "bioSourceUrl": "https://www.nps.gov/frdo/learn/historyculture/frederickdouglass.htm",
+      "mockupQuote": {
+        "printedText": "Power concedes nothing without a demand.",
+        "status": "verified-exact",
+        "documentedText": "Power concedes nothing without a demand.",
+        "notes": "Complete sentence in Douglass’s August 3, 1857 address at Canandaigua, New York. The next sentence is “It never did and it never will.”"
+      },
+      "quotes": [
+        {
+          "id": "frederick-douglass-power-concedes-nothing",
+          "text": "Power concedes nothing without a demand.",
+          "type": "personal",
+          "sourceUrl": "https://frederickdouglasspapersproject.com/s/digitaledition/item/10509",
+          "sourceTitle": "Frederick Douglass, “The Significance of Emancipation in the West Indies,” address at Canandaigua, New York, August 3, 1857 (Frederick Douglass Papers digital edition)",
+          "context": "From Douglass’s address marking the anniversary of emancipation in the British West Indies, delivered at Canandaigua, New York, on August 3, 1857, and printed that year in his pamphlet Two Speeches. Fuller passage: “This struggle may be a moral one, or it may be a physical one, and it may be both moral and physical, but it must be a struggle. Power concedes nothing without a demand. It never did and it never will.”",
+          "onApprovedDesign": true,
+          "evidence": "This struggle may be a moral one, or it may be a physical one, and it may be both moral and physical, but it must be a struggle. Power concedes nothing without a demand. It never did and it never will.",
+          "sourceKind": "primary"
+        },
+        {
+          "id": "frederick-douglass-no-struggle-no-progress",
+          "text": "If there is no struggle there is no progress.",
+          "type": "personal",
+          "sourceUrl": "https://frederickdouglasspapersproject.com/s/digitaledition/item/10509",
+          "sourceTitle": "Frederick Douglass, “The Significance of Emancipation in the West Indies,” address at Canandaigua, New York, August 3, 1857 (Frederick Douglass Papers digital edition)",
+          "context": "Same 1857 Canandaigua address, in the paragraph Douglass opens with “Let me give you a word of the philosophy of reform.” He argues that every concession to human liberty has been born of earnest struggle.",
+          "onApprovedDesign": false,
+          "evidence": "It must do this or it does nothing. If there is no struggle there is no progress.",
+          "sourceKind": "primary"
+        },
+        {
+          "id": "frederick-douglass-limits-of-tyrants",
+          "text": "The limits of tyrants are prescribed by the endurance of those whom they oppress.",
+          "type": "personal",
+          "sourceUrl": "https://frederickdouglasspapersproject.com/s/digitaledition/item/10509",
+          "sourceTitle": "Frederick Douglass, “The Significance of Emancipation in the West Indies,” address at Canandaigua, New York, August 3, 1857 (Frederick Douglass Papers digital edition)",
+          "context": "Same 1857 Canandaigua address, a few sentences after “Power concedes nothing without a demand.”",
+          "onApprovedDesign": false,
+          "evidence": "The limits of tyrants are prescribed by the endurance of those whom they oppress.",
+          "sourceKind": "primary"
+        }
+      ],
+      "featuredQuoteId": "frederick-douglass-power-concedes-nothing",
+      "noQuoteNote": null
+    },
+    {
+      "personId": "ida-b-wells",
+      "displayName": "Ida B. Wells",
+      "born": 1862,
+      "died": 1931,
+      "role": "Journalist and anti-lynching activist",
+      "bio": "Ida B. Wells was born into slavery in Holly Springs, Mississippi, in 1862. A journalist, anti-lynching activist, suffragist and early civil rights leader, she exposed lynching in the 1892 pamphlet Southern Horrors: Lynch Law in All Its Phases and later in A Red Record. She died in 1931.",
+      "bioSourceUrl": "https://www.womenshistory.org/education-resources/biographies/ida-b-wells-barnett",
+      "mockupQuote": {
+        "printedText": "The way to right wrongs is to turn the light of truth upon them.",
+        "status": "verified-exact",
+        "documentedText": "The way to Right Wrongs is to turn the Light of Truth upon Them.",
+        "notes": "Same words; the original is a motto Wells signed “Yours for Justice, Ida B. Wells,” with stylized capitals (Right Wrongs, Light of Truth, Them). It is reproduced in Patricia A. Schechter’s 2001 University of North Carolina Press study; the scan’s text layer shows an October date but the year is illegible, so no date is claimed. Web pages that credit an 1892 speech, the 1900 speech “Lynch Law in America,” or her Memphis newspaper could not be confirmed. The U.S. Department of Justice quoted the same wording in its January 2025 Tulsa Race Massacre report."
+      },
+      "quotes": [
+        {
+          "id": "ida-b-wells-light-of-truth",
+          "text": "The way to right wrongs is to turn the light of truth upon them.",
+          "type": "personal",
+          "sourceUrl": "https://archive.org/details/idabwellsbarnett0000sche?q=%22Light+of+Truth+upon+Them%22",
+          "sourceTitle": "Ida B. Wells, signed motto, reproduced in Patricia A. Schechter, Ida B. Wells-Barnett and American Reform, 1880-1930 (University of North Carolina Press, 2001)",
+          "context": "Wells’s own motto, signed “Yours for Justice, Ida B. Wells,” reproduced in Schechter’s study of her reform career. The U.S. Department of Justice opened its January 2025 report on the 1921 Tulsa Race Massacre with the same words: https://www.justice.gov/crt/media/1383756/dl",
+          "onApprovedDesign": true,
+          "evidence": "The way to Right Wrongs is to turn the Light of Truth upon Them. Yours for Justice",
+          "sourceKind": "publisher"
+        },
+        {
+          "id": "ida-b-wells-people-must-know",
+          "text": "The people must know before they can act, and there is no educator to compare with the press.",
+          "type": "personal",
+          "sourceUrl": "https://www.gutenberg.org/ebooks/14975",
+          "sourceTitle": "Ida B. Wells, Southern Horrors: Lynch Law in All Its Phases (New York Age Print, 1892), chapter “Self-Help”",
+          "context": "From the closing chapter, “Self-Help,” of Wells’s 1892 pamphlet Southern Horrors (page 23 of the original, checked against the New York Public Library Schomburg Center scan). Fuller passage: “The assertion has been substantiated throughout these pages that the press contains unreliable and doctored reports of lynchings, and one of the most necessary things for the race to do is to get these facts before the public. The people must know before they can act, and there is no educator to compare with the press.”",
+          "onApprovedDesign": false,
+          "evidence": "The assertion has been substantiated throughout these pages that the press contains unreliable and doctored reports of lynchings, and one of the most necessary things for the race to do is to get these facts before the public. The people must know before they can act, and there is no educator to compare with the press.",
+          "sourceKind": "primary"
+        }
+      ],
+      "featuredQuoteId": "ida-b-wells-light-of-truth",
+      "noQuoteNote": null
+    },
+    {
+      "personId": "shirley-chisholm",
+      "displayName": "Shirley Chisholm",
+      "born": 1924,
+      "died": 2005,
+      "role": "First African American woman elected to Congress",
+      "bio": "Shirley Chisholm was born in Brooklyn in 1924 and in 1968 became the first African American woman elected to Congress, serving seven terms for a Brooklyn district. In 1972 she campaigned for the Democratic presidential nomination.",
+      "bioSourceUrl": "https://history.house.gov/People/Listing/C/CHISHOLM,-Shirley-Anita-(C000371)/",
+      "mockupQuote": {
+        "printedText": "Unbought and Unbossed",
+        "status": "verified-exact",
+        "documentedText": "unbought and unbossed (campaign motto); Unbought and Unbossed (1970 autobiography title)",
+        "notes": "Her own campaign motto in the 1968 House race and the title of her 1970 autobiography (Houghton Mifflin). It is a slogan and book title, not a full sentence, so it is cataloged as an excerpt. It is her personal motto, not an organization slogan, so it keeps her personId."
+      },
+      "quotes": [
+        {
+          "id": "shirley-chisholm-unbought-and-unbossed",
+          "text": "Unbought and Unbossed",
+          "type": "excerpt",
+          "sourceUrl": "https://history.house.gov/People/Listing/C/CHISHOLM,-Shirley-Anita-(C000371)/",
+          "sourceTitle": "U.S. House of Representatives, History, Art and Archives: Shirley Anita Chisholm",
+          "context": "“Unbought and unbossed” was Chisholm’s campaign motto when she won her Brooklyn House seat in 1968 and became the first African American woman in Congress. She used the phrase as the title of her 1970 autobiography, Unbought and Unbossed (Boston: Houghton Mifflin). The House history office also notes that she ran under the slogan: https://history.house.gov/Historical-Highlights/1951-2000/The-first-African-American-woman-elected-to-Congress/",
+          "onApprovedDesign": true,
+          "evidence": "Chisholm, whose campaign motto was “unbought and unbossed,” met that charge head-on [...] Shirley Chisholm, Unbought and Unbossed (Boston: Houghton Mifflin, 1970)",
+          "sourceKind": "government"
+        },
+        {
+          "id": "shirley-chisholm-peoples-politician",
+          "text": "I am the people’s politician.",
+          "type": "personal",
+          "sourceUrl": "https://history.house.gov/People/Listing/C/CHISHOLM,-Shirley-Anita-(C000371)/",
+          "sourceTitle": "U.S. House of Representatives, History, Art and Archives: Shirley Anita Chisholm",
+          "context": "Quoted in the House history office’s profile of Chisholm: “I am the people’s politician,” she once told the New York Times. “If the day should ever come when the people can’t save me, I’ll know I’m finished.”",
+          "onApprovedDesign": false,
+          "evidence": "“I am the people’s politician,” she once told the New York Times. “If the day should ever come when the people can’t save me, I’ll know I’m finished.",
+          "sourceKind": "government"
+        },
+        {
+          "id": "shirley-chisholm-no-intention-sitting-quietly",
+          "text": "I have no intention of just sitting quietly and observing.",
+          "type": "personal",
+          "sourceUrl": "https://history.house.gov/People/Listing/C/CHISHOLM,-Shirley-Anita-(C000371)/",
+          "sourceTitle": "U.S. House of Representatives, History, Art and Archives: Shirley Anita Chisholm",
+          "context": "Said as a first-term member of Congress who refused to keep quiet, according to the House history office: “I have no intention of just sitting quietly and observing,” she said. “I intend to focus attention on the nation’s problems.”",
+          "onApprovedDesign": false,
+          "evidence": "“I have no intention of just sitting quietly and observing,” she said. “I intend to focus attention on the nation’s problems.”",
+          "sourceKind": "government"
+        }
+      ],
+      "featuredQuoteId": "shirley-chisholm-unbought-and-unbossed",
+      "noQuoteNote": null
+    },
+    {
+      "personId": "martin-luther-king-jr",
+      "displayName": "Martin Luther King Jr.",
+      "born": 1929,
+      "died": 1968,
+      "role": "Civil rights leader and Nobel Peace Prize laureate",
+      "bio": "Martin Luther King Jr. was born in Atlanta in 1929. He received the 1964 Nobel Peace Prize for his nonviolent struggle for civil rights and was assassinated in Memphis in April 1968.",
+      "bioSourceUrl": "https://www.nobelprize.org/prizes/peace/1964/king/facts/",
+      "mockupQuote": {
+        "printedText": "Injustice anywhere is a threat to justice everywhere.",
+        "status": "verified-exact",
+        "documentedText": "Injustice anywhere is a threat to justice everywhere.",
+        "notes": "Complete sentence in Letter from Birmingham Jail, dated April 16, 1963."
+      },
+      "quotes": [
+        {
+          "id": "martin-luther-king-jr-injustice-anywhere",
+          "text": "Injustice anywhere is a threat to justice everywhere.",
+          "type": "personal",
+          "sourceUrl": "https://www.africa.upenn.edu/Articles_Gen/Letter_Birmingham.html",
+          "sourceTitle": "Martin Luther King Jr., “Letter from Birmingham Jail,” April 16, 1963 (University of Pennsylvania African Studies Center text)",
+          "context": "From “Letter from Birmingham Jail,” dated April 16, 1963, which King wrote while jailed in Birmingham, Alabama, in reply to local clergy who called the campaign “unwise and untimely.” Fuller passage: “I cannot sit idly by in Atlanta and not be concerned about what happens in Birmingham. Injustice anywhere is a threat to justice everywhere. We are caught in an inescapable network of mutuality, tied in a single garment of destiny.”",
+          "onApprovedDesign": true,
+          "evidence": "I cannot sit idly by in Atlanta and not be concerned about what happens in Birmingham. Injustice anywhere is a threat to justice everywhere.",
+          "sourceKind": "primary"
+        },
+        {
+          "id": "martin-luther-king-jr-time-always-ripe",
+          "text": "We must use time creatively, in the knowledge that the time is always ripe to do right.",
+          "type": "personal",
+          "sourceUrl": "https://www.africa.upenn.edu/Articles_Gen/Letter_Birmingham.html",
+          "sourceTitle": "Martin Luther King Jr., “Letter from Birmingham Jail,” April 16, 1963 (University of Pennsylvania African Studies Center text)",
+          "context": "From “Letter from Birmingham Jail” (April 16, 1963), in the passage arguing that human progress comes through tireless effort, not the mere passing of time.",
+          "onApprovedDesign": false,
+          "evidence": "We must use time creatively, in the knowledge that the time is always ripe to do right.",
+          "sourceKind": "primary"
+        },
+        {
+          "id": "martin-luther-king-jr-freedom-never-given",
+          "text": "Freedom is never voluntarily given by the oppressor; it must be demanded by the oppressed.",
+          "type": "excerpt",
+          "sourceUrl": "https://www.africa.upenn.edu/Articles_Gen/Letter_Birmingham.html",
+          "sourceTitle": "Martin Luther King Jr., “Letter from Birmingham Jail,” April 16, 1963 (University of Pennsylvania African Studies Center text)",
+          "context": "From “Letter from Birmingham Jail” (April 16, 1963). Full sentence: “We know through painful experience that freedom is never voluntarily given by the oppressor; it must be demanded by the oppressed.”",
+          "onApprovedDesign": false,
+          "evidence": "We know through painful experience that freedom is never voluntarily given by the oppressor; it must be demanded by the oppressed.",
+          "sourceKind": "primary"
+        }
+      ],
+      "featuredQuoteId": "martin-luther-king-jr-injustice-anywhere",
+      "noQuoteNote": null
+    },
+    {
+      "personId": "fannie-lou-hamer",
+      "displayName": "Fannie Lou Hamer",
+      "born": 1917,
+      "died": 1977,
+      "role": "Voting rights leader and organizer",
+      "bio": "Fannie Lou Hamer was born in Montgomery County, Mississippi, in 1917, the youngest of twenty children of sharecroppers, and picked cotton from the age of six. After she tried to register to vote in 1962, she became nationally known for her voting rights leadership through the Student Nonviolent Coordinating Committee and the Mississippi Freedom Democratic Party. She helped establish the National Women’s Political Caucus in 1971 and died in 1977.",
+      "bioSourceUrl": "https://www.womenshistory.org/education-resources/biographies/fannie-lou-hamer",
+      "mockupQuote": {
+        "printedText": "Nobody’s free until everybody’s free.",
+        "status": "verified-exact",
+        "documentedText": "the changes we have to have in this country are going to be for liberation of all people–because nobody’s free until everybody’s free.",
+        "notes": "Same words. In the speech the line ends a longer sentence (after “because”), so it is cataloged as an excerpt; the editors of her collected speeches use it as the speech title. Speech of July 10, 1971, at the founding of the National Women’s Political Caucus. The full published transcript (University Press of Mississippi, 2011) was not directly accessible; wording confirmed through the Jackson Free Press quotation of that text and the National Women’s History Museum."
+      },
+      "quotes": [
+        {
+          "id": "fannie-lou-hamer-nobodys-free",
+          "text": "Nobody’s free until everybody’s free.",
+          "type": "excerpt",
+          "sourceUrl": "https://www.mississippifreepress.org/fannie-lou-hamer/",
+          "sourceTitle": "Donna Ladd, “Fannie Lou Hamer,” Jackson Free Press, April 15, 2011 (Mississippi Free Press archive), quoting Hamer’s July 10, 1971 speech",
+          "context": "From Hamer’s speech at the founding of the National Women’s Political Caucus in Washington, D.C., on July 10, 1971, published in The Speeches of Fannie Lou Hamer: To Tell It Like It Is (University Press of Mississippi, 2011) under the title “Nobody’s Free Until Everybody’s Free.” Fuller passage as quoted by the Jackson Free Press: “the changes we have to have in this country are going to be for liberation of all people–because nobody’s free until everybody’s free.” The National Women’s History Museum also credits the line to this speech: https://www.womenshistory.org/education-resources/biographies/fannie-lou-hamer",
+          "onApprovedDesign": true,
+          "evidence": "“Now, we’ve got to have some changes in this country,” she told the group. “And not only changes for the black man, and only changes for the black woman, but the changes we have to have in this country are going to be for liberation of all people–because nobody’s free until everybody’s free.”",
+          "sourceKind": "news"
+        },
+        {
+          "id": "fannie-lou-hamer-truth-going-to-free-us",
+          "text": "The truth is the only thing going to free us.",
+          "type": "personal",
+          "sourceUrl": "https://www.crmvet.org/docs/flh64.htm",
+          "sourceTitle": "Fannie Lou Hamer, speech with Malcolm X at Williams Institutional CME Church, Harlem, December 20, 1964 (Civil Rights Movement Archive, as published in The Speeches of Fannie Lou Hamer)",
+          "context": "From Hamer’s speech in Harlem on December 20, 1964, at a rally supporting the Mississippi Freedom Democratic Party’s congressional challenge. Fuller passage: “What do we have to hail here? The truth is the only thing going to free us.”",
+          "onApprovedDesign": false,
+          "evidence": "What do we have to hail here? The truth is the only thing going to free us.",
+          "sourceKind": "primary"
+        },
+        {
+          "id": "fannie-lou-hamer-sick-and-tired",
+          "text": "I am sick and tired of being sick and tired",
+          "type": "excerpt",
+          "sourceUrl": "https://www.crmvet.org/docs/flh64.htm",
+          "sourceTitle": "Fannie Lou Hamer, speech with Malcolm X at Williams Institutional CME Church, Harlem, December 20, 1964 (Civil Rights Movement Archive, as published in The Speeches of Fannie Lou Hamer)",
+          "context": "Same Harlem speech, December 20, 1964. Full sentence: “And I've been tired so long, now I am sick and tired of being sick and tired, and we want a change.”",
+          "onApprovedDesign": false,
+          "evidence": "And I've been tired so long, now I am sick and tired of being sick and tired, and we want a change.",
+          "sourceKind": "primary"
+        }
+      ],
+      "featuredQuoteId": "fannie-lou-hamer-nobodys-free",
+      "noQuoteNote": null
+    },
+    {
+      "personId": "malcolm-x",
+      "displayName": "Malcolm X",
+      "born": 1925,
+      "died": 1965,
+      "role": "Muslim minister and activist",
+      "bio": "Malcolm X was born Malcolm Little in Omaha, Nebraska, in 1925. He became a minister and national spokesman for the Nation of Islam, ended his relationship with the organization in March 1964, and was assassinated at Manhattan’s Audubon Ballroom on February 21, 1965.",
+      "bioSourceUrl": "https://www.malcolmx.com/biography/",
+      "mockupQuote": {
+        "printedText": "You can’t separate peace from freedom.",
+        "status": "verified-exact",
+        "documentedText": "You can’t separate peace from freedom because no one can be at peace unless he has his freedom.",
+        "notes": "Same words, but the printed line stops at “freedom”; his sentence continues “because no one can be at peace unless he has his freedom.” The shortened line keeps his exact words and meaning, so it is cataloged as an excerpt with the full sentence in context."
+      },
+      "quotes": [
+        {
+          "id": "malcolm-x-peace-from-freedom",
+          "text": "You can’t separate peace from freedom.",
+          "type": "excerpt",
+          "sourceUrl": "https://www.malcolmx.com/quotes/",
+          "sourceTitle": "The Official Website of Malcolm X (estate), Quotes: “Prospects for Freedom in 1965,” January 7, 1965",
+          "context": "From “Prospects for Freedom in 1965,” Malcolm X’s speech at the Militant Labor Forum in New York on January 7, 1965, published in Malcolm X Speaks (1965). Full sentence on the estate site: “You can’t separate peace from freedom because no one can be at peace unless he has his freedom.” A Pathfinder Press pamphlet transcript of the speech has the same words, preceded by “Actually.”",
+          "onApprovedDesign": true,
+          "evidence": "“You can’t separate peace from freedom because no one can be at peace unless he has his freedom.” [...] “Prospects for Freedom in 1965,” speech, Jan. 7 1965, New York City (published in Malcolm X Speaks, ch. 12, 1965).",
+          "sourceKind": "foundation"
+        },
+        {
+          "id": "malcolm-x-human-rights-first",
+          "text": "We can never get civil rights in America until our human rights are first restored.",
+          "type": "personal",
+          "sourceUrl": "https://www.malcolmx.com/quotes/",
+          "sourceTitle": "The Official Website of Malcolm X (estate), Quotes: “Racism: the Cancer that is Destroying America,” Egyptian Gazette, August 25, 1964",
+          "context": "From Malcolm X’s article “Racism: the Cancer that is Destroying America,” published in the Egyptian Gazette on August 25, 1964. Fuller passage: “Our common goal is to obtain the human rights that America has been denying us. We can never get civil rights in America until our human rights are first restored.”",
+          "onApprovedDesign": false,
+          "evidence": "Our common goal is to obtain the human rights that America has been denying us. We can never get civil rights in America until our human rights are first restored. [...] “Racism: the Cancer that is Destroying America,” in Egyptian Gazette (Aug. 25 1964).",
+          "sourceKind": "foundation"
+        }
+      ],
+      "featuredQuoteId": "malcolm-x-peace-from-freedom",
+      "noQuoteNote": null
+    },
+    {
+      "personId": "ella-baker",
+      "displayName": "Ella Baker",
+      "born": 1903,
+      "died": 1986,
+      "role": "Civil rights organizer",
+      "bio": "Ella Baker was born in Norfolk, Virginia, in 1903 and joined the NAACP staff in 1938, later serving as its director of branches. She ran the Southern Christian Leadership Conference’s Atlanta headquarters, and after the 1960 sit-ins she and Martin Luther King Jr. called the student conference at Shaw University that produced the Student Nonviolent Coordinating Committee.",
+      "bioSourceUrl": "https://kinginstitute.stanford.edu/baker-ella-josephine",
+      "mockupQuote": {
+        "printedText": "Strong people don’t need strong leaders.",
+        "status": "verified-exact",
+        "documentedText": "My theory is, strong people don’t need strong leaders.",
+        "notes": "Confirmed in Baker’s own words in a published 1980 interview (Moving the Mountain, Feminist Press), not just later attributions. The printed line drops her lead-in “My theory is,” so it is cataloged as an excerpt. The interview text is in a lending-library scan; the full sentence is also reproduced in Women in the Civil Rights Movement: Trailblazers and Torchbearers, 1941-1965 (Carlson, 1990), which cites the interview."
+      },
+      "quotes": [
+        {
+          "id": "ella-baker-strong-people",
+          "text": "Strong people don’t need strong leaders.",
+          "type": "excerpt",
+          "sourceUrl": "https://archive.org/details/movingmountainwo00cant?q=%22strong+people%22",
+          "sourceTitle": "Ella Baker interview in Ellen Cantarow with Susan Gushee O’Malley and Sharon Hartman Strom, Moving the Mountain: Women Working for Social Change (Feminist Press, 1980)",
+          "context": "Baker describing her own organizing role in an interview with Ellen Cantarow and Susan Gushee O’Malley, published in 1980. Fuller passage: “...put together pieces out of which I hoped organization might come. My theory is, strong people don’t need strong leaders.”",
+          "onApprovedDesign": true,
+          "evidence": "out of which I hoped organization might come. My theory is, strong people don't need strong [search snippet ends here; the same passage as reproduced in Women in the Civil Rights Movement (Carlson, 1990): \"organization might come. My theory is, strong people don’t need strong leaders.\"]",
+          "sourceKind": "primary"
+        }
+      ],
+      "featuredQuoteId": "ella-baker-strong-people",
+      "noQuoteNote": null
+    },
+    {
+      "personId": "john-lewis",
+      "displayName": "John Lewis",
+      "born": 1940,
+      "died": 2020,
+      "role": "Civil rights leader and U.S. congressman",
+      "bio": "John Lewis was born in Troy, Alabama, in 1940 and chaired the Student Nonviolent Coordinating Committee from 1963 to 1966. On March 7, 1965, Alabama state troopers attacked him and other voting rights marchers on the Edmund Pettus Bridge in Selma, fracturing his skull. He represented Georgia in the U.S. House from 1987 until his death in 2020.",
+      "bioSourceUrl": "https://history.house.gov/People/Listing/L/LEWIS,-John-R--(L000287)/",
+      "mockupQuote": {
+        "printedText": "Good trouble, necessary trouble.",
+        "status": "verified-exact",
+        "documentedText": "Good trouble, necessary trouble.",
+        "notes": "Lewis used the phrase in many speeches, usually inside a longer sentence (“get in good trouble, necessary trouble”). In his May 20, 2016 Washington University commencement address it stands as its own sentence, so it is cataloged as a personal quote."
+      },
+      "quotes": [
+        {
+          "id": "john-lewis-good-trouble",
+          "text": "Good trouble, necessary trouble.",
+          "type": "personal",
+          "sourceUrl": "https://source.washu.edu/2016/05/john-lewis-2016-commencement-address-washington-university-st-louis/",
+          "sourceTitle": "John Lewis, Commencement address, Washington University in St. Louis, May 20, 2016",
+          "context": "From Lewis’s commencement address at Washington University in St. Louis, May 20, 2016: “The action of Rosa Parks and the words and leadership of Dr. King inspired me to find a way to get in the way. I got in the way. I got in trouble. Good trouble, necessary trouble.” Speaking at the Library of Congress in December 2019 he called it “what I call good trouble, necessary trouble.”",
+          "onApprovedDesign": true,
+          "evidence": "I got in the way. I got in trouble. Good trouble, necessary trouble.",
+          "sourceKind": "primary"
+        },
+        {
+          "id": "john-lewis-vote-is-precious",
+          "text": "The vote is precious. It’s almost sacred.",
+          "type": "personal",
+          "sourceUrl": "https://source.washu.edu/2016/05/john-lewis-2016-commencement-address-washington-university-st-louis/",
+          "sourceTitle": "John Lewis, Commencement address, Washington University in St. Louis, May 20, 2016",
+          "context": "Same 2016 address, urging graduates to register and vote: “The vote is precious. It’s almost sacred. It is the most powerful nonviolent instrument or tool that we have in a democratic society, and we must use it.”",
+          "onApprovedDesign": false,
+          "evidence": "The vote is precious. It’s almost sacred. It is the most powerful nonviolent instrument or tool that we have in a democratic society, and we must use it.",
+          "sourceKind": "primary"
+        },
+        {
+          "id": "john-lewis-one-people-one-family",
+          "text": "We are one people, we are one family, we are one house.",
+          "type": "personal",
+          "sourceUrl": "https://source.washu.edu/2016/05/john-lewis-2016-commencement-address-washington-university-st-louis/",
+          "sourceTitle": "John Lewis, Commencement address, Washington University in St. Louis, May 20, 2016",
+          "context": "Closing passage of the same 2016 address: “We are one people, we are one family, we are one house. We must learn to live together as brothers and sisters.”",
+          "onApprovedDesign": false,
+          "evidence": "We are one people, we are one family, we are one house. We must learn to live together as brothers and sisters.",
+          "sourceKind": "primary"
+        }
+      ],
+      "featuredQuoteId": "john-lewis-good-trouble",
+      "noQuoteNote": null
+    },
+    {
+      "personId": "toni-morrison",
+      "displayName": "Toni Morrison",
+      "born": 1931,
+      "died": 2019,
+      "role": "Novelist and Nobel laureate in literature",
+      "bio": "Toni Morrison was born in Lorain, Ohio, in 1931 and worked as a publishing house editor before her debut as an author in 1970. Her novels include The Bluest Eye, Song of Solomon and Beloved, and she received the 1993 Nobel Prize in Literature. She died in New York in 2019.",
+      "bioSourceUrl": "https://www.nobelprize.org/prizes/literature/1993/morrison/facts/",
+      "mockupQuote": {
+        "printedText": "The function, the very serious function of racism is distraction.",
+        "status": "documented-different-wording",
+        "documentedText": "It’s important, therefore, to know who the real enemy is, and to know the function, the very serious function of racism, which is distraction.",
+        "notes": "Portland State University Library’s transcript of the May 30, 1975 talk reads “the very serious function of racism, which is distraction.” The printed line drops “which” (“function of racism is distraction”), a condensed version that circulates online. A second transcription (Kottke, 2024) agrees with the library. The catalog uses the documented words as an excerpt. The audio is on the PDXScholar page if the owner wants to confirm by ear."
+      },
+      "quotes": [
+        {
+          "id": "toni-morrison-function-of-racism",
+          "text": "The function, the very serious function of racism, which is distraction.",
+          "type": "excerpt",
+          "sourceUrl": "https://pdxscholar.library.pdx.edu/orspeakers/90/",
+          "sourceTitle": "“Black Studies Center Public Dialogue, Part 2,” Portland State University, May 30, 1975 (Portland State University Library, Oregon Public Speakers collection, transcript)",
+          "context": "From Morrison’s remarks at a Portland State University Black Studies Center public dialogue on May 30, 1975. Fuller passage from the library’s transcript: “It’s important, therefore, to know who the real enemy is, and to know the function, the very serious function of racism, which is distraction. It keeps you from doing your work. It keeps you explaining over and over again your reason for being.”",
+          "onApprovedDesign": true,
+          "evidence": "It’s important, therefore, to know who the real enemy is, and to know the function, the very serious function of racism, which is distraction. It keeps you from doing your work.",
+          "sourceKind": "primary"
+        },
+        {
+          "id": "toni-morrison-we-do-language",
+          "text": "We die. That may be the meaning of life. But we do language. That may be the measure of our lives.",
+          "type": "personal",
+          "sourceUrl": "https://www.nobelprize.org/prizes/literature/1993/morrison/lecture/",
+          "sourceTitle": "Toni Morrison, Nobel Lecture, December 7, 1993",
+          "context": "From Morrison’s Nobel Lecture, delivered December 7, 1993, after she received the 1993 Nobel Prize in Literature.",
+          "onApprovedDesign": false,
+          "evidence": "We die. That may be the meaning of life. But we do language. That may be the measure of our lives.",
+          "sourceKind": "primary"
+        }
+      ],
+      "featuredQuoteId": "toni-morrison-function-of-racism",
+      "noQuoteNote": null
+    },
+    {
+      "personId": "audre-lorde",
+      "displayName": "Audre Lorde",
+      "born": 1934,
+      "died": 1992,
+      "role": "Poet, essayist and novelist",
+      "bio": "Audre Lorde was born in New York City in 1934 to parents who had immigrated from Grenada. A poet, essayist and novelist, she chronicled her breast cancer in The Cancer Journals (1980), published Sister Outsider: Essays and Speeches (1984), and was poet laureate of New York from 1991 to 1992. She died of breast cancer in 1992.",
+      "bioSourceUrl": "https://poets.org/poet/audre-lorde",
+      "mockupQuote": {
+        "printedText": "Your silence will not protect you.",
+        "status": "verified-exact",
+        "documentedText": "Your silence will not protect you.",
+        "notes": "Complete sentence; it follows “My silences had not protected me.”"
+      },
+      "quotes": [
+        {
+          "id": "audre-lorde-silence-will-not-protect",
+          "text": "Your silence will not protect you.",
+          "type": "personal",
+          "sourceUrl": "https://openlab.citytech.cuny.edu/williamseng1121-spring2022/files/2022/02/Lorde-The-Transformation-of-Silence-into-Action-1.pdf",
+          "sourceTitle": "Audre Lorde, “The Transformation of Silence into Language and Action” (1977), course reproduction, New York City College of Technology, CUNY",
+          "context": "From “The Transformation of Silence into Language and Action,” a talk Lorde gave on December 28, 1977, at the Modern Language Association’s Lesbian and Literature panel in Chicago, later printed in The Cancer Journals (1980) and Sister Outsider (1984). Fuller passage: “My silences had not protected me. Your silence will not protect you.”",
+          "onApprovedDesign": true,
+          "evidence": "My silences had not protected me. Your silence will not protect you.",
+          "sourceKind": "primary"
+        },
+        {
+          "id": "audre-lorde-single-issue-lives",
+          "text": "There is no such thing as a single-issue struggle because we do not live single-issue lives.",
+          "type": "personal",
+          "sourceUrl": "https://www.blackpast.org/african-american-history/1982-audre-lorde-learning-60s/",
+          "sourceTitle": "Audre Lorde, “Learning from the 60s,” Harvard University, February 1982 (BlackPast)",
+          "context": "From “Learning from the 60s,” Lorde’s address at Harvard University’s Malcolm X weekend in February 1982, later collected in Sister Outsider (1984).",
+          "onApprovedDesign": false,
+          "evidence": "There is no such thing as a single-issue struggle because we do not live single-issue lives.",
+          "sourceKind": "primary"
+        },
+        {
+          "id": "audre-lorde-masters-tools",
+          "text": "The master’s tools will never dismantle the master’s house.",
+          "type": "excerpt",
+          "sourceUrl": "https://awpc.cattcenter.iastate.edu/communication/masters-tools-will-never-dismantle-masters-house-oct-29-1979",
+          "sourceTitle": "Audre Lorde, “The Master’s Tools Will Never Dismantle the Master’s House” (1979), Archives of Women’s Political Communication, Iowa State University",
+          "context": "Title of Lorde’s remarks on “The Personal and the Political” panel at the Second Sex Conference in New York in 1979, published in Sister Outsider (Crossing Press, 1984). The sentence in the text reads: “For the master’s tools will never dismantle the master’s house. They may allow us temporarily to beat him at his own game, but they will never enable us to bring about genuine change.”",
+          "onApprovedDesign": false,
+          "evidence": "For the master’s tools will never dismantle the master’s house. They may allow us temporarily to beat him at his own game, but they will never enable us to bring about genuine change.",
+          "sourceKind": "primary"
+        }
+      ],
+      "featuredQuoteId": "audre-lorde-silence-will-not-protect",
+      "noQuoteNote": null
+    },
+    {
+      "personId": "fred-hampton",
+      "displayName": "Fred Hampton",
+      "born": 1948,
+      "died": 1969,
+      "role": "Chicago Black Panther Party leader",
+      "bio": "Fred Hampton was born in Maywood, Illinois, in 1948 and led the NAACP Youth Council of the West Suburban Branch before joining the Black Panther Party. As leader of the party’s Chicago chapter he organized rallies and worked with its People’s Clinic and Free Breakfast Program. He and fellow Panther Mark Clark were killed when Chicago police raided his apartment on December 4, 1969.",
+      "bioSourceUrl": "https://rediscovering-black-history.blogs.archives.gov/2019/12/04/fred-hampton-vanguard-revolutionary/",
+      "mockupQuote": {
+        "printedText": "You can kill a revolutionary, but you can’t kill the revolution!",
+        "status": "documented-different-wording",
+        "documentedText": "you can jail a revolutionary, but you can’t jail the revolution.",
+        "notes": "No transcript or reputable source was found for the “kill” wording. Hampton’s documented versions are “you can jail a revolutionary, but you can’t jail the revolution” (April 27, 1969 speech, and again at Northern Illinois University in November 1969) and, in the same April passage, “You can murder a liberator, but you can’t murder liberation.” The National Archives quotes the jail version. The catalog uses the jail line as an excerpt; the approved art would need “kill” changed to “jail” twice and the exclamation point dropped."
+      },
+      "quotes": [
+        {
+          "id": "fred-hampton-jail-the-revolution",
+          "text": "You can jail a revolutionary, but you can’t jail the revolution.",
+          "type": "excerpt",
+          "sourceUrl": "https://www.marxists.org/archive/hampton/1969/04/27.htm",
+          "sourceTitle": "Fred Hampton, speech of April 27, 1969, printed as “You Can Murder a Liberator, but You Can’t Murder Liberation” (Movement, January 1970; Marxists Internet Archive transcription)",
+          "context": "From Hampton’s speech of April 27, 1969, printed in Movement (January 1970) and reprinted in The Black Panthers Speak (1970). Fuller passage: “Why? Because you can jail a revolutionary, but you can’t jail the revolution. You can run a freedom fighter around the country but you can’t run freedom fighting around the country. You can murder a liberator, but you can’t murder liberation.” He repeated the jail line at Northern Illinois University in November 1969, and the National Archives quotes it the same way: https://rediscovering-black-history.blogs.archives.gov/2019/12/04/fred-hampton-vanguard-revolutionary/",
+          "onApprovedDesign": true,
+          "evidence": "Why? Because you can jail a revolutionary, but you can’t jail the revolution. You can run a freedom fighter around the country but you can’t run freedom fighting around the country. You can murder a liberator, but you can’t murder liberation.",
+          "sourceKind": "primary"
+        },
+        {
+          "id": "fred-hampton-racism-with-solidarity",
+          "text": "We’re not gonna fight racism with racism, we’re gonna fight racism with solidarity.",
+          "type": "personal",
+          "sourceUrl": "https://www.marxists.org/archive/hampton/1969/05/19.htm",
+          "sourceTitle": "Fred Hampton, “We Have to Protect Our Leaders!,” speech at the Capitol Theater, May 19, 1969 (Marxists Internet Archive transcription of the Illinois Black Panther Party pamphlet)",
+          "context": "From Hampton’s speech at the Capitol Theater on May 19, 1969, printed in a pamphlet by the Illinois Chapter of the Black Panther Party. Fuller passage: “We’re not gonna fight fire with fire, we’re gonna fight fire with water. We’re not gonna fight racism with racism, we’re gonna fight racism with solidarity.”",
+          "onApprovedDesign": false,
+          "evidence": "“We’re not gonna fight fire with fire, we’re gonna fight fire with water. We’re not gonna fight racism with racism, we’re gonna fight racism with solidarity.",
+          "sourceKind": "primary"
+        }
+      ],
+      "featuredQuoteId": "fred-hampton-jail-the-revolution",
+      "noQuoteNote": null
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "personId": "mary-church-terrell",
+  "status": "accepted",
+  "file": "assets-src/portraits/original/mary-church-terrell.tif",
+  "sourcePage": "https://www.loc.gov/item/95519620/",
+  "originalSource": "Library of Congress, Prints and Photographs Division, Visual Materials from the NAACP Records, LC-DIG-ppmsca-37806; the same portrait is printed in Women of Achievement (Woman's American Baptist Home Mission Society, c1919)",
+  "author": "Addison N. Scurlock",
+  "date": "c. 1919",
+  "license": "Public domain",
+  "licenseEvidence": "Published in the United States before 1931: the same photograph appears in Benjamin Brawley, Women of Achievement (Chicago, Woman's American Baptist Home Mission Society, c1919; https://archive.org/details/womenofachieveme00brawrich, marked NOT_IN_COPYRIGHT). Commons copies are tagged PD-US (File:Mary Church Terrell portrait.jpg and File:Mary Church Terrell, half-length portrait, facing left.jpg). The LOC record carries only the general NAACP collection advisory: Publication may be restricted.",
+  "credit": "Library of Congress, Prints and Photographs Division",
+  "notes": "Half length in profile facing screen left, hair swept up, beaded high collar, plain studio background: the pose of the approved mockup (mirrored). File on disk: the LOC master TIFF (2688x3845, RGB) from https://tile.loc.gov/storage-services/master/pnp/ppmsca/37800/37806u.tif. LOC dates its print between 1920 and 1930, but the c1919 book shows the same photograph. Apple Vision lifts her cleanly (face box about 639 px, profile).",
+  "rejectReason": null
+}

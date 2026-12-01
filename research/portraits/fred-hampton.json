@@ -1,0 +1,14 @@
+{
+  "personId": "fred-hampton",
+  "status": "accepted",
+  "file": "assets-src/portraits/original/fred-hampton.jpg",
+  "sourcePage": "https://commons.wikimedia.org/wiki/File:Fred_Hampton_speaks_at_a_rally_in_Grant_Park,_Chicago,_1969.jpg",
+  "originalSource": "United Press International wire photo printed without a copyright notice in U.S. newspapers in 1969 (San Francisco Examiner, St. Petersburg Times, The Baltimore Sun and others, clippings listed on the Commons file page)",
+  "author": "United Press International (photographer not named)",
+  "date": "1969-09",
+  "license": "Public domain",
+  "licenseEvidence": "Commons extmetadata LicenseShortName = Public domain; file page tag PD-US-no notice, with eight 1969 newspaper printings that carry no copyright notice, and the image is cropped to the area those papers printed. This is a Commons determination; Commons also files it under Media licensed by Getty Images. The derived file 'Fred Hampton speaks at a rally in Grant Park, Chicago, 1969 crop.jpg' (the Wikipedia lead image) carries a CC0 tag added by an uploader who is not the rights holder, so the parent file is used.",
+  "credit": "Wikimedia Commons (public domain)",
+  "notes": "Speaking at a rally in Grant Park, Chicago. Large face (about half the frame height), mouth open mid-speech, looking toward screen left; the approved mockup faces screen right. His raised hand is beside his face at screen left, a microphone is at lower left and part of another face shows behind the hand. File on disk: the Commons original, 1044x1396, SHA-1 verified against Commons. Fetched from the Internet Archive copy of the Commons file (snapshot 20240715104254) because Wikimedia rate-limited original downloads during sourcing.",
+  "rejectReason": null
+}

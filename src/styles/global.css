@@ -1,0 +1,316 @@
+@import '@fontsource-variable/source-serif-4/opsz.css';
+@import '@fontsource-variable/source-serif-4/opsz-italic.css';
+@import '@fontsource-variable/libre-franklin/wght.css';
+@import './tokens.css';
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--color-oatmeal);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-focus);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* ---------- Shared UI primitives (used by every page; extend, do not fork) ---------- */
+
+.container {
+  width: 100%;
+  max-width: var(--content-max);
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+
+.visually-hidden {
+  position: absolute !important;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.skip-link {
+  position: absolute;
+  left: var(--space-4);
+  top: -100px;
+  z-index: 100;
+  padding: var(--space-3) var(--space-4);
+  background: var(--color-ink);
+  color: var(--color-oatmeal);
+  border-radius: var(--radius-sm);
+  text-decoration: none;
+  font-weight: 600;
+}
+.skip-link:focus {
+  top: var(--space-4);
+}
+
+h1,
+h2,
+h3,
+.display {
+  font-family: var(--font-serif);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+}
+
+.eyebrow {
+  font-family: var(--font-sans);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-brick);
+}
+
+a {
+  color: inherit;
+  text-underline-offset: 0.18em;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  min-height: 44px;
+  padding: 0.7rem 1.25rem;
+  border: 2px solid transparent;
+  border-radius: 999px;
+  font: 600 1rem/1.2 var(--font-sans);
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+.btn:disabled,
+.btn[aria-disabled='true'] {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+.btn-primary {
+  background: var(--color-brick);
+  color: #fff;
+}
+.btn-secondary {
+  background: transparent;
+  color: var(--color-ink);
+  border-color: var(--color-ink);
+}
+.btn-quiet {
+  background: transparent;
+  color: var(--color-ink);
+  border-color: var(--color-line);
+}
+/*
+ * Hover styles only where a pointer can hover. Touch browsers keep :hover on the last element
+ * tapped, which would leave a button looking filled (pressed) after the tap. Touch gets a brief
+ * :active state instead.
+ */
+@media (hover: hover) {
+  .btn-primary:hover:not(:disabled) {
+    background: var(--color-brick-deep);
+  }
+  .btn-secondary:hover:not(:disabled) {
+    background: var(--color-ink);
+    color: var(--color-oatmeal);
+  }
+  .btn-quiet:hover:not(:disabled) {
+    border-color: var(--color-ink);
+  }
+}
+.btn-primary:active:not(:disabled) {
+  background: var(--color-brick-deep);
+}
+.btn-secondary:active:not(:disabled),
+.btn-quiet:active:not(:disabled) {
+  border-color: var(--color-ink);
+  background: rgba(37, 34, 32, 0.08);
+}
+
+.card {
+  background: var(--color-paper);
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+}
+
+.muted {
+  color: var(--color-ink-muted);
+}
+
+/* ---------- Site additions (SITE agent) ---------- */
+
+:root {
+  --color-brick-light: #e0857a; /* brick for text on dark surfaces, 5.9:1 on ink */
+  --color-on-dark-muted: #c2b6a3; /* secondary text on dark surfaces, 7.9:1 on ink */
+}
+
+/* Long words and URLs in site copy never force sideways scrolling on small phones. */
+.page-intro,
+.collection-page,
+.person-page,
+.about-page,
+.status-page,
+.site-footer {
+  overflow-wrap: break-word;
+}
+
+/* Paper grain: a faint print texture for large surfaces (decorative, no image request). */
+.paper-grain {
+  background-image:
+    radial-gradient(rgba(37, 34, 32, 0.035) 1px, transparent 1.3px),
+    radial-gradient(rgba(255, 255, 255, 0.22) 1px, transparent 1.3px);
+  background-size: 6px 6px, 9px 9px;
+  background-position: 0 0, 3px 4px;
+}
+
+/* Page sections */
+.section {
+  padding-block: clamp(2.5rem, 6vw, 4.5rem);
+}
+.section + .section {
+  padding-top: 0;
+}
+.section-head {
+  max-width: 44rem;
+  margin-bottom: var(--space-6);
+}
+.section-head h2,
+.section-title {
+  margin: var(--space-2) 0 var(--space-3);
+  font-size: clamp(1.7rem, 1.2rem + 2.2vw, 2.6rem);
+}
+.lede {
+  margin: 0;
+  max-width: 42rem;
+  font-size: clamp(1.05rem, 1rem + 0.3vw, 1.2rem);
+  line-height: 1.6;
+  color: var(--color-ink-muted);
+}
+
+/* Collection and info page intros */
+.page-intro {
+  padding-block: clamp(2.25rem, 6vw, 4.25rem) clamp(1.5rem, 4vw, 2.75rem);
+}
+.page-intro h1 {
+  margin: var(--space-2) 0 var(--space-4);
+  font-size: clamp(2.2rem, 1.4rem + 4vw, 4rem);
+  letter-spacing: -0.02em;
+}
+
+/* External source links (long titles or addresses may break anywhere rather than widen the page) */
+.source-link {
+  overflow-wrap: anywhere;
+  font-weight: 600;
+  color: var(--color-ink);
+  text-decoration-color: rgba(159, 48, 40, 0.55);
+  text-decoration-thickness: 1.5px;
+}
+.source-link:hover {
+  color: var(--color-brick);
+  text-decoration-color: currentColor;
+}
+.source-link__host {
+  font-weight: 400;
+  color: var(--color-ink-muted);
+}
+.source-link__tail {
+  white-space: nowrap;
+}
+.source-link__icon {
+  display: inline-block;
+  margin-left: 0.3em;
+  vertical-align: -0.1em;
+}
+
+/* Quote type labels: Personal quote, Excerpt, or the organization slogan label */
+.type-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.2rem 0.55rem;
+  border-radius: 999px;
+  background: var(--color-ink);
+  color: var(--color-oatmeal);
+  font: 700 0.7rem/1.2 var(--font-sans);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.type-label--excerpt {
+  background: var(--color-ink-muted);
+  color: var(--color-paper);
+}
+.type-label--slogan {
+  background: transparent;
+  color: var(--color-brick);
+  box-shadow: inset 0 0 0 1.5px currentColor;
+}
+
+/* Button sizes (touch targets stay at least 44px tall) */
+.btn-small {
+  min-height: 44px;
+  padding: 0.55rem 1.05rem;
+  font-size: 0.92rem;
+}
+.btn-large {
+  min-height: 52px;
+  padding: 0.85rem 1.6rem;
+  font-size: 1.05rem;
+}
+
+/* Stacked button group */
+.button-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+}
+
+/* Keeps a short phrase, such as one line of the brand mark (JUST VINTAGE), on one line. */
+.nowrap {
+  white-space: nowrap;
+}
+
+/* Sections that receive focus from in-page links are not controls; no focus ring needed. */
+.focus-target:focus {
+  outline: none;
+}

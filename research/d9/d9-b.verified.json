@@ -1,0 +1,1585 @@
+{
+  "slice": "d9-b",
+  "generatedAt": "2026-11-30",
+  "notesForOwner": [
+    "All five organizations say only licensed vendors may use their names, Greek letters and marks on merchandise (see each organization’s licensing entry). Delta claims 1913 as a trademark, Iota lists 1963 as an insignia, and Sigma Gamma Rho registers ΣΓΡ, “Greater Service, Greater Progress” and MCMXXII. Selling these Divine Nine shirts will likely need a license from each organization.",
+    "Brand color rules that affect the customizer: Phi Beta Sigma’s Greek letters may appear only in royal blue or white; Sigma Gamma Rho’s ΣΓΡ only in royal blue and gold (white accents with approval); Iota Phi Theta’s letters and name should never appear on a green or white backdrop (for example the Bone White, Olive and Spruce garments); and Delta does not permit grey, green, brown, pink, purple (except deep violet) or blue as primary or accent colors on licensed merchandise.",
+    "Zeta Phi Beta’s motto is held, not cataloged: Zeta never calls the phrase a motto, and campus pages word it three different ways. Confirm the exact wording with Zeta headquarters. Until then Zeta founder designs have no printable line, because no documented personal quote has been found for any Zeta founder in this slice.",
+    "Lonnie Spruill, Jr. (Iota Phi Theta) was documented as living in July 2023 (official press release) and April 2024 (AFRO), and the official roster checked on November 30, 2026 still does not mark him as transitioned. The project excludes portraits of living people, and putting a living person’s name and words on shirts for sale may need his consent.",
+    "Michael Williams (Iota Phi Theta) is listed by the fraternity as not accounted for, so whether he is living is unknown. The founder images on Iota’s official roster are AI-assisted artistic interpretations, not photographs, and must not be used as portraits.",
+    "The approved A. Langston Taylor mockup prints the Phi Beta Sigma motto as if it were his quote. Its wording matches the fraternity’s Founders page, but the History & Mission page and 2026 Brand Standards use “Culture For Service and Service For Humanity”, which the catalog uses with the label “Phi Beta Sigma motto”.",
+    "The approved Mary Lou Allison Gardner Little mockup labels the slogan SORORITY MOTTO; the sorority calls it its slogan, and the owner asked for “Sigma Gamma Rho slogan”.",
+    "Sigma Gamma Rho’s founding place is now Butler University, Indianapolis, Indiana, as the sorority’s own Key Facts state.",
+    "Official color hex values for Delta Sigma Theta, Phi Beta Sigma, Sigma Gamma Rho and Iota Phi Theta differ from the current catalog palette values; Zeta Phi Beta publishes none, so its values stay approximate."
+  ],
+  "organizations": [
+    {
+      "id": "delta-sigma-theta",
+      "name": "Delta Sigma Theta",
+      "legalName": "Delta Sigma Theta Sorority, Incorporated",
+      "foundingDate": "1913-01-13",
+      "foundingYear": 1913,
+      "foundingYearMatchesBrief": true,
+      "foundedAt": "Howard University, Washington, D.C.",
+      "founderGroupName": null,
+      "founderCount": 22,
+      "colors": [
+        {
+          "name": "Crimson",
+          "hex": "#910811"
+        },
+        {
+          "name": "Deep Cream",
+          "hex": "#F2DAB2"
+        }
+      ],
+      "colorsSourceUrl": "https://www.deltasigmatheta.org/documents/CVP/DST%20Merchandise%20Brand%20Guide.pdf",
+      "colorsEvidence": [
+        "The colors, crimson red and deep cream, are the official colors of Delta Sigma Theta Sorority, Incorporated."
+      ],
+      "colorsNotes": "Hex values are the guide’s own swatches on its Color Palette page (crimson: R 145 G 8 B 17, Hex #910811, PMS P 50-8 U; deep cream: R 242 G 218 B 178, Hex #f2dab2, PMS 7506 C), read from the rendered page because the swatch text is not in the PDF text layer. The guide names the official colors “crimson red and deep cream”, so the second color is named Deep Cream after its swatch. The guide also lists Delta red #b12028 as a primary color.",
+      "officialSiteUrl": "https://www.deltasigmatheta.org/",
+      "founderRosterUrl": "https://www.deltasigmatheta.org/about-delta/",
+      "foundingSourceUrl": "https://www.deltasigmatheta.org/",
+      "foundingEvidence": "Delta Sigma Theta Sorority, Incorporated was founded on January 13, 1913, by 22 collegiate women at Howard University to promote academic excellence and provide assistance to those in need.",
+      "rosterEvidence": "Our Founders Osceola Macarthy Adams Marguerite Young Alexander Winona Cargile Alexander Ethel Cuff Black Bertha Pitts Campbell Zephyr Chisom Carter Edna Brown Coleman Jessie McGuire Dent Frederica Chase Dodd Myra Davis Hemmings Olive C. Jones Jimmie Bugg Middleton Pauline Oberdorfer Minor Vashti Turley Murphy Naomi Sewell Richardson Mamie Reddy Rose Eliza Pearl Shippen Florence Letcher Toms Ethel Carr Watson Wertie Blackwell Weaver Madree Penn White Edith Motte Young",
+      "nphcYearEvidence": {
+        "sourceUrl": "https://www.nphchq.com/our-history/",
+        "evidence": "1913 Delta Sigma Theta Sorority, Inc."
+      },
+      "slogans": [
+        {
+          "id": "delta-sigma-theta-motto",
+          "text": "Intelligence is the Torch of Wisdom",
+          "label": "Delta Sigma Theta motto",
+          "sourceUrl": "https://www.deltasigmatheta.org/documents/CVP/DST%20Merchandise%20Brand%20Guide.pdf",
+          "sourceTitle": "Delta Sigma Theta Sorority, Inc., Merchandise Brand Guide (Certified Vendor Program), Brand Identity page",
+          "evidence": "The National Crest is crimson and cream and is a graphic representation of the Sorority's Motto \"Intelligence is the Torch of Wisdom.\"",
+          "notes": "The sorority's homepage also shows these words as a heading; its HTML text is \"Intelligence is the torch of wisdom\" and CSS displays it in capitals. The brand guide is the source that names it the Motto and uses the capitalization above, which campus pages (for example Florida Atlantic University) also use.",
+          "verification": {
+            "verdict": "confirmed",
+            "checkedUrl": "https://www.deltasigmatheta.org/documents/CVP/DST%20Merchandise%20Brand%20Guide.pdf",
+            "notes": "Wording, capitalization and the “Motto” label match the Brand Identity page of the guide (title “DST Merchandise Brand Guide - DRMC Edited FINAL April 2026”)."
+          }
+        }
+      ],
+      "licensing": {
+        "sourceUrl": "https://www.deltasigmatheta.org/documents/CVP/DST%20Merchandise%20Brand%20Guide.pdf",
+        "evidence": "The National Crest and other Delta brand elements, including Delta’s trade names, colors, logos, and other indicia of the Sorority, as defined in this Guide (individually, “Delta Mark” and collectively “Delta Marks”), can be used on Delta paraphernalia and merchandise, by approved licensed vendors, otherwise known as “licensees.”",
+        "relatedEvidence": [
+          {
+            "sourceUrl": "https://www.deltasigmatheta.org/wp-content/uploads/2021/05/Delta-Sigma-Theta-Sorority-Inc.-SCHEDULE-B-Common-Law-Trademarks.pdf",
+            "evidence": "3. 1913 Since 1913.",
+            "notes": "Delta's list of common-law trademarks includes 1913, the year printed on the Delta sleeve."
+          },
+          {
+            "sourceUrl": "https://www.deltasigmatheta.org/documents/CVP/DST%20Merchandise%20Brand%20Guide.pdf",
+            "evidence": "1913 ™",
+            "notes": "The Merchandise Brand Guide’s list of Delta word marks also shows 1913 with a trademark symbol."
+          }
+        ],
+        "brandRules": [
+          {
+            "sourceUrl": "https://www.deltasigmatheta.org/documents/CVP/DST%20Merchandise%20Brand%20Guide.pdf",
+            "evidence": "Only in connection with brand merchandise, Delta does not permit the use of the colors grey, green, brown, pink, purple (except deep violet), and blue and the print patterns of houndstooth, polka-dots, and plaid as primary or accent colors and patterns on licensed merchandise."
+          }
+        ]
+      },
+      "verification": {
+        "verdict": "corrected",
+        "checkedUrl": "https://www.deltasigmatheta.org/about-delta/",
+        "notes": "Roster: the official About page lists exactly 22 founders and every name matches the draft, with none missing or extra. Founding date (January 13, 1913), Howard University and the legal name are confirmed on the official homepage; 1913 matches the brief and the NPHC page. Motto wording, capitalization and the “Motto” label are confirmed in the Merchandise Brand Guide. Colors are confirmed on the rendered Color Palette page; the second color is renamed from Cream to Deep Cream to match the swatch its hex comes from. The licensing sentence and the Schedule B entry for 1913 are confirmed, and the guide’s word-mark list also shows 1913 as a trademark. All 22 founders’ dates match the Delaware Public Archives exhibit (Handbook of Texas for Dodd, Texas Historical Commission for Hemmings, HistoryLink for Campbell). Founder change: Osceola Macarthy Adams’s bio no longer repeats Black Enterprise’s “one of the first Black actresses to appear on Broadway”, a broad superlative not backed by an archive or institutional source."
+      }
+    },
+    {
+      "id": "phi-beta-sigma",
+      "name": "Phi Beta Sigma",
+      "legalName": "Phi Beta Sigma Fraternity, Inc.",
+      "foundingDate": "1914-01-09",
+      "foundingYear": 1914,
+      "foundingYearMatchesBrief": true,
+      "foundedAt": "Howard University, Washington, D.C.",
+      "founderGroupName": null,
+      "founderCount": 3,
+      "colors": [
+        {
+          "name": "Royal Blue",
+          "hex": "#164F90"
+        },
+        {
+          "name": "Pure White",
+          "hex": "#FFFFFF"
+        }
+      ],
+      "colorsSourceUrl": "https://phibetasigma1914.org/wp-content/uploads/2026/09/%CE%A6%CE%92%CE%A3_BrandStandards_Rev2026.09.09.pdf",
+      "colorsEvidence": [
+        "Consistent use of our colors (Royal Blue and Pure White), symbols, and logos ensures that Phi Beta Sigma is easily recognizable across all platforms",
+        "R022 G079 B144",
+        "HEX #164f90",
+        "HEX #ffffff"
+      ],
+      "colorsNotes": "From the fraternity's Brand Standards (revised 2026-09-09), Color Codes page: Royal Blue CMYK C096 M070 Y013 K002, RGB R022 G079 B144, HEX #164f90; Pure White HEX #ffffff (the guide prints its RGB as R000 G000 B000, an apparent typo).",
+      "officialSiteUrl": "https://phibetasigma1914.org/",
+      "founderRosterUrl": "https://phibetasigma1914.org/our-founders/",
+      "foundingSourceUrl": "https://phibetasigma1914.org/about-history/",
+      "foundingEvidence": "Phi Beta Sigma Fraternity was founded at Howard University in Washington, D.C., January 9, 1914, by three young African-American male students.",
+      "rosterEvidence": "The Founders, Honorable A. Langston Taylor, Honorable Leonard F. Morse, and Honorable Charles I. Brown, wanted to organize a Greek letter fraternity that would truly exemplify the ideals of brotherhood, scholarship, and service.",
+      "rosterEvidenceSourceUrl": "https://phibetasigma1914.org/about-history/",
+      "nphcYearEvidence": {
+        "sourceUrl": "https://www.nphchq.com/our-history/",
+        "evidence": "1914 Phi Beta Sigma Fraternity, Inc."
+      },
+      "slogans": [
+        {
+          "id": "phi-beta-sigma-motto",
+          "text": "Culture For Service and Service For Humanity",
+          "label": "Phi Beta Sigma motto",
+          "sourceUrl": "https://phibetasigma1914.org/about-history/",
+          "sourceTitle": "Phi Beta Sigma Fraternity, Inc., History & Mission",
+          "evidence": "This deep conviction was mirrored in the Fraternity’s motto, “Culture For Service and Service For Humanity”.",
+          "notes": "The 2026 Brand Standards use the same capitalization; the fraternity's University Guide writes \"Culture for Service and Service for Humanity\". The official Founders page says Founder Taylor coined the motto and renders it \"Culture for Service, Service for Humanity.\", which is the wording on the approved A. Langston Taylor mockup. Show it as the fraternity's motto, never as Taylor's personal quote.",
+          "variants": [
+            {
+              "text": "Culture for Service, Service for Humanity.",
+              "sourceUrl": "https://phibetasigma1914.org/our-founders/",
+              "evidence": "Founder Taylor coined the Fraternity’s motto: “Culture for Service, Service for Humanity.”"
+            },
+            {
+              "text": "Culture for Service and Service for Humanity",
+              "sourceUrl": "https://phibetasigma1914.org/wp-content/uploads/2026/11/Phi-Beta-Sigma-Fraternity-University-Guide_Final-1.pdf",
+              "evidence": "This conviction is highlighted in our motto, “Culture for Service and Service for Humanity.”"
+            }
+          ],
+          "verification": {
+            "verdict": "confirmed",
+            "checkedUrl": "https://phibetasigma1914.org/about-history/",
+            "notes": "Exact wording and capitalization confirmed on the History & Mission page and in the 2026 Brand Standards. The Founders page wording “Culture for Service, Service for Humanity.” (the approved mockup’s wording) is also official and stays recorded as a variant."
+          }
+        }
+      ],
+      "licensing": {
+        "sourceUrl": "https://phibetasigma1914.org/resources/brand-standards/",
+        "evidence": "The right to create logos, icons, or visually identifiable images that will represent the Fraternity is given directly to the Fraternity and any subsequent creations must be approved by the Fraternity.",
+        "brandRules": [
+          {
+            "sourceUrl": "https://phibetasigma1914.org/wp-content/uploads/2026/09/%CE%A6%CE%92%CE%A3_BrandStandards_Rev2026.09.09.pdf",
+            "evidence": "The letters “Phi Beta Sigma” are only be displayed in royal blue and/or pure white on apparel, merchandise, marketing, and communications.",
+            "notes": "Applies to the ΦΒΣ sleeve letters: royal blue or white ink only."
+          }
+        ]
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "checkedUrl": "https://phibetasigma1914.org/our-founders/",
+        "notes": "Roster: the official Founders page and the History & Mission page list the same three founders (A. Langston Taylor, Leonard F. Morse, Charles I. Brown); spellings and life dates match. Founding date January 9, 1914 at Howard University is confirmed on the History & Mission page; 1914 matches the brief and NPHC. The motto “Culture For Service and Service For Humanity” is confirmed with this capitalization on the History & Mission page and in the 2026 Brand Standards, which call it the fraternity’s motto. Royal Blue #164f90 (R022 G079 B144) and Pure White #ffffff are confirmed on the Color Codes page. The licensing sentence is confirmed on the Brand Standards page. All founder bio sentences are supported; Taylor’s bio now uses “was” instead of “is”."
+      }
+    },
+    {
+      "id": "zeta-phi-beta",
+      "name": "Zeta Phi Beta",
+      "legalName": "Zeta Phi Beta Sorority, Incorporated",
+      "foundingDate": "1920-01-16",
+      "foundingYear": 1920,
+      "foundingYearMatchesBrief": true,
+      "foundedAt": "Howard University, Washington, D.C.",
+      "founderGroupName": "Five Pearls",
+      "founderGroupEvidence": "soon after the light of Zeta shone through our Five Pearls, twenty-five women were eager to join the Zeta movement.",
+      "founderCount": 5,
+      "colors": [
+        {
+          "name": "Royal Blue",
+          "hex": "#1F3F99"
+        },
+        {
+          "name": "Pure White",
+          "hex": "#FFFFFF"
+        }
+      ],
+      "colorsSourceUrl": "https://www.fau.edu/campus/student-life/fslife/chapters/zeta-phi-beta/",
+      "colorsEvidence": [
+        "Colors: Royal Blue & Pure White"
+      ],
+      "colorsHexIsApproximation": true,
+      "colorsNotes": "The sorority's own site does not publish its colors or hex values. Color names are from a university page; Illinois, Kent State and Montevallo campus pages say \"Royal Blue and White\". Hex values are approximations (the catalog's existing values), not official.",
+      "officialSiteUrl": "https://zphib1920.org/",
+      "founderRosterUrl": "https://zphib1920.org/about/founders-first-initiates/",
+      "foundingSourceUrl": "https://zphib1920.org/about/our-history/",
+      "foundingEvidence": "Zeta Phi Beta Sorority, Incorporated was founded on January 16, 1920, at Howard University, Washington, D.C.",
+      "nphcYearEvidence": {
+        "sourceUrl": "https://www.nphchq.com/our-history/",
+        "evidence": "1920 Zeta Phi Beta Sorority, Inc."
+      },
+      "slogans": [],
+      "licensing": {
+        "sourceUrl": "https://zphib1920.org/how-to-become-a-licensed-vendor/",
+        "evidence": "If you are interested in becoming a certified vendor for Zeta Phi Beta Sorority, Incorporated, please contact our Licensing Partner or begin the application process using the portal below."
+      },
+      "sloganNotes": "No organization slogan is cataloged for Zeta Phi Beta. The candidate motto is in the top-level rejected list until the sorority confirms its official wording and label.",
+      "verification": {
+        "verdict": "corrected",
+        "checkedUrl": "https://zphib1920.org/about/founders-first-initiates/",
+        "notes": "Roster: the official Founders & First Initiates page lists five founders and every name matches; “Five Pearls” is confirmed there. Founding date January 16, 1920 at Howard University and the legal name are confirmed on the official history page; 1920 matches the brief and NPHC. Motto moved to rejected: no Zeta page or document checked (homepage, history, founders, membership pages, website guidelines, 2022 Diversity Statement, Campus Professionals Guide, 2025-26 Campus Professionals Resource Guide) labels any phrase a motto; Zeta’s own documents write the phrase both “community-conscious” and “community conscious”; and university pages give three different wordings. Colors: names come from a Florida Atlantic University page (Illinois and Montevallo say Royal Blue and White); the sorority publishes no hex values, so the hex values remain approximations. The licensing sentence is confirmed. Founder dates were added from a 2016 Hastings Women’s Law Journal article that cites Matthew W. Hughey’s chapter in Black Greek-Letter Organizations in the Twenty-First Century (University Press of Kentucky, 2008)."
+      }
+    },
+    {
+      "id": "sigma-gamma-rho",
+      "name": "Sigma Gamma Rho",
+      "legalName": "Sigma Gamma Rho Sorority, Inc.",
+      "foundingDate": "1922-11-12",
+      "foundingYear": 1922,
+      "foundingYearMatchesBrief": true,
+      "foundedAt": "Butler University, Indianapolis, Indiana",
+      "foundedAtNotes": "The official Her Story page states this in its Key Facts and also says the sorority is the only NPHC sorority “founded at the Butler University”. Its narrative paragraph says the sorority “was organized on November 12, 1922, in Indianapolis, Indiana” and became an incorporated national collegiate sorority on December 30, 1929, when the Alpha chapter at Butler was chartered.",
+      "founderGroupName": null,
+      "founderCount": 7,
+      "colors": [
+        {
+          "name": "Royal Blue",
+          "hex": "#2041A5"
+        },
+        {
+          "name": "Gold",
+          "hex": "#DFB136"
+        }
+      ],
+      "colorsSourceUrl": "https://sgrho1922.org/wp-content/uploads/2026/07/SGR-Brand-Guidelines-FY2027.pdf",
+      "colorsEvidence": [
+        "Sigma Gamma Rho Sorority, Inc. proudly represents its brand through royal blue and gold",
+        "Royal Blue Pantone 19-4053 TCX Print: C-100 M-89 Y-0 K-0 Digital: R-32 G-65 B-165 Web: HEX #2041A5",
+        "Gold Pantone 13-0757 TCX For Soror & Philo Use Print: C-0 M-21 Y-76 K-13 Digital: R-223 G-177 B-54 Web: HEX #DFB136",
+        "Sorority Colors: Royal Blue and Gold"
+      ],
+      "colorsNotes": "From \"A Greater Foundation: Abbreviated Brand Guidelines\" (effective July 2026), Brand Colors box on page 1. Transcribed from the rendered page because the PDF text layer is outlined. Yellow Gold #FFD700 is designated for the Rhoer Club only.",
+      "officialSiteUrl": "https://sgrho1922.org/",
+      "founderRosterUrl": "https://sgrho1922.org/our-founders/",
+      "foundingSourceUrl": "https://sgrho1922.org/her-story/",
+      "foundingEvidence": "Sigma Gamma Rho Sorority, Inc. was organized on November 12, 1922, in Indianapolis, Indiana, by seven young educators: Mary Lou Allison Gardner Little, Dorothy Hanley Whiteside, Vivian Irene White Marbury, Nannie Mae Gahn Johnson, Hattie Mae Annette Dulin Redford, Bessie Mae Downey Rhoades Martin, and Cubena McClure.",
+      "nphcYearEvidence": {
+        "sourceUrl": "https://www.nphchq.com/our-history/",
+        "evidence": "1922 Sigma Gamma Rho Sorority, Inc."
+      },
+      "slogans": [
+        {
+          "id": "sigma-gamma-rho-slogan",
+          "text": "Greater Service, Greater Progress",
+          "label": "Sigma Gamma Rho slogan",
+          "sourceUrl": "https://sgrho1922.org/",
+          "sourceTitle": "Sigma Gamma Rho Sorority, Inc., official homepage",
+          "evidence": "Sigma Gamma Rho’s commitment to service is expressed in its slogan, “Greater Service, Greater Progress.”",
+          "notes": "The same sentence appears on the official Her Story page. The FY2027 Brand Guidelines list \"Greater Service, Greater Progress\" as a registered word mark. The approved mockup prints the small label SORORITY MOTTO; the sorority calls it its slogan and the owner asked for the label \"Sigma Gamma Rho slogan\".",
+          "verification": {
+            "verdict": "confirmed",
+            "checkedUrl": "https://sgrho1922.org/",
+            "notes": "Exact wording on the homepage and Her Story page; the Her Story Key Facts list “Sorority Slogan: Greater Service, Greater Progress”."
+          },
+          "relatedEvidence": [
+            {
+              "sourceUrl": "https://sgrho1922.org/her-story/",
+              "evidence": "Sorority Slogan: Greater Service, Greater Progress"
+            }
+          ]
+        }
+      ],
+      "licensing": {
+        "sourceUrl": "https://sgrho1922.org/vendors/",
+        "evidence": "To verify whether a vendor is officially authorized to sell products using our intellectual property, please use our Official Licensed Vendor Directory.",
+        "relatedEvidence": [
+          {
+            "sourceUrl": "https://sgrho1922.org/vendors/",
+            "evidence": "Licensees must submit mockups of all licensed products for artwork review before launch."
+          }
+        ],
+        "notes": "New vendor applications are reviewed once a year (January 1 to March 30), though Tier 1 partner vendor applications may be considered at any time, and organizations can also request permission through the sorority’s Help Center. The FY2027 Brand Guidelines list ΣΓΡ, “Greater Service, Greater Progress” and MCMXXII as registered word marks and say the wordmark “can only be rendered in royal blue and gold, and with approval, accents of white.”"
+      },
+      "foundedAtEvidence": "Established: November 12, 1922, at Butler University, Indianapolis, Indiana",
+      "foundedAtSourceUrl": "https://sgrho1922.org/her-story/",
+      "colorsEvidenceNotes": "The first three snippets are transcribed from the rendered Brand Guidelines page 1 (the PDF has no text layer); the last is from the official Her Story page.",
+      "verification": {
+        "verdict": "corrected",
+        "checkedUrl": "https://sgrho1922.org/our-founders/",
+        "notes": "Roster: the official Our Founders page and the Her Story page list the same seven founders, and every name matches the draft. foundedAt is corrected from “Indianapolis, Indiana” to “Butler University, Indianapolis, Indiana” per the official Key Facts. Founding date November 12, 1922 and the legal name are confirmed; 1922 matches the brief and NPHC. The slogan wording is confirmed on the homepage and Her Story page (the sorority calls it “its slogan”), so the label “Sigma Gamma Rho slogan” fits both the owner’s rule and the sorority’s term. Colors are confirmed on the rendered Brand Guidelines page 1 (Royal Blue #2041A5 from R-32 G-65 B-165; Gold #DFB136 from R-223 G-177 B-54), and the word-mark list on page 2 is confirmed. The licensing sentences are confirmed. Founder changes: Dorothy Hanley Whiteside’s bio is rewritten (the “first female newspaper carrier in 1914 while in high school” detail conflicts with her 1914 move to Indianapolis at age 9 and her 1922 high school graduation, and she retired in 1951 before returning to teach from 1959 to 1970), and birth years are added from the 2016 Hastings Women’s Law Journal article, which cites Bernadette Pruitt and others in Black Greek-Letter Organizations in the Twenty-First Century (University Press of Kentucky, 2008)."
+      }
+    },
+    {
+      "id": "iota-phi-theta",
+      "name": "Iota Phi Theta",
+      "legalName": "Iota Phi Theta Fraternity, Incorporated",
+      "foundingDate": "1963-09-19",
+      "foundingYear": 1963,
+      "foundingYearMatchesBrief": true,
+      "foundedAt": "Morgan State College (now Morgan State University), Baltimore, Maryland",
+      "founderGroupName": null,
+      "founderGroupNotes": "The fraternity styles them \"The Honorable Founders of Iota Phi Theta\" rather than using a group name.",
+      "founderCount": 12,
+      "colors": [
+        {
+          "name": "Charcoal Brown",
+          "hex": "#363531"
+        },
+        {
+          "name": "Gilded Gold",
+          "hex": "#AF8837"
+        }
+      ],
+      "colorsSourceUrl": "https://iotaphitheta.org/wp-content/uploads/2023/02/BrandingGuide2023.pdf",
+      "colorsEvidence": [
+        "Per Article I, Section 3 of our Bylaws, “the official colors of the Fraternity shall be Charcoal Brown and Gilded Gold.”",
+        "OFFICIAL COLORS #363531 Charcoal Brown #AF8837 Gilded Gold"
+      ],
+      "colorsNotes": "From the Iota Phi Theta Brand Style Guide (2023), Purpose page and Official Colors page, transcribed from the rendered pages (the PDF is image-only). The guide's alternate palette is Brown #462416 and Gold #EEB329.",
+      "officialSiteUrl": "https://iotaphitheta.org/",
+      "founderRosterUrl": "https://iotaphitheta.org/founders/",
+      "foundingSourceUrl": "https://iotaphitheta.org/founders/",
+      "foundingEvidence": "On September 19, 1963, at Morgan State College (now Morgan State University), 12 students founded what is now one of the nation's largest, predominantly African-American social service fraternities: Iota Phi Theta Fraternity, Incorporated ®.",
+      "rosterEvidence": "The Honorable Founders of Iota Phi Theta® are: *denotes Founders who have transitioned into our Alpha Iota Omega Memorial Chapter. **denotes Founders who are not accounted for.",
+      "nphcYearEvidence": {
+        "sourceUrl": "https://www.nphchq.com/our-history/",
+        "evidence": "1963 Iota Phi Theta Fraternity, Inc."
+      },
+      "slogans": [
+        {
+          "id": "iota-phi-theta-motto",
+          "text": "Building a Tradition, Not Resting Upon One!",
+          "label": "Iota Phi Theta motto",
+          "sourceUrl": "https://iotaphitheta.org/historical-overview/",
+          "sourceTitle": "Iota Phi Theta Fraternity, Inc., Historical Overview",
+          "evidence": "Additionally, they conceived the Fraternity's motto, \"Building a Tradition, Not Resting Upon One!\"",
+          "notes": "The homepage uses the same words in running text ending with a period: \"dedicated to its founders’ vision of Building a Tradition, Not Resting Upon One.\"",
+          "verification": {
+            "verdict": "confirmed",
+            "checkedUrl": "https://iotaphitheta.org/historical-overview/",
+            "notes": "Exact wording, with the exclamation point, appears twice on the Historical Overview."
+          }
+        }
+      ],
+      "licensing": {
+        "sourceUrl": "https://iotaphitheta.org/become-a-vendor/",
+        "evidence": "Iota Phi Theta Fraternity, Inc., claims exclusive ownership to its trademarks, and only licensed vendors have the right to use these marks commercially.",
+        "brandRules": [
+          {
+            "sourceUrl": "https://iotaphitheta.org/wp-content/uploads/2023/02/BrandingGuide2023.pdf",
+            "evidence": "Green and white are not the official colors of Iota Phi Theta Fraternity, Inc., and our letters, written name, and shield should never appear on a backdrop with those colors.",
+            "notes": "Transcribed from the rendered “What NOT to do” page (image-only PDF). The guide’s Insignia page also shows 1963."
+          }
+        ]
+      },
+      "founderImagesNote": {
+        "sourceUrl": "https://iotaphitheta.org/founders/",
+        "evidence": "The illustrative images of the Founders of Iota Phi Theta Fraternity, Inc. presented here were developed using historical reference photographs in combination with digital restoration, machine-learning, generative design, and de-aging techniques.",
+        "notes": "The founder images on the official roster are AI-assisted artistic interpretations, not photographs; do not use them as portraits."
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "checkedUrl": "https://iotaphitheta.org/founders/",
+        "notes": "Roster: the official Founders page lists 12 founders and every name matches the draft (the Historical Overview lists the same 12); 10 carry the transitioned marker, Michael Williams carries the not-accounted-for marker, and Lonnie Spruill, Jr. carries neither. Founding date September 19, 1963 at Morgan State College and the legal name are confirmed; 1963 matches the brief and NPHC. The motto “Building a Tradition, Not Resting Upon One!” is confirmed on the Historical Overview, which calls it the fraternity’s motto. Colors are confirmed on the rendered Brand Style Guide (Official Colors: #363531 Charcoal Brown, #AF8837 Gilded Gold; bylaws sentence on the Purpose page). The licensing sentence is confirmed. The guide lists 1963 as an insignia and says the letters and name should never appear on a green or white backdrop. The official Founders page says its founder images are AI-assisted artistic interpretations."
+      }
+    }
+  ],
+  "founders": [
+    {
+      "personId": "osceola-macarthy-adams",
+      "displayName": "Osceola Macarthy Adams",
+      "organizationId": "delta-sigma-theta",
+      "born": 1890,
+      "died": 1983,
+      "role": "One of the 22 founders of Delta Sigma Theta",
+      "bio": "Osceola Macarthy Adams was one of the 22 Howard University students who founded Delta Sigma Theta in 1913. She later moved to New York, where she acted on Broadway under the stage name Osceola Archer and also directed plays. In 1978 Delta Sigma Theta named an arts award, The Osceola, in her honor.",
+      "bioSourceUrl": "https://www.blackenterprise.com/delta-sigma-theta-co-founder-osceola-macarthy-adams-to-receive-historical-marker-in-her-hometown/",
+      "bioEvidence": [
+        "While attending the HBCU, Macarthy Adams and 21 other women founded Delta Sigma Theta sorority on Jan. 13, 1913.",
+        "After graduating college, Macarthy Adams relocated to New York, where she became one of the first Black actresses to appear on Broadway.",
+        "Macarthy Adams, also known by her stage name, Osceola Archer, starred in several popular stage productions",
+        "Her directing credits include The Glass Menagerie, A Streetcar Named Desire, and The Diary of Ann Frank.",
+        "In 1978, Delta Sigma Theta named an award after the actress. The sorority presents “The Osceola” to members who have made significant accomplishments in the arts."
+      ],
+      "founderSourceUrl": "https://www.deltasigmatheta.org/about-delta/",
+      "evidence": "Osceola Macarthy Adams",
+      "datesSourceUrl": "https://archivesfiles.delaware.gov/online-exhibits/delta-sigma-theta/dst-history.html",
+      "datesEvidence": "Osceola Macarthy Adams Birth Albany, Georgia June 13, 1890 Death New York City, New York November 20, 1983 (aged 93)",
+      "existingCatalogPerson": false,
+      "quotes": [],
+      "verificationNotes": "Bio corrected: dropped “one of the first Black actresses to appear on Broadway” (a broad magazine superlative; Black performers appeared on Broadway well before her career) and kept only what the source states directly."
+    },
+    {
+      "personId": "marguerite-young-alexander",
+      "displayName": "Marguerite Young Alexander",
+      "organizationId": "delta-sigma-theta",
+      "born": 1889,
+      "died": 1954,
+      "role": "One of the 22 founders of Delta Sigma Theta",
+      "bio": "Marguerite Young Alexander was one of the 22 Howard University women who founded Delta Sigma Theta on January 13, 1913.",
+      "bioSourceUrl": "https://archivesfiles.delaware.gov/online-exhibits/delta-sigma-theta/dst-history.html",
+      "bioEvidence": [
+        "On January 13, 1913, Delta Sigma Theta Sorority, Inc. was founded by twenty-two women at Howard University in Washington, D.C.",
+        "Delta Sigma Theta Founding Sorors"
+      ],
+      "founderSourceUrl": "https://www.deltasigmatheta.org/about-delta/",
+      "evidence": "Marguerite Young Alexander",
+      "datesSourceUrl": "https://archivesfiles.delaware.gov/online-exhibits/delta-sigma-theta/dst-history.html",
+      "datesEvidence": "Marguerite Young Alexander Birth Springfield, Illinois March 1, 1889 Death Chicago, Illinois December 3, 1954 (aged 65)",
+      "existingCatalogPerson": false,
+      "quotes": []
+    },
+    {
+      "personId": "winona-cargile-alexander",
+      "displayName": "Winona Cargile Alexander",
+      "organizationId": "delta-sigma-theta",
+      "born": 1893,
+      "died": 1984,
+      "role": "One of the 22 founders of Delta Sigma Theta",
+      "bio": "Winona Cargile Alexander was one of the 22 Howard University women who founded Delta Sigma Theta on January 13, 1913. Before the founding she was an elected officer of Alpha Kappa Alpha’s Alpha chapter at Howard, serving as custodian.",
+      "bioSourceUrl": "https://archivesfiles.delaware.gov/online-exhibits/delta-sigma-theta/dst-history.html",
+      "bioEvidence": [
+        "On January 13, 1913, Delta Sigma Theta Sorority, Inc. was founded by twenty-two women at Howard University in Washington, D.C.",
+        "including the elected officers of Alpha Kappa Alpha: Myra Davis Hemmings, president; Ethel Cuff Black, vice-president; Edith Motte Young, secretary; Jessie McGuire Dent, corresponding secretary; Winona Cargile Alexander, custodian; Frederica Chase Dodd, sergeant-at-arms; and Pauline Oberdorfer Minor, treasurer."
+      ],
+      "founderSourceUrl": "https://www.deltasigmatheta.org/about-delta/",
+      "evidence": "Winona Cargile Alexander",
+      "datesSourceUrl": "https://archivesfiles.delaware.gov/online-exhibits/delta-sigma-theta/dst-history.html",
+      "datesEvidence": "Winona Cargile Alexander Birth Columbus, Georgia June 21, 1893 Death Jacksonville, Florida October 16, 1984 (aged 91)",
+      "existingCatalogPerson": false,
+      "quotes": []
+    },
+    {
+      "personId": "ethel-cuff-black",
+      "displayName": "Ethel Cuff Black",
+      "organizationId": "delta-sigma-theta",
+      "born": 1890,
+      "died": 1977,
+      "role": "One of the 22 founders of Delta Sigma Theta",
+      "bio": "Born in Wilmington, Delaware, Ethel Cuff Black was vice president of Alpha Kappa Alpha at Howard University before voting to reorganize the sorority and forming Delta Sigma Theta with 21 other women. She later taught for more than 27 years at P.S. 108 in Queens, New York, where she was the first African American teacher on its staff.",
+      "bioSourceUrl": "https://archivesfiles.delaware.gov/online-exhibits/delta-sigma-theta/ethel-cuff-black.html",
+      "bioEvidence": [
+        "Ethel Cuff Black was born on October 17, 1890 in Wilmington, Delaware.",
+        "During college, she was also the vice-president of Alpha Kappa Alpha, but later voted to reorganize the sorority and formed Delta Sigma Theta with 21 other women.",
+        "For over 27 years, she taught at P. S. 108 in Richmond Hills, Queens, N. Y. where she was the first African American teacher on its staff."
+      ],
+      "founderSourceUrl": "https://www.deltasigmatheta.org/about-delta/",
+      "evidence": "Ethel Cuff Black",
+      "datesSourceUrl": "https://archivesfiles.delaware.gov/online-exhibits/delta-sigma-theta/ethel-cuff-black.html",
+      "datesEvidence": [
+        "Ethel Cuff Black was born on October 17, 1890 in Wilmington, Delaware.",
+        "At the age of 86, she passed away on September 17, 1977 at the Franklin Nursing Home in Flushing, New York"
+      ],
+      "existingCatalogPerson": false,
+      "quotes": []
+    },
+    {
+      "personId": "bertha-pitts-campbell",
+      "displayName": "Bertha Pitts Campbell",
+      "organizationId": "delta-sigma-theta",
+      "born": 1889,
+      "died": 1990,
+      "role": "One of the 22 founders of Delta Sigma Theta",
+      "bio": "Bertha Pitts Campbell was one of 22 young women at Howard University who founded Delta Sigma Theta in 1913, the year she graduated and marched in the women’s suffrage parade in Washington, D.C. After moving to Seattle in 1923, she helped organize the Seattle Urban League and in 1942 helped form the Christian Friends for Racial Equality.",
+      "bioSourceUrl": "https://historylink.org/file/28",
+      "bioEvidence": [
+        "She was also one of 22 young women at Howard University in 1913 who founded the Delta Sigma Theta sorority, one of the largest African American sororities.",
+        "She entered the school in 1909, and graduated in 1913, the year her sorority was founded and the year she marched with the suffragettes down the streets of the nation's capital.",
+        "The couple moved to Seattle in 1923 when Earl Campbell found employment at the Immigration Station there.",
+        "helping to organize the Seattle Urban League in the early 1930s and serving on its first board.",
+        "In 1942, she and a group of women from the Council of Churches formed the Christian Friends for Racial Equality,"
+      ],
+      "founderSourceUrl": "https://www.deltasigmatheta.org/about-delta/",
+      "evidence": "Bertha Pitts Campbell",
+      "datesSourceUrl": "https://historylink.org/file/28",
+      "datesEvidence": [
+        "Campbell, Bertha Pitts (1889-1990)",
+        "Bertha Pitts Campbell died on April 2, 1990."
+      ],
+      "existingCatalogPerson": true,
+      "quotes": []
+    },
+    {
+      "personId": "zephyr-chisom-carter",
+      "displayName": "Zephyr Chisom Carter",
+      "organizationId": "delta-sigma-theta",
+      "born": 1891,
+      "died": 1976,
+      "role": "One of the 22 founders of Delta Sigma Theta",
+      "bio": "Zephyr Chisom Carter was one of the 22 Howard University women who founded Delta Sigma Theta on January 13, 1913.",
+      "bioSourceUrl": "https://archivesfiles.delaware.gov/online-exhibits/delta-sigma-theta/dst-history.html",
+      "bioEvidence": [
+        "On January 13, 1913, Delta Sigma Theta Sorority, Inc. was founded by twenty-two women at Howard University in Washington, D.C.",
+        "Delta Sigma Theta Founding Sorors"
+      ],
+      "founderSourceUrl": "https://www.deltasigmatheta.org/about-delta/",
+      "evidence": "Zephyr Chisom Carter",
+      "datesSourceUrl": "https://archivesfiles.delaware.gov/online-exhibits/delta-sigma-theta/dst-history.html",
+      "datesEvidence": "Zephyr Chisom Carter Birth Texas, USA November 14, 1891 Death Los Angeles, California September 8, 1976 (aged 84)",
+      "existingCatalogPerson": false,
+      "quotes": []
+    },
+    {
+      "personId": "edna-brown-coleman",
+      "displayName": "Edna Brown Coleman",
+      "organizationId": "delta-sigma-theta",
+      "born": 1895,
+      "died": 1919,
+      "role": "One of the 22 founders of Delta Sigma Theta",
+      "bio": "Edna Brown Coleman was one of the 22 Howard University women who founded Delta Sigma Theta on January 13, 1913.",
+      "bioSourceUrl": "https://archivesfiles.delaware.gov/online-exhibits/delta-sigma-theta/dst-history.html",
+      "bioEvidence": [
+        "On January 13, 1913, Delta Sigma Theta Sorority, Inc. was founded by twenty-two women at Howard University in Washington, D.C.",
+        "Delta Sigma Theta Founding Sorors"
+      ],
+      "founderSourceUrl": "https://www.deltasigmatheta.org/about-delta/",
+      "evidence": "Edna Brown Coleman",
+      "datesSourceUrl": "https://archivesfiles.delaware.gov/online-exhibits/delta-sigma-theta/dst-history.html",
+      "datesEvidence": "Edna Brown Coleman Birth Washington, D.C. June 25, 1895 Death Washington, D.C. September 25, 1919 (aged 24)",
+      "existingCatalogPerson": false,
+      "quotes": []
+    },
+    {
+      "personId": "jessie-mcguire-dent",
+      "displayName": "Jessie McGuire Dent",
+      "organizationId": "delta-sigma-theta",
+      "born": 1891,
+      "died": 1948,
+      "role": "One of the 22 founders of Delta Sigma Theta",
+      "bio": "Jessie McGuire Dent was one of the 22 Howard University women who founded Delta Sigma Theta on January 13, 1913. Before the founding she was an elected officer of Alpha Kappa Alpha’s Alpha chapter at Howard, serving as corresponding secretary.",
+      "bioSourceUrl": "https://archivesfiles.delaware.gov/online-exhibits/delta-sigma-theta/dst-history.html",
+      "bioEvidence": [
+        "On January 13, 1913, Delta Sigma Theta Sorority, Inc. was founded by twenty-two women at Howard University in Washington, D.C.",
+        "including the elected officers of Alpha Kappa Alpha: Myra Davis Hemmings, president; Ethel Cuff Black, vice-president; Edith Motte Young, secretary; Jessie McGuire Dent, corresponding secretary; Winona Cargile Alexander, custodian; Frederica Chase Dodd, sergeant-at-arms; and Pauline Oberdorfer Minor, treasurer."
+      ],
+      "founderSourceUrl": "https://www.deltasigmatheta.org/about-delta/",
+      "evidence": "Jessie McGuire Dent",
+      "datesSourceUrl": "https://archivesfiles.delaware.gov/online-exhibits/delta-sigma-theta/dst-history.html",
+      "datesEvidence": "Jessie McGuire Dent Birth Galveston, Texas March 24, 1891 Death Galveston, Texas March 12, 1948 (aged 56)",
+      "existingCatalogPerson": false,
+      "quotes": []
+    },
+    {
+      "personId": "frederica-chase-dodd",
+      "displayName": "Frederica Chase Dodd",
+      "organizationId": "delta-sigma-theta",
+      "born": 1893,
+      "died": 1972,
+      "role": "One of the 22 founders of Delta Sigma Theta",
+      "bio": "Frederica Chase Dodd of Dallas was one of the Howard University women who established Delta Sigma Theta on January 13, 1913, and she served as the first sergeant-at-arms of its Alpha Chapter. She later began a career in social work in Dallas during the Great Depression.",
+      "bioSourceUrl": "https://www.tshaonline.org/handbook/entries/dodd-frederica-chase",
+      "bioEvidence": [
+        "On January 13, 1913, Frederica and fellow Texans Zephyr Chisom Carter, Myra Davis Hemmings, and Jessie McGuire Dent with eighteen other Howard University women established the Delta Sigma Theta Sorority,",
+        "She served as the first sergeant-at-arms of the sorority’s Alpha Chapter.",
+        "and began a new career in social work in Dallas during the Great Depression."
+      ],
+      "founderSourceUrl": "https://www.deltasigmatheta.org/about-delta/",
+      "evidence": "Frederica Chase Dodd",
+      "datesSourceUrl": "https://www.tshaonline.org/handbook/entries/dodd-frederica-chase",
+      "datesEvidence": [
+        "Frederica Chase Dodd, teacher, suffragist, and social worker, was born on November 3, 1893,",
+        "Frederica Chase Dodd died in Dallas on January 21, 1972."
+      ],
+      "datesNotes": "The Delaware Public Archives exhibit gives the same dates but an inconsistent age at death (aged 76); the Handbook of Texas dates are used.",
+      "existingCatalogPerson": false,
+      "quotes": []
+    },
+    {
+      "personId": "myra-davis-hemmings",
+      "displayName": "Myra Davis Hemmings",
+      "organizationId": "delta-sigma-theta",
+      "born": 1895,
+      "died": 1968,
+      "role": "One of the 22 founders of Delta Sigma Theta",
+      "bio": "Myra Davis Hemmings became one of the 22 founders of Delta Sigma Theta at Howard University on January 13, 1913, and then taught English and drama in San Antonio high schools for more than fifty years. In 1933 she organized the San Antonio chapter of Delta Sigma Theta and served as its first president.",
+      "bioSourceUrl": "https://atlas.thc.texas.gov/Details/5507017358",
+      "bioEvidence": [
+        "She attended Howard University in Washington, D.C., where on Jan. 13, 1913 she became one of 22 founders of the Delta Sigma Theta sorority,",
+        "She taught English and drama at Frederick Douglass and Phyllis Wheatley high schools for more than fifty years,",
+        "Hemmings organized the San Antonio chapter of Delta Sigma Theta on Aug. 16, 1933 and served as its first president."
+      ],
+      "founderSourceUrl": "https://www.deltasigmatheta.org/about-delta/",
+      "evidence": "Myra Davis Hemmings",
+      "datesSourceUrl": "https://atlas.thc.texas.gov/Details/5507017358",
+      "datesEvidence": "(August 30, 1895 - December 8, 1968) African American educator, actress, and community activist Myra Hemmings was born in Gonzales, Texas",
+      "existingCatalogPerson": false,
+      "quotes": [],
+      "notes": "The Delaware Public Archives exhibit also lists her as president of Alpha Kappa Alpha's Alpha chapter before the 1913 reorganization."
+    },
+    {
+      "personId": "olive-c-jones",
+      "displayName": "Olive C. Jones",
+      "organizationId": "delta-sigma-theta",
+      "born": 1889,
+      "died": 1925,
+      "role": "One of the 22 founders of Delta Sigma Theta",
+      "bio": "Olive C. Jones was one of the 22 Howard University women who founded Delta Sigma Theta on January 13, 1913.",
+      "bioSourceUrl": "https://archivesfiles.delaware.gov/online-exhibits/delta-sigma-theta/dst-history.html",
+      "bioEvidence": [
+        "On January 13, 1913, Delta Sigma Theta Sorority, Inc. was founded by twenty-two women at Howard University in Washington, D.C.",
+        "Delta Sigma Theta Founding Sorors"
+      ],
+      "founderSourceUrl": "https://www.deltasigmatheta.org/about-delta/",
+      "evidence": "Olive C. Jones",
+      "datesSourceUrl": "https://archivesfiles.delaware.gov/online-exhibits/delta-sigma-theta/dst-history.html",
+      "datesEvidence": "Olive C. Jones Birth South Carolina, USA July 19, 1889 Death Washington, D.C. October 24, 1925 (aged 36)",
+      "existingCatalogPerson": false,
+      "quotes": []
+    },
+    {
+      "personId": "jimmie-bugg-middleton",
+      "displayName": "Jimmie Bugg Middleton",
+      "organizationId": "delta-sigma-theta",
+      "born": 1890,
+      "died": 1967,
+      "role": "One of the 22 founders of Delta Sigma Theta",
+      "bio": "Jimmie Bugg Middleton was one of the 22 Howard University women who founded Delta Sigma Theta on January 13, 1913.",
+      "bioSourceUrl": "https://archivesfiles.delaware.gov/online-exhibits/delta-sigma-theta/dst-history.html",
+      "bioEvidence": [
+        "On January 13, 1913, Delta Sigma Theta Sorority, Inc. was founded by twenty-two women at Howard University in Washington, D.C.",
+        "Delta Sigma Theta Founding Sorors"
+      ],
+      "founderSourceUrl": "https://www.deltasigmatheta.org/about-delta/",
+      "evidence": "Jimmie Bugg Middleton",
+      "datesSourceUrl": "https://archivesfiles.delaware.gov/online-exhibits/delta-sigma-theta/dst-history.html",
+      "datesEvidence": "Jimmie Bugg Middleton Birth Lynchburg, Virginia February 10, 1890 Death Raleigh, North Carolina February 17, 1967 (aged 77)",
+      "existingCatalogPerson": false,
+      "quotes": []
+    },
+    {
+      "personId": "pauline-oberdorfer-minor",
+      "displayName": "Pauline Oberdorfer Minor",
+      "organizationId": "delta-sigma-theta",
+      "born": 1895,
+      "died": 1963,
+      "role": "One of the 22 founders of Delta Sigma Theta",
+      "bio": "Pauline Oberdorfer Minor was one of the 22 Howard University women who founded Delta Sigma Theta on January 13, 1913. Before the founding she was an elected officer of Alpha Kappa Alpha’s Alpha chapter at Howard, serving as treasurer.",
+      "bioSourceUrl": "https://archivesfiles.delaware.gov/online-exhibits/delta-sigma-theta/dst-history.html",
+      "bioEvidence": [
+        "On January 13, 1913, Delta Sigma Theta Sorority, Inc. was founded by twenty-two women at Howard University in Washington, D.C.",
+        "including the elected officers of Alpha Kappa Alpha: Myra Davis Hemmings, president; Ethel Cuff Black, vice-president; Edith Motte Young, secretary; Jessie McGuire Dent, corresponding secretary; Winona Cargile Alexander, custodian; Frederica Chase Dodd, sergeant-at-arms; and Pauline Oberdorfer Minor, treasurer."
+      ],
+      "founderSourceUrl": "https://www.deltasigmatheta.org/about-delta/",
+      "evidence": "Pauline Oberdorfer Minor",
+      "datesSourceUrl": "https://archivesfiles.delaware.gov/online-exhibits/delta-sigma-theta/dst-history.html",
+      "datesEvidence": "Pauline Oberdorfer Minor Birth Charlottesville, Virginia February 18, 1895 Death Philadelphia, Pennsylvania January 23, 1963 (aged 67)",
+      "existingCatalogPerson": false,
+      "quotes": []
+    },
+    {
+      "personId": "vashti-turley-murphy",
+      "displayName": "Vashti Turley Murphy",
+      "organizationId": "delta-sigma-theta",
+      "born": 1884,
+      "died": 1960,
+      "role": "One of the 22 founders of Delta Sigma Theta",
+      "bio": "Vashti Turley Murphy was one of the 22 Howard University women who founded Delta Sigma Theta on January 13, 1913.",
+      "bioSourceUrl": "https://archivesfiles.delaware.gov/online-exhibits/delta-sigma-theta/dst-history.html",
+      "bioEvidence": [
+        "On January 13, 1913, Delta Sigma Theta Sorority, Inc. was founded by twenty-two women at Howard University in Washington, D.C.",
+        "Delta Sigma Theta Founding Sorors"
+      ],
+      "founderSourceUrl": "https://www.deltasigmatheta.org/about-delta/",
+      "evidence": "Vashti Turley Murphy",
+      "datesSourceUrl": "https://archivesfiles.delaware.gov/online-exhibits/delta-sigma-theta/dst-history.html",
+      "datesEvidence": "Vashti Turley Murphy Birth Washington, D.C. February, 1884 Death Baltimore, Maryland March 17, 1960 (aged 76)",
+      "existingCatalogPerson": false,
+      "quotes": []
+    },
+    {
+      "personId": "naomi-sewell-richardson",
+      "displayName": "Naomi Sewell Richardson",
+      "organizationId": "delta-sigma-theta",
+      "born": 1892,
+      "died": 1993,
+      "role": "One of the 22 founders of Delta Sigma Theta",
+      "bio": "Naomi Sewell Richardson was one of the 22 Howard University women who founded Delta Sigma Theta on January 13, 1913.",
+      "bioSourceUrl": "https://archivesfiles.delaware.gov/online-exhibits/delta-sigma-theta/dst-history.html",
+      "bioEvidence": [
+        "On January 13, 1913, Delta Sigma Theta Sorority, Inc. was founded by twenty-two women at Howard University in Washington, D.C.",
+        "Delta Sigma Theta Founding Sorors"
+      ],
+      "founderSourceUrl": "https://www.deltasigmatheta.org/about-delta/",
+      "evidence": "Naomi Sewell Richardson",
+      "datesSourceUrl": "https://archivesfiles.delaware.gov/online-exhibits/delta-sigma-theta/dst-history.html",
+      "datesEvidence": "Naomi Sewell Richardson Birth Chester County, Pennsylvania September 21, 1892 Death Washingtonville, New York August 5, 1993 (aged 100)",
+      "existingCatalogPerson": false,
+      "quotes": []
+    },
+    {
+      "personId": "mamie-reddy-rose",
+      "displayName": "Mamie Reddy Rose",
+      "organizationId": "delta-sigma-theta",
+      "born": 1888,
+      "died": 1920,
+      "role": "One of the 22 founders of Delta Sigma Theta",
+      "bio": "Mamie Reddy Rose was one of the 22 Howard University women who founded Delta Sigma Theta on January 13, 1913.",
+      "bioSourceUrl": "https://archivesfiles.delaware.gov/online-exhibits/delta-sigma-theta/dst-history.html",
+      "bioEvidence": [
+        "On January 13, 1913, Delta Sigma Theta Sorority, Inc. was founded by twenty-two women at Howard University in Washington, D.C.",
+        "Delta Sigma Theta Founding Sorors"
+      ],
+      "founderSourceUrl": "https://www.deltasigmatheta.org/about-delta/",
+      "evidence": "Mamie Reddy Rose",
+      "datesSourceUrl": "https://archivesfiles.delaware.gov/online-exhibits/delta-sigma-theta/dst-history.html",
+      "datesEvidence": "Mamie Reddy Rose Birth Belton, South Carolina March 9, 1888 Death Le Roy, New York February 17, 1920 (aged 31)",
+      "existingCatalogPerson": false,
+      "quotes": []
+    },
+    {
+      "personId": "eliza-pearl-shippen",
+      "displayName": "Eliza Pearl Shippen",
+      "organizationId": "delta-sigma-theta",
+      "born": 1888,
+      "died": 1981,
+      "role": "One of the 22 founders of Delta Sigma Theta",
+      "bio": "Eliza Pearl Shippen was one of the 22 Howard University women who founded Delta Sigma Theta on January 13, 1913.",
+      "bioSourceUrl": "https://archivesfiles.delaware.gov/online-exhibits/delta-sigma-theta/dst-history.html",
+      "bioEvidence": [
+        "On January 13, 1913, Delta Sigma Theta Sorority, Inc. was founded by twenty-two women at Howard University in Washington, D.C.",
+        "Delta Sigma Theta Founding Sorors"
+      ],
+      "founderSourceUrl": "https://www.deltasigmatheta.org/about-delta/",
+      "evidence": "Eliza Pearl Shippen",
+      "datesSourceUrl": "https://archivesfiles.delaware.gov/online-exhibits/delta-sigma-theta/dst-history.html",
+      "datesEvidence": "Eliza Pearl Shippen Birth Unknown February 2, 1888 Death Hyattsville, Maryland May 17, 1981 (aged 93)",
+      "existingCatalogPerson": false,
+      "quotes": []
+    },
+    {
+      "personId": "florence-letcher-toms",
+      "displayName": "Florence Letcher Toms",
+      "organizationId": "delta-sigma-theta",
+      "born": 1892,
+      "died": 1972,
+      "role": "One of the 22 founders of Delta Sigma Theta",
+      "bio": "Florence Letcher Toms was one of the 22 Howard University women who founded Delta Sigma Theta on January 13, 1913.",
+      "bioSourceUrl": "https://archivesfiles.delaware.gov/online-exhibits/delta-sigma-theta/dst-history.html",
+      "bioEvidence": [
+        "On January 13, 1913, Delta Sigma Theta Sorority, Inc. was founded by twenty-two women at Howard University in Washington, D.C.",
+        "Delta Sigma Theta Founding Sorors"
+      ],
+      "founderSourceUrl": "https://www.deltasigmatheta.org/about-delta/",
+      "evidence": "Florence Letcher Toms",
+      "datesSourceUrl": "https://archivesfiles.delaware.gov/online-exhibits/delta-sigma-theta/dst-history.html",
+      "datesEvidence": "Florence Letcher Toms Birth Unknown March 13, 1892 Death Hyattsville, Maryland May 31, 1972 (aged 80)",
+      "existingCatalogPerson": false,
+      "quotes": []
+    },
+    {
+      "personId": "ethel-carr-watson",
+      "displayName": "Ethel Carr Watson",
+      "organizationId": "delta-sigma-theta",
+      "born": 1894,
+      "died": 1960,
+      "role": "One of the 22 founders of Delta Sigma Theta",
+      "bio": "Ethel Carr Watson was one of the 22 Howard University women who founded Delta Sigma Theta on January 13, 1913.",
+      "bioSourceUrl": "https://archivesfiles.delaware.gov/online-exhibits/delta-sigma-theta/dst-history.html",
+      "bioEvidence": [
+        "On January 13, 1913, Delta Sigma Theta Sorority, Inc. was founded by twenty-two women at Howard University in Washington, D.C.",
+        "Delta Sigma Theta Founding Sorors"
+      ],
+      "founderSourceUrl": "https://www.deltasigmatheta.org/about-delta/",
+      "evidence": "Ethel Carr Watson",
+      "datesSourceUrl": "https://archivesfiles.delaware.gov/online-exhibits/delta-sigma-theta/dst-history.html",
+      "datesEvidence": "Ethel Carr Watson Birth Parkersburg, West Virginia August 4, 1894 Death Windham, Connecticut May 1, 1960 (aged 65)",
+      "existingCatalogPerson": false,
+      "quotes": []
+    },
+    {
+      "personId": "wertie-blackwell-weaver",
+      "displayName": "Wertie Blackwell Weaver",
+      "organizationId": "delta-sigma-theta",
+      "born": 1890,
+      "died": null,
+      "role": "One of the 22 founders of Delta Sigma Theta",
+      "bio": "Wertie Blackwell Weaver was one of the 22 Howard University women who founded Delta Sigma Theta on January 13, 1913.",
+      "bioSourceUrl": "https://archivesfiles.delaware.gov/online-exhibits/delta-sigma-theta/dst-history.html",
+      "bioEvidence": [
+        "On January 13, 1913, Delta Sigma Theta Sorority, Inc. was founded by twenty-two women at Howard University in Washington, D.C.",
+        "Delta Sigma Theta Founding Sorors"
+      ],
+      "founderSourceUrl": "https://www.deltasigmatheta.org/about-delta/",
+      "evidence": "Wertie Blackwell Weaver",
+      "datesSourceUrl": "https://archivesfiles.delaware.gov/online-exhibits/delta-sigma-theta/dst-history.html",
+      "datesEvidence": "Wertie Blackwell Weaver Birth Kansas City, Missouri 1890 Death United States Unknown",
+      "datesNotes": "Death date not documented in the source.",
+      "existingCatalogPerson": false,
+      "quotes": []
+    },
+    {
+      "personId": "madree-penn-white",
+      "displayName": "Madree Penn White",
+      "organizationId": "delta-sigma-theta",
+      "born": 1892,
+      "died": 1967,
+      "role": "One of the 22 founders of Delta Sigma Theta",
+      "bio": "Madree Penn White was one of the 22 Howard University women who founded Delta Sigma Theta on January 13, 1913.",
+      "bioSourceUrl": "https://archivesfiles.delaware.gov/online-exhibits/delta-sigma-theta/dst-history.html",
+      "bioEvidence": [
+        "On January 13, 1913, Delta Sigma Theta Sorority, Inc. was founded by twenty-two women at Howard University in Washington, D.C.",
+        "Delta Sigma Theta Founding Sorors"
+      ],
+      "founderSourceUrl": "https://www.deltasigmatheta.org/about-delta/",
+      "evidence": "Madree Penn White",
+      "datesSourceUrl": "https://archivesfiles.delaware.gov/online-exhibits/delta-sigma-theta/dst-history.html",
+      "datesEvidence": "Madree Penn White Birth Atchinson, Kansas November 21, 1892 Death Shaker Heights, Ohio January 31, 1967 (aged 74)",
+      "existingCatalogPerson": false,
+      "quotes": []
+    },
+    {
+      "personId": "edith-motte-young",
+      "displayName": "Edith Motte Young",
+      "organizationId": "delta-sigma-theta",
+      "born": null,
+      "died": null,
+      "role": "One of the 22 founders of Delta Sigma Theta",
+      "bio": "Edith Motte Young was one of the 22 Howard University women who founded Delta Sigma Theta on January 13, 1913. Before the founding she was an elected officer of Alpha Kappa Alpha’s Alpha chapter at Howard, serving as secretary.",
+      "bioSourceUrl": "https://archivesfiles.delaware.gov/online-exhibits/delta-sigma-theta/dst-history.html",
+      "bioEvidence": [
+        "On January 13, 1913, Delta Sigma Theta Sorority, Inc. was founded by twenty-two women at Howard University in Washington, D.C.",
+        "including the elected officers of Alpha Kappa Alpha: Myra Davis Hemmings, president; Ethel Cuff Black, vice-president; Edith Motte Young, secretary; Jessie McGuire Dent, corresponding secretary; Winona Cargile Alexander, custodian; Frederica Chase Dodd, sergeant-at-arms; and Pauline Oberdorfer Minor, treasurer."
+      ],
+      "founderSourceUrl": "https://www.deltasigmatheta.org/about-delta/",
+      "evidence": "Edith Motte Young",
+      "existingCatalogPerson": false,
+      "quotes": [],
+      "notes": "Birth and death dates are listed as unknown in the Delaware Public Archives exhibit."
+    },
+    {
+      "personId": "a-langston-taylor",
+      "displayName": "A. Langston Taylor",
+      "organizationId": "phi-beta-sigma",
+      "born": 1890,
+      "died": 1953,
+      "role": "One of the three founders of Phi Beta Sigma",
+      "bio": "Abram Langston Taylor, born in Memphis, Tennessee, was one of the three founders of Phi Beta Sigma, and the fraternity credits him with coining its motto. He gave the fraternity twelve consecutive years of service as a national officer, including as National President.",
+      "bioSourceUrl": "https://phibetasigma1914.org/our-founders/",
+      "bioEvidence": [
+        "Abram Langston Taylor, the Founder of Phi Beta Sigma Fraternity, Inc. was born in Memphis, Tennessee.",
+        "Founder Taylor coined the Fraternity’s motto: “Culture for Service, Service for Humanity.”",
+        "He began serving humanity by founding Sigma, to which he gave twelve consecutive years of service as a National officer, serving as National President, National Treasurer, National Secretary, and Field Secretary."
+      ],
+      "founderSourceUrl": "https://phibetasigma1914.org/our-founders/",
+      "evidence": "HON. A. LANGSTON TAYLOR January 29, 1890 – August 8, 1953",
+      "datesSourceUrl": "https://phibetasigma1914.org/our-founders/",
+      "datesEvidence": "HON. A. LANGSTON TAYLOR January 29, 1890 – August 8, 1953",
+      "existingCatalogPerson": true,
+      "mockupQuote": {
+        "printedText": "Culture for Service, Service for Humanity",
+        "status": "documented-different-wording",
+        "documentedText": "Culture For Service and Service For Humanity",
+        "notes": "The printed line is the fraternity’s motto, not a personal quote. Its printed wording matches the official Founders page word for word (“Founder Taylor coined the Fraternity’s motto: “Culture for Service, Service for Humanity.””), but the official History & Mission page and 2026 Brand Standards give “Culture For Service and Service For Humanity”, which the catalog uses. Show it only as phi-beta-sigma-motto, labeled “Phi Beta Sigma motto”, never with his name as the speaker. The d9-quotes slice also features a documented personal quote from him on the Memphis historical marker."
+      },
+      "quotes": [],
+      "featuredQuoteId": "phi-beta-sigma-motto",
+      "notes": "The official biography also says he owned a real estate and insurance business \"From 1871 to 1926\", which cannot be right for someone born in 1890; that detail is left out.",
+      "verificationNotes": "Bio tense changed from “is one of” to “was one of”; every bio sentence is supported by the official Founders page."
+    },
+    {
+      "personId": "leonard-f-morse",
+      "displayName": "Leonard F. Morse",
+      "organizationId": "phi-beta-sigma",
+      "born": 1891,
+      "died": 1961,
+      "role": "One of the three founders of Phi Beta Sigma",
+      "bio": "Leonard F. Morse is credited by Phi Beta Sigma with naming the fraternity, writing its first constitution and serving as the first president of its Alpha Chapter. An educator and minister, he later served as Dean of Theology and President of Edward Waters College.",
+      "bioSourceUrl": "https://phibetasigma1914.org/our-founders/",
+      "bioEvidence": [
+        "Founder Morse was student of the Greek language; he is responsible for naming our Fraternity. In addition, he wrote Sigma’s first constitution and was the first president of the Alpha Chapter.",
+        "He was Dean of Theology and President of Edward Waters College and a Mason."
+      ],
+      "founderSourceUrl": "https://phibetasigma1914.org/our-founders/",
+      "evidence": "HON. LEONARD F. MORSE January 12, 1891 – May 22, 1961",
+      "datesSourceUrl": "https://phibetasigma1914.org/our-founders/",
+      "datesEvidence": "HON. LEONARD F. MORSE January 12, 1891 – May 22, 1961",
+      "existingCatalogPerson": false,
+      "quotes": []
+    },
+    {
+      "personId": "charles-i-brown",
+      "displayName": "Charles I. Brown",
+      "organizationId": "phi-beta-sigma",
+      "born": 1885,
+      "died": 1981,
+      "role": "One of the three founders of Phi Beta Sigma",
+      "bio": "Charles I. Brown is credited by Phi Beta Sigma with choosing its nine charter members, and he later founded the fraternity’s Delta Chapter in Kansas. After the fraternity lost track of him for decades, members working with professional researchers traced him in 2015 to his final years in a Catholic parish in Philadelphia.",
+      "bioSourceUrl": "https://phibetasigma1914.org/our-founders/",
+      "bioEvidence": [
+        "Founder Brown is credited with choosing the nine charter members of Phi Beta Sigma Fraternity. In addition, he founded the Delta Chapter at Kansas State University, Manhattan, Kansas on April 9, 1917",
+        "For more than 80 years, Sigma men pondered what may have happened with Founder Brown.",
+        "In 2015, a breakthrough occurred.",
+        "enlisted the help of professional researchers and with the full support of the Fraternity, were able to track Founder Brown to his final resting place.",
+        "living and serving his last years in a Catholic parish in Philadelphia, Pennsylvania."
+      ],
+      "founderSourceUrl": "https://phibetasigma1914.org/our-founders/",
+      "evidence": "HON. CHARLES I. BROWN August 27, 1885 – December 21, 1981",
+      "datesSourceUrl": "https://phibetasigma1914.org/our-founders/",
+      "datesEvidence": "HON. CHARLES I. BROWN August 27, 1885 – December 21, 1981",
+      "datesNotes": "The same page says he \"is believed to have been born in Washington, DC in 1885.\"",
+      "existingCatalogPerson": false,
+      "quotes": []
+    },
+    {
+      "personId": "arizona-cleaver-stemons",
+      "displayName": "Arizona Cleaver Stemons",
+      "organizationId": "zeta-phi-beta",
+      "born": 1898,
+      "died": 1980,
+      "role": "One of the Five Pearls of Zeta Phi Beta",
+      "bio": "Arizona Cleaver Stemons was the first president of Zeta Phi Beta’s Alpha Chapter and the sorority’s first national president. She completed graduate and postgraduate studies in social work and chartered numerous undergraduate and graduate chapters across the United States.",
+      "bioSourceUrl": "https://zphib1920.org/about/founders-first-initiates/",
+      "bioEvidence": "Arizona Cleaver Stemons: Arizona Cleaver was the first president of the Alpha Chapter and the first national president of Zeta Phi Beta Sorority. She completed her graduate and post-graduate studies in social work and was responsible for chartering numerous undergraduate and graduate chapters throughout the United States.",
+      "founderSourceUrl": "https://zphib1920.org/about/founders-first-initiates/",
+      "evidence": "Arizona Cleaver Stemons: Arizona Cleaver was the first president of the Alpha Chapter and the first national president of Zeta Phi Beta Sorority.",
+      "datesSourceUrl": "https://gregoryparks.net/wp-content/uploads/2016/02/Lifting-as-They-Climb-PARKS-NEUMANN.pdf",
+      "datesEvidence": [
+        "Arizona Leedonia Cleaver was born in 1898 in Pike County, Missouri.",
+        "She passed away in March of 1980 and was buried at Eden Cemetery in Philadelphia."
+      ],
+      "datesNotes": "The note cites Matthew W. Hughey’s chapter in Black Greek-Letter Organizations in the Twenty-First Century (University Press of Kentucky, 2008). The Philadelphia Sunday Sun also documents her death in 1980 (“She lived at 1915 Federal Street with her husband James for 52 years until her death in 1980.”).",
+      "existingCatalogPerson": true,
+      "quotes": [],
+      "datesSourceTitle": "Gregory S. Parks and Caryn Neumann, “Lifting As They Climb: Race, Sorority, and African American Uplift in the 20th Century,” Hastings Women’s Law Journal 27:1 (Winter 2016), author’s posted copy, note 11",
+      "noQuoteNote": "We have not yet confirmed a documented personal quote from Arizona Cleaver Stemons. A Zeta Phi Beta motto is not offered until the sorority confirms its official wording."
+    },
+    {
+      "personId": "pearl-anna-neal",
+      "displayName": "Pearl Anna Neal",
+      "organizationId": "zeta-phi-beta",
+      "born": 1900,
+      "died": 1978,
+      "role": "One of the Five Pearls of Zeta Phi Beta",
+      "bio": "Pearl Anna Neal graduated from Howard University’s Conservatory of Music and continued her studies at the Juilliard School of Music. Zeta Phi Beta notes that in 1938 she became the first Black woman in New York to earn a master’s degree in music from Columbia University, and she taught music in North Carolina public schools.",
+      "bioSourceUrl": "https://zphib1920.org/about/founders-first-initiates/",
+      "bioEvidence": [
+        "Pearl Anna Neal: After graduating from Howard University’s Conservatory of Music, Founder Neal continued her studies at the Julliard School of Music.",
+        "In 1938, she was the first black woman in New York to earn a master’s degree in music from Columbia University.",
+        "Founder Neal taught music in North Carolina public schools"
+      ],
+      "founderSourceUrl": "https://zphib1920.org/about/founders-first-initiates/",
+      "evidence": "Pearl Anna Neal: After graduating from Howard University’s Conservatory of Music, Founder Neal continued her studies at the Julliard School of Music.",
+      "datesSourceUrl": "https://gregoryparks.net/wp-content/uploads/2016/02/Lifting-as-They-Climb-PARKS-NEUMANN.pdf",
+      "datesEvidence": [
+        "She died on January 31, 1978, and was buried at York Memorial Cemetery in Charlotte, North Carolina."
+      ],
+      "datesNotes": "Death date from the law journal note (it also matches the Winston-Salem Chronicle of February 18, 1978). Birth year 1900 is from Wikipedia only (“Pearl Anna Neal (October 10, 1900 – January 31, 1978)”); no institutional source for it was found.",
+      "existingCatalogPerson": false,
+      "quotes": [],
+      "datesSourceTitle": "Gregory S. Parks and Caryn Neumann, “Lifting As They Climb: Race, Sorority, and African American Uplift in the 20th Century,” Hastings Women’s Law Journal 27:1 (Winter 2016), author’s posted copy, note 11",
+      "noQuoteNote": "We have not yet confirmed a documented personal quote from Pearl Anna Neal. A Zeta Phi Beta motto is not offered until the sorority confirms its official wording."
+    },
+    {
+      "personId": "myrtle-tyler-faithful",
+      "displayName": "Myrtle Tyler Faithful",
+      "organizationId": "zeta-phi-beta",
+      "born": 1901,
+      "died": 1994,
+      "role": "One of the Five Pearls of Zeta Phi Beta",
+      "bio": "Myrtle Tyler Faithful was Zeta Phi Beta’s second national president and the sister of fellow founder Viola Tyler Goings. A high school mathematics and English teacher, she was an active member of the Alpha Zeta Chapter in Baltimore, Maryland.",
+      "bioSourceUrl": "https://zphib1920.org/about/founders-first-initiates/",
+      "bioEvidence": "Myrtle Tyler Faithful: Myrtle Tyler was the second national president of Zeta Phi Beta Sorority and blood sister to Viola Tyler. High school mathematics and English teacher, Founder Tyler was an active member of the Alpha Zeta Chapter in Baltimore, Maryland.",
+      "founderSourceUrl": "https://zphib1920.org/about/founders-first-initiates/",
+      "evidence": "Myrtle Tyler Faithful: Myrtle Tyler was the second national president of Zeta Phi Beta Sorority and blood sister to Viola Tyler.",
+      "existingCatalogPerson": false,
+      "quotes": [],
+      "datesSourceUrl": "https://gregoryparks.net/wp-content/uploads/2016/02/Lifting-as-They-Climb-PARKS-NEUMANN.pdf",
+      "datesSourceTitle": "Gregory S. Parks and Caryn Neumann, “Lifting As They Climb: Race, Sorority, and African American Uplift in the 20th Century,” Hastings Women’s Law Journal 27:1 (Winter 2016), author’s posted copy, note 11",
+      "datesEvidence": [
+        "Myrtle Faithful and was born on November 7, 1901.",
+        "She later moved to Towson, Maryland and in April of 1994 she passed away."
+      ],
+      "datesNotes": "The published sentence is garbled (“Myrtle Faithful and was born”, checked on the rendered page) but the date is clear, and the passage goes on to describe her as Viola Tyler’s sister and Zeta’s second Grand Basileus.",
+      "noQuoteNote": "We have not yet confirmed a documented personal quote from Myrtle Tyler Faithful. A Zeta Phi Beta motto is not offered until the sorority confirms its official wording."
+    },
+    {
+      "personId": "viola-tyler-goings",
+      "displayName": "Viola Tyler Goings",
+      "organizationId": "zeta-phi-beta",
+      "born": 1899,
+      "died": 1983,
+      "role": "One of the Five Pearls of Zeta Phi Beta",
+      "bio": "Viola Tyler Goings graduated from Howard University with a teaching degree and a major in mathematics. She taught school in Ohio for many years and was active in community affairs.",
+      "bioSourceUrl": "https://zphib1920.org/about/founders-first-initiates/",
+      "bioEvidence": "Viola Tyler Goings: Viola Tyler graduated from Howard University with a teaching degree and a major in mathematics. She taught school in Ohio for many years and was always active in community affairs.",
+      "founderSourceUrl": "https://zphib1920.org/about/founders-first-initiates/",
+      "evidence": "Viola Tyler Goings: Viola Tyler graduated from Howard University with a teaching degree and a major in mathematics.",
+      "datesSourceUrl": "https://gregoryparks.net/wp-content/uploads/2016/02/Lifting-as-They-Climb-PARKS-NEUMANN.pdf",
+      "datesEvidence": [
+        "Viola Tyler Goings was born August 29, 1899 on her family’s farm near Flushing, Ohio.",
+        "She passed away in March of 1983 in Springfield, Ohio."
+      ],
+      "datesNotes": "Wikipedia gives the same dates (August 29, 1899 to March 9, 1983), citing her Springfield News-Sun obituary.",
+      "existingCatalogPerson": false,
+      "quotes": [],
+      "datesSourceTitle": "Gregory S. Parks and Caryn Neumann, “Lifting As They Climb: Race, Sorority, and African American Uplift in the 20th Century,” Hastings Women’s Law Journal 27:1 (Winter 2016), author’s posted copy, note 11",
+      "noQuoteNote": "We have not yet confirmed a documented personal quote from Viola Tyler Goings. A Zeta Phi Beta motto is not offered until the sorority confirms its official wording."
+    },
+    {
+      "personId": "fannie-pettie-watts",
+      "displayName": "Fannie Pettie Watts",
+      "organizationId": "zeta-phi-beta",
+      "born": null,
+      "died": 1995,
+      "role": "One of the Five Pearls of Zeta Phi Beta",
+      "bio": "Fannie Pettie Watts earned a Bachelor of Arts degree in education from Howard University and taught junior and senior high school in Savannah, Georgia. Zeta Phi Beta credits her with organizing two additional chapters, and she was an active member of the Delta Alpha Zeta Chapter.",
+      "bioSourceUrl": "https://zphib1920.org/about/founders-first-initiates/",
+      "bioEvidence": "Fannie Pettie Watts: Fannie Pettie graduated from Howard University with a Bachelor of Arts degree in education and taught junior and senior high schools in Savannah, Georgia. She was credited with organizing two additional Zeta chapters and had active membership in the Delta Alpha Zeta Chapter.",
+      "founderSourceUrl": "https://zphib1920.org/about/founders-first-initiates/",
+      "evidence": "Fannie Pettie Watts: Fannie Pettie graduated from Howard University with a Bachelor of Arts degree in education and taught junior and senior high schools in Savannah, Georgia.",
+      "existingCatalogPerson": false,
+      "quotes": [],
+      "datesSourceUrl": "https://gregoryparks.net/wp-content/uploads/2016/02/Lifting-as-They-Climb-PARKS-NEUMANN.pdf",
+      "datesSourceTitle": "Gregory S. Parks and Caryn Neumann, “Lifting As They Climb: Race, Sorority, and African American Uplift in the 20th Century,” Hastings Women’s Law Journal 27:1 (Winter 2016), author’s posted copy, note 11",
+      "datesEvidence": [
+        "She passed away on August 22, 1995 and was buried in Brooklyn."
+      ],
+      "datesNotes": "No acceptable source found for her birth year.",
+      "noQuoteNote": "We have not yet confirmed a documented personal quote from Fannie Pettie Watts. A Zeta Phi Beta motto is not offered until the sorority confirms its official wording."
+    },
+    {
+      "personId": "mary-lou-allison-gardner-little",
+      "displayName": "Mary Lou Allison Gardner Little",
+      "organizationId": "sigma-gamma-rho",
+      "born": 1896,
+      "died": 1992,
+      "role": "One of the seven founders of Sigma Gamma Rho",
+      "bio": "Mary Lou Allison Gardner Little, whom Sigma Gamma Rho recognizes as its primary founder, wrote the sorority’s pledge in 1925 and served as its first Grand Basileus (national president) from 1925 to 1926. She taught in the Los Angeles Unified School District for 35 years, retiring in 1967.",
+      "bioSourceUrl": "https://press.palni.org/omeka-s/s/sigmagammarhosorority/page/Founders",
+      "bioEvidence": [
+        "Mary Lou Allison (Gardner) (Little) is recognized by Sigma Gamma Rho as its primary founder.",
+        "Her many contributions to SGRho include authoring the pledge in 1925 and serving as the first Grand Basileus (national president) from 1925 to 1926. She taught in the Los Angeles Unified School District for 35 years, retiring in 1967."
+      ],
+      "founderSourceUrl": "https://sgrho1922.org/our-founders/",
+      "evidence": "Mary Lou Allison Gardner Little",
+      "datesSourceUrl": "https://gregoryparks.net/wp-content/uploads/2016/02/Lifting-as-They-Climb-PARKS-NEUMANN.pdf",
+      "datesEvidence": [
+        {
+          "sourceUrl": "https://gregoryparks.net/wp-content/uploads/2016/02/Lifting-as-They-Climb-PARKS-NEUMANN.pdf",
+          "evidence": "Mary Lou Allison Gardner Little was born in Kentucky on November 2, 1896."
+        },
+        {
+          "sourceUrl": "https://press.palni.org/omeka-s/s/sigmagammarhosorority/page/Founders",
+          "evidence": "Allison died in March 1992."
+        }
+      ],
+      "existingCatalogPerson": true,
+      "mockupQuote": {
+        "printedText": "Greater Service, Greater Progress",
+        "status": "verified-exact",
+        "documentedText": "Greater Service, Greater Progress",
+        "notes": "Organization slogan (sigma-gamma-rho-slogan), not a personal quote. The mockup's small label reads SORORITY MOTTO; use \"Sigma Gamma Rho slogan\" per the owner and the sorority's own term."
+      },
+      "quotes": [],
+      "featuredQuoteId": "sigma-gamma-rho-slogan",
+      "datesSourceTitle": "Gregory S. Parks and Caryn Neumann, “Lifting As They Climb: Race, Sorority, and African American Uplift in the 20th Century,” Hastings Women’s Law Journal 27:1 (Winter 2016), author’s posted copy, note 13",
+      "datesNotes": "Birth date from the law journal note, which cites Bernadette Pruitt and others in Black Greek-Letter Organizations in the Twenty-First Century (University Press of Kentucky, 2008); the death month is from Butler University Libraries (press.palni.org), and the journal note gives 1992 as well."
+    },
+    {
+      "personId": "dorothy-hanley-whiteside",
+      "displayName": "Dorothy Hanley Whiteside",
+      "organizationId": "sigma-gamma-rho",
+      "born": 1905,
+      "died": 1985,
+      "role": "One of the seven founders of Sigma Gamma Rho",
+      "bio": "Dorothy Hanley Whiteside met her fellow founders of Sigma Gamma Rho while training as a cadet teacher at the Indianapolis Normal School, which she entered in 1922. She taught in North Vernon, Indiana, and in the Indianapolis Public Schools, retired in 1951, and returned to teaching in 1959 before retiring again in 1970.",
+      "bioSourceUrl": "https://sgrho1922.org/our-founders/",
+      "bioEvidence": [
+        "Whiteside graduated from Shortridge High School and entered the Indianapolis Normal School in 1922. During her training as a cadet teacher, she met the teachers who became her best friends and fellow founders of the sorority. In 1951, she retired from teaching",
+        "subsequently returning to teaching in 1959 before retiring again in 1970.",
+        "During her career she taught in North Vernon, Indiana, and IPS Schools Nos. 4, 26, 37, and 87."
+      ],
+      "founderSourceUrl": "https://sgrho1922.org/our-founders/",
+      "evidence": "Dorothy Hanley Whiteside",
+      "datesSourceUrl": "https://gregoryparks.net/wp-content/uploads/2016/02/Lifting-as-They-Climb-PARKS-NEUMANN.pdf",
+      "datesEvidence": [
+        "Dorothy Hanley was born on March 29, 1905, in Paris, Tennessee and migrated to Indianapolis with her family in 1914.",
+        "She passed away on June 18, 1985, at the age of 80."
+      ],
+      "existingCatalogPerson": false,
+      "quotes": [],
+      "bioAdditionalSourceUrls": [
+        "https://press.palni.org/omeka-s/s/sigmagammarhosorority/page/Founders"
+      ],
+      "datesSourceTitle": "Gregory S. Parks and Caryn Neumann, “Lifting As They Climb: Race, Sorority, and African American Uplift in the 20th Century,” Hastings Women’s Law Journal 27:1 (Winter 2016), author’s posted copy, note 13",
+      "datesNotes": "Butler University Libraries also give her death as June 1985.",
+      "verificationNotes": "Bio rewritten. The draft said she worked as a newspaper carrier “as a high school student”, starting in 1914 as the paper’s first female carrier (Butler University Libraries). That conflicts with her moving to Indianapolis in 1914 at age 9 and graduating from high school in 1922, so the detail was dropped. The draft also said she taught “until retiring in 1970”; the official page says she retired in 1951 and returned to teaching from 1959 to 1970."
+    },
+    {
+      "personId": "vivian-irene-white-marbury",
+      "displayName": "Vivian Irene White Marbury",
+      "organizationId": "sigma-gamma-rho",
+      "born": 1900,
+      "died": 2000,
+      "role": "One of the seven founders of Sigma Gamma Rho",
+      "bio": "Vivian Irene White Marbury became one of the first female and Black principals in the Indianapolis Public Schools and was principal of School No. 87 for 39 years. Butler University, where she earned her bachelor’s degree in 1931, awarded her the Butler Medal, its highest alumni honor.",
+      "bioSourceUrl": "https://press.palni.org/omeka-s/s/sigmagammarhosorority/page/Founders",
+      "bioEvidence": [
+        "Her distinguished career with IPS included becoming one of its first female and Black principals. For 39 years she was principal at School No. 87. While working full time she earned her Bachelor of Science degree from Butler in 1931.",
+        "The University awarded the Butler Medal, the highest honor given to alumni, to White in recognition of her service to the community and the world."
+      ],
+      "founderSourceUrl": "https://sgrho1922.org/our-founders/",
+      "evidence": "Vivian Irene White Marbury",
+      "datesSourceUrl": "https://gregoryparks.net/wp-content/uploads/2016/02/Lifting-as-They-Climb-PARKS-NEUMANN.pdf",
+      "datesEvidence": [
+        "Vivian Irene White Marbury was born in Oxford, Ohio on March 11, 1900, and was the last surviving founder of Sigma Gamma Rho Sorority, Inc. until her death on July 30, 2000."
+      ],
+      "existingCatalogPerson": false,
+      "quotes": [],
+      "datesSourceTitle": "Gregory S. Parks and Caryn Neumann, “Lifting As They Climb: Race, Sorority, and African American Uplift in the 20th Century,” Hastings Women’s Law Journal 27:1 (Winter 2016), author’s posted copy, note 13",
+      "datesNotes": "Butler University Libraries also give her death as July 2000."
+    },
+    {
+      "personId": "nannie-mae-gahn-johnson",
+      "displayName": "Nannie Mae Gahn Johnson",
+      "organizationId": "sigma-gamma-rho",
+      "born": null,
+      "died": 1986,
+      "role": "One of the seven founders of Sigma Gamma Rho",
+      "bio": "Nannie Mae Gahn Johnson designed Sigma Gamma Rho’s official pin and began teaching in the Indianapolis Public Schools in 1923. She earned bachelor’s and master’s degrees from Butler University and served ten years as principal of School No. 37 before retiring in 1966.",
+      "bioSourceUrl": "https://press.palni.org/omeka-s/s/sigmagammarhosorority/page/Founders",
+      "bioEvidence": [
+        "Nannie Mae Gahn (Foster) (Johnson) designed the Sorority’s official pin.",
+        "She earned a Bachelor of Science Degree in 1932 and a Master of Science in Education in 1941. Gahn’s teaching career began in 1923 at IPS School No. 23.",
+        "later served as principal at School No. 37 for ten years. Gahn retired in 1966; she died 20 years later."
+      ],
+      "founderSourceUrl": "https://sgrho1922.org/our-founders/",
+      "evidence": "Nannie Mae Gahn Johnson",
+      "datesSourceUrl": "https://gregoryparks.net/wp-content/uploads/2016/02/Lifting-as-They-Climb-PARKS-NEUMANN.pdf",
+      "datesEvidence": [
+        "Nannie Mae Johnson died in 1986."
+      ],
+      "datesNotes": "Butler University Libraries agree (“Gahn retired in 1966; she died 20 years later.”). No acceptable source found for her birth year.",
+      "existingCatalogPerson": false,
+      "quotes": [],
+      "datesSourceTitle": "Gregory S. Parks and Caryn Neumann, “Lifting As They Climb: Race, Sorority, and African American Uplift in the 20th Century,” Hastings Women’s Law Journal 27:1 (Winter 2016), author’s posted copy, note 13"
+    },
+    {
+      "personId": "hattie-mae-annette-dulin-redford",
+      "displayName": "Hattie Mae Annette Dulin Redford",
+      "organizationId": "sigma-gamma-rho",
+      "born": 1896,
+      "died": 1990,
+      "role": "One of the seven founders of Sigma Gamma Rho",
+      "bio": "Hattie Mae Annette Dulin Redford taught for one year in Terre Haute and for thirty-seven years in Indianapolis. She served Sigma Gamma Rho as Grand Epistoleus and Grand Tamiochus, and plaques in her name are awarded at each Boule for exhibits of chapter achievements.",
+      "bioSourceUrl": "https://sgrho1922.org/our-founders/",
+      "bioEvidence": [
+        "She taught one year in Terra Haute, and thirty-seven years in Indianapolis, Indiana. She was Grand Epistoleus, Grand Tamiochus, Financial Consultant and received various awards and honors for her sorority service. Plaques are awarded in Redford’s name at each Boule for exhibits of chapter achievements."
+      ],
+      "founderSourceUrl": "https://sgrho1922.org/our-founders/",
+      "evidence": "Hattie Mae Annette Dulin Redford",
+      "datesSourceUrl": "https://gregoryparks.net/wp-content/uploads/2016/02/Lifting-as-They-Climb-PARKS-NEUMANN.pdf",
+      "datesEvidence": [
+        "Hattie Mae Annette Dulin was born in Greenville, Kentucky, on October 8, 1896.",
+        "Redford passed away on July 9, 1990."
+      ],
+      "existingCatalogPerson": false,
+      "quotes": [],
+      "datesSourceTitle": "Gregory S. Parks and Caryn Neumann, “Lifting As They Climb: Race, Sorority, and African American Uplift in the 20th Century,” Hastings Women’s Law Journal 27:1 (Winter 2016), author’s posted copy, note 13",
+      "datesNotes": "Butler University Libraries also give her death as July 1990."
+    },
+    {
+      "personId": "cubena-mcclure",
+      "displayName": "Cubena McClure",
+      "organizationId": "sigma-gamma-rho",
+      "born": null,
+      "died": 1924,
+      "role": "One of the seven founders of Sigma Gamma Rho",
+      "bio": "Cubena McClure graduated from Shortridge High School and the Indianapolis City Normal School, and she was talented in art and helped design the Sigma Gamma Rho pin. She died young, on August 24, 1924.",
+      "bioSourceUrl": "https://sgrho1922.org/our-founders/",
+      "bioEvidence": [
+        "Cubena McClure graduated from Shortridge High School, the Indianapolis City Normal School and attended Western Reserve University in Cleveland, Ohio.",
+        "McClure was talented in art and she helped to design the Sorority pin. She died very young on August 24, 1924."
+      ],
+      "founderSourceUrl": "https://sgrho1922.org/our-founders/",
+      "evidence": "Cubena McClure",
+      "datesSourceUrl": "https://sgrho1922.org/our-founders/",
+      "datesEvidence": "She died very young on August 24, 1924.",
+      "existingCatalogPerson": false,
+      "quotes": [],
+      "datesNotes": "The 2016 Hastings Women’s Law Journal note says she was born “in 1899 or 1900”, so born stays empty. Butler University Libraries say she died in August 1924 after an operation for appendicitis; the law journal note says pneumonia. The date August 24, 1924 is the same in every source."
+    },
+    {
+      "personId": "bessie-mae-downey-rhoades-martin",
+      "displayName": "Bessie Mae Downey Rhoades Martin",
+      "organizationId": "sigma-gamma-rho",
+      "born": 1900,
+      "died": 1947,
+      "role": "One of the seven founders of Sigma Gamma Rho",
+      "bio": "Bessie Mae Downey Rhoades Martin attended grade school in Indianapolis and graduated from Manual Training High School and the City Teachers Normal School. She taught school for more than 25 years.",
+      "bioSourceUrl": "https://sgrho1922.org/our-founders/",
+      "bioEvidence": [
+        "Martin was the youngest of six children and attended grade school in Indianapolis. She graduated from the Manual training High School and the City Teachers Normal School. Martin taught school for over 25 years."
+      ],
+      "founderSourceUrl": "https://sgrho1922.org/our-founders/",
+      "evidence": "Bessie Mae Downey Rhoades Martin",
+      "datesSourceUrl": "https://gregoryparks.net/wp-content/uploads/2016/02/Lifting-as-They-Climb-PARKS-NEUMANN.pdf",
+      "datesEvidence": [
+        {
+          "sourceUrl": "https://gregoryparks.net/wp-content/uploads/2016/02/Lifting-as-They-Climb-PARKS-NEUMANN.pdf",
+          "evidence": "Bessie M. Downey was born in Indianapolis on July 12, 1900."
+        },
+        {
+          "sourceUrl": "https://press.palni.org/omeka-s/s/sigmagammarhosorority/page/Founders",
+          "evidence": "Downey earned a Bachelor of Science in Education from Butler in 1943 and died in May 1947,"
+        }
+      ],
+      "existingCatalogPerson": false,
+      "quotes": [],
+      "notes": "Butler University Libraries spell her names \"Bessie May Downey (Rhodes) (Martin)\"; the sorority's spelling is used.",
+      "datesSourceTitle": "Gregory S. Parks and Caryn Neumann, “Lifting As They Climb: Race, Sorority, and African American Uplift in the 20th Century,” Hastings Women’s Law Journal 27:1 (Winter 2016), author’s posted copy, note 13",
+      "datesNotes": "Birth date from the law journal note; death from Butler University Libraries (press.palni.org)."
+    },
+    {
+      "personId": "albert-hicks",
+      "displayName": "Albert Hicks",
+      "organizationId": "iota-phi-theta",
+      "born": null,
+      "died": null,
+      "role": "One of the 12 founders of Iota Phi Theta",
+      "bio": "Albert Hicks was one of the 12 Morgan State College students who founded Iota Phi Theta on September 19, 1963, and the fraternity’s list of past Grand Polari begins with him, in 1963. Its history notes that he was married with small children at the time.",
+      "bioSourceUrl": "https://iotaphitheta.org/historical-overview/",
+      "bioAdditionalSourceUrls": [
+        "https://iotaphitheta.org/past-grand-polari/"
+      ],
+      "bioEvidence": [
+        "On September 19, 1963, at Morgan State College (now Morgan State University), 12 students founded what is now the nation's fifth largest, predominately African-American social service fraternity: The Iota Phi Theta Fraternity, Incorporated.",
+        "Gregory, Willis, and Brown were all service veterans, and Brown, Hicks, and Briscoe were married with small children.",
+        "Albert “Buss” Hicks*, 1963"
+      ],
+      "founderSourceUrl": "https://iotaphitheta.org/founders/",
+      "evidence": "Albert Hicks* Alpha-63",
+      "livingStatus": "deceased",
+      "livingStatusEvidence": [
+        "Albert Hicks* Alpha-63",
+        "*denotes Founders who have transitioned into our Alpha Iota Omega Memorial Chapter."
+      ],
+      "existingCatalogPerson": false,
+      "quotes": []
+    },
+    {
+      "personId": "lonnie-spruill-jr",
+      "displayName": "Lonnie Spruill, Jr.",
+      "organizationId": "iota-phi-theta",
+      "born": null,
+      "died": null,
+      "role": "One of the 12 founders of Iota Phi Theta",
+      "bio": "Lonnie Spruill, Jr. is one of the 12 Morgan State College students who founded Iota Phi Theta on September 19, 1963, and the fraternity’s list of past Grand Polari includes him for 1963 to 1964. In April 2024 the AFRO described him as the fraternity’s last living founder.",
+      "bioSourceUrl": "https://iotaphitheta.org/founders/",
+      "bioAdditionalSourceUrls": [
+        "https://iotaphitheta.org/past-grand-polari/",
+        "https://www.afro.com/baltimore-news/iota-phi-theta-fraternity-founder-lonnie-spruill-9d2e208d/"
+      ],
+      "bioEvidence": [
+        "On September 19, 1963, at Morgan State College (now Morgan State University), 12 students founded what is now one of the nation's largest, predominantly African-American social service fraternities: Iota Phi Theta Fraternity, Incorporated ®.",
+        "Lonnie Spruill, Jr. Alpha-63",
+        "Lonnie C. Spruill, Jr., 1963-1964",
+        "Lonnie \"Butch\" Spruill Jr. is the last living founder of Iota Phi Theta Fraternity, Inc., which was founded at Morgan State University in 1963"
+      ],
+      "founderSourceUrl": "https://iotaphitheta.org/founders/",
+      "evidence": "Lonnie Spruill, Jr. Alpha-63",
+      "livingStatus": "living as of April 2024 (AFRO); not marked transitioned on the official roster checked 2026-11-30",
+      "livingStatusEvidence": [
+        {
+          "sourceUrl": "https://www.afro.com/baltimore-news/iota-phi-theta-fraternity-founder-lonnie-spruill-9d2e208d/",
+          "evidence": "Lonnie \"Butch\" Spruill Jr. is the last living founder of Iota Phi Theta Fraternity, Inc., which was founded at Morgan State University in 1963"
+        },
+        {
+          "sourceUrl": "https://iotaphitheta.org/39conclavepresspublicmeeting/",
+          "evidence": "Founder Spruill is a revered figure within Iota and highly respected in the National Pan-Hellenic Council family as one of only two living and active founders (both Iotas) of a D9 organization."
+        },
+        {
+          "sourceUrl": "https://iotaphitheta.org/founders/",
+          "evidence": "Lonnie Spruill, Jr. Alpha-63"
+        }
+      ],
+      "existingCatalogPerson": true,
+      "mockupQuote": {
+        "printedText": "With The Civil Rights Movement, we had something that the organizations could identify with.",
+        "status": "verified-exact",
+        "documentedText": "With The Civil Rights Movement, we had something that the organizations could identify with.",
+        "notes": "Direct quote in the AFRO interview of April 23, 2024 (by Amber D. Dodd)."
+      },
+      "quotes": [
+        {
+          "id": "lonnie-spruill-jr-civil-rights-movement",
+          "text": "With The Civil Rights Movement, we had something that the organizations could identify with.",
+          "type": "personal",
+          "sourceUrl": "https://www.afro.com/baltimore-news/iota-phi-theta-fraternity-founder-lonnie-spruill-9d2e208d/",
+          "sourceTitle": "AFRO, “An AFRO spotlight on Black excellence: Meet Lonnie Spruill Jr., the last living founder Iota Phi Theta Fraternity, Inc.,” by Amber D. Dodd, April 23, 2024",
+          "context": "Interviewed by the AFRO about Iota Phi Theta’s 1963 founding, Spruill tied the fraternity to the push for civil and human rights. The capital T in \"The\" is as printed by the AFRO.",
+          "onApprovedDesign": true,
+          "evidence": "“With The Civil Rights Movement, we had something that the organizations could identify with,” he said.",
+          "sourceKind": "news",
+          "verification": {
+            "verdict": "confirmed",
+            "checkedUrl": "https://www.afro.com/baltimore-news/iota-phi-theta-fraternity-founder-lonnie-spruill-9d2e208d/",
+            "notes": "Exact text, including the capital T in “The”, in the AFRO article of April 23, 2024 by Amber D. Dodd. It is a complete sentence in his own words. The AFRO is an established Baltimore newspaper. The d9-quotes slice uses the same quote ID and text, so the build keeps one copy and warns about the duplicate."
+          }
+        }
+      ],
+      "featuredQuoteId": "lonnie-spruill-jr-civil-rights-movement",
+      "notes": "The catalog and mockup write “Lonnie Spruill Jr.” (no comma); the official roster writes “Lonnie Spruill, Jr.”, the official 1964 photo caption writes “Lonnie Spruill Jr.” and the Past Grand Polari list writes “Lonnie C. Spruill, Jr.” The catalog build keeps the existing display name. He is the only founder on the official roster without the transitioned or not-accounted-for marker. The official July 21, 2023 press release called him one of only two living and active founders of a Divine Nine organization (both Iotas); the AFRO (April 2024) calls him the last living founder. Use the AFRO only for his own words and that statement: the same article names “Albert Harris” as the first president and mixes up which founders were veterans, both of which conflict with the fraternity’s own history.",
+      "verificationNotes": "Quote confirmed word for word in the AFRO. Bio now says “Morgan State College”, the school’s name in 1963 per the official roster. Living status was not re-checked against news, because web search was unavailable in this pass; re-check before launch."
+    },
+    {
+      "personId": "charles-briscoe",
+      "displayName": "Charles Briscoe",
+      "organizationId": "iota-phi-theta",
+      "born": null,
+      "died": null,
+      "role": "One of the 12 founders of Iota Phi Theta",
+      "bio": "Charles Briscoe was one of the 12 Morgan State College students who founded Iota Phi Theta on September 19, 1963, and the fraternity’s list of past Grand Polari includes him for 1964 to 1965. Its history notes that he was married with small children at the time.",
+      "bioSourceUrl": "https://iotaphitheta.org/historical-overview/",
+      "bioAdditionalSourceUrls": [
+        "https://iotaphitheta.org/past-grand-polari/"
+      ],
+      "bioEvidence": [
+        "On September 19, 1963, at Morgan State College (now Morgan State University), 12 students founded what is now the nation's fifth largest, predominately African-American social service fraternity: The Iota Phi Theta Fraternity, Incorporated.",
+        "Gregory, Willis, and Brown were all service veterans, and Brown, Hicks, and Briscoe were married with small children.",
+        "Charles Briscoe*, 1964-1965"
+      ],
+      "founderSourceUrl": "https://iotaphitheta.org/founders/",
+      "evidence": "Charles Briscoe* Alpha-63",
+      "livingStatus": "deceased",
+      "livingStatusEvidence": [
+        "Charles Briscoe* Alpha-63",
+        "*denotes Founders who have transitioned into our Alpha Iota Omega Memorial Chapter."
+      ],
+      "existingCatalogPerson": false,
+      "quotes": []
+    },
+    {
+      "personId": "frank-coakley",
+      "displayName": "Frank Coakley",
+      "organizationId": "iota-phi-theta",
+      "born": null,
+      "died": null,
+      "role": "One of the 12 founders of Iota Phi Theta",
+      "bio": "Frank Coakley was one of the 12 Morgan State College students who founded Iota Phi Theta on September 19, 1963. The fraternity’s history notes that he had known fellow founders Spruill, Dorsey and Gregory since grade school, and that his friendship with Spruill went back to when they were preschoolers.",
+      "bioSourceUrl": "https://iotaphitheta.org/historical-overview/",
+      "bioEvidence": [
+        "On September 19, 1963, at Morgan State College (now Morgan State University), 12 students founded what is now the nation's fifth largest, predominately African-American social service fraternity: The Iota Phi Theta Fraternity, Incorporated.",
+        "Spruill, Coakley, Dorsey, and Gregory had known one another since grade school, and Spruill and Coakley's friendship extended to when the two were pre-schoolers."
+      ],
+      "founderSourceUrl": "https://iotaphitheta.org/founders/",
+      "evidence": "Frank Coakley* Alpha-63",
+      "livingStatus": "deceased",
+      "livingStatusEvidence": [
+        "Frank Coakley* Alpha-63",
+        "*denotes Founders who have transitioned into our Alpha Iota Omega Memorial Chapter."
+      ],
+      "existingCatalogPerson": false,
+      "quotes": []
+    },
+    {
+      "personId": "john-slade",
+      "displayName": "John Slade",
+      "organizationId": "iota-phi-theta",
+      "born": null,
+      "died": null,
+      "role": "One of the 12 founders of Iota Phi Theta",
+      "bio": "John Slade was one of the 12 Morgan State College students who founded Iota Phi Theta on September 19, 1963.",
+      "bioSourceUrl": "https://iotaphitheta.org/historical-overview/",
+      "bioEvidence": [
+        "On September 19, 1963, at Morgan State College (now Morgan State University), 12 students founded what is now the nation's fifth largest, predominately African-American social service fraternity: The Iota Phi Theta Fraternity, Incorporated."
+      ],
+      "founderSourceUrl": "https://iotaphitheta.org/founders/",
+      "evidence": "John Slade* Alpha-63",
+      "livingStatus": "deceased",
+      "livingStatusEvidence": [
+        "John Slade* Alpha-63",
+        "*denotes Founders who have transitioned into our Alpha Iota Omega Memorial Chapter."
+      ],
+      "existingCatalogPerson": false,
+      "quotes": []
+    },
+    {
+      "personId": "barron-willis",
+      "displayName": "Barron Willis",
+      "organizationId": "iota-phi-theta",
+      "born": null,
+      "died": null,
+      "role": "One of the 12 founders of Iota Phi Theta",
+      "bio": "Barron Willis was one of the 12 Morgan State College students who founded Iota Phi Theta on September 19, 1963. The fraternity’s history notes that he was a service veteran.",
+      "bioSourceUrl": "https://iotaphitheta.org/historical-overview/",
+      "bioEvidence": [
+        "On September 19, 1963, at Morgan State College (now Morgan State University), 12 students founded what is now the nation's fifth largest, predominately African-American social service fraternity: The Iota Phi Theta Fraternity, Incorporated.",
+        "Gregory, Willis, and Brown were all service veterans, and Brown, Hicks, and Briscoe were married with small children."
+      ],
+      "founderSourceUrl": "https://iotaphitheta.org/founders/",
+      "evidence": "Barron Willis* Alpha-63",
+      "livingStatus": "deceased",
+      "livingStatusEvidence": [
+        "Barron Willis* Alpha-63",
+        "*denotes Founders who have transitioned into our Alpha Iota Omega Memorial Chapter."
+      ],
+      "existingCatalogPerson": false,
+      "quotes": [],
+      "notes": "A 1964 photo caption on the official Historical Overview spells his name \"Baron Willis\"; the roster spelling \"Barron Willis\" is used."
+    },
+    {
+      "personId": "webster-lewis",
+      "displayName": "Webster Lewis",
+      "organizationId": "iota-phi-theta",
+      "born": null,
+      "died": null,
+      "role": "One of the 12 founders of Iota Phi Theta",
+      "bio": "Webster Lewis was one of the 12 Morgan State College students who founded Iota Phi Theta on September 19, 1963.",
+      "bioSourceUrl": "https://iotaphitheta.org/historical-overview/",
+      "bioEvidence": [
+        "On September 19, 1963, at Morgan State College (now Morgan State University), 12 students founded what is now the nation's fifth largest, predominately African-American social service fraternity: The Iota Phi Theta Fraternity, Incorporated."
+      ],
+      "founderSourceUrl": "https://iotaphitheta.org/founders/",
+      "evidence": "Webster Lewis* Alpha-63",
+      "livingStatus": "deceased",
+      "livingStatusEvidence": [
+        "Webster Lewis* Alpha-63",
+        "*denotes Founders who have transitioned into our Alpha Iota Omega Memorial Chapter."
+      ],
+      "existingCatalogPerson": false,
+      "quotes": []
+    },
+    {
+      "personId": "charles-brown",
+      "displayName": "Charles Brown",
+      "organizationId": "iota-phi-theta",
+      "born": null,
+      "died": null,
+      "role": "One of the 12 founders of Iota Phi Theta",
+      "bio": "Charles Brown was one of the 12 Morgan State College students who founded Iota Phi Theta on September 19, 1963. The fraternity’s history notes that he was a service veteran and was married with small children.",
+      "bioSourceUrl": "https://iotaphitheta.org/historical-overview/",
+      "bioEvidence": [
+        "On September 19, 1963, at Morgan State College (now Morgan State University), 12 students founded what is now the nation's fifth largest, predominately African-American social service fraternity: The Iota Phi Theta Fraternity, Incorporated.",
+        "Gregory, Willis, and Brown were all service veterans, and Brown, Hicks, and Briscoe were married with small children."
+      ],
+      "founderSourceUrl": "https://iotaphitheta.org/founders/",
+      "evidence": "Charles Brown* Alpha-63",
+      "livingStatus": "deceased",
+      "livingStatusEvidence": [
+        "Charles Brown* Alpha-63",
+        "*denotes Founders who have transitioned into our Alpha Iota Omega Memorial Chapter."
+      ],
+      "existingCatalogPerson": false,
+      "quotes": [],
+      "notes": "Not the same person as Charles I. Brown, a founder of Phi Beta Sigma (personId charles-i-brown)."
+    },
+    {
+      "personId": "lewis-hudnell",
+      "displayName": "Lewis Hudnell",
+      "organizationId": "iota-phi-theta",
+      "born": null,
+      "died": null,
+      "role": "One of the 12 founders of Iota Phi Theta",
+      "bio": "Lewis Hudnell was one of the 12 Morgan State College students who founded Iota Phi Theta on September 19, 1963.",
+      "bioSourceUrl": "https://iotaphitheta.org/historical-overview/",
+      "bioEvidence": [
+        "On September 19, 1963, at Morgan State College (now Morgan State University), 12 students founded what is now the nation's fifth largest, predominately African-American social service fraternity: The Iota Phi Theta Fraternity, Incorporated."
+      ],
+      "founderSourceUrl": "https://iotaphitheta.org/founders/",
+      "evidence": "Lewis Hudnell* Alpha-63",
+      "livingStatus": "deceased",
+      "livingStatusEvidence": [
+        "Lewis Hudnell* Alpha-63",
+        "*denotes Founders who have transitioned into our Alpha Iota Omega Memorial Chapter."
+      ],
+      "existingCatalogPerson": false,
+      "quotes": [],
+      "notes": "The AFRO (2024) and some other outlets spell his first name \"Louis\"; the official roster and history use \"Lewis\"."
+    },
+    {
+      "personId": "charles-gregory",
+      "displayName": "Charles Gregory",
+      "organizationId": "iota-phi-theta",
+      "born": null,
+      "died": null,
+      "role": "One of the 12 founders of Iota Phi Theta",
+      "bio": "Charles Gregory was one of the 12 Morgan State College students who founded Iota Phi Theta on September 19, 1963. The fraternity’s history notes that he was a service veteran who had known fellow founders Spruill, Coakley and Dorsey since grade school.",
+      "bioSourceUrl": "https://iotaphitheta.org/historical-overview/",
+      "bioEvidence": [
+        "On September 19, 1963, at Morgan State College (now Morgan State University), 12 students founded what is now the nation's fifth largest, predominately African-American social service fraternity: The Iota Phi Theta Fraternity, Incorporated.",
+        "Spruill, Coakley, Dorsey, and Gregory had known one another since grade school, and Spruill and Coakley's friendship extended to when the two were pre-schoolers.",
+        "Gregory, Willis, and Brown were all service veterans, and Brown, Hicks, and Briscoe were married with small children."
+      ],
+      "founderSourceUrl": "https://iotaphitheta.org/founders/",
+      "evidence": "Charles Gregory* Alpha-63",
+      "livingStatus": "deceased",
+      "livingStatusEvidence": [
+        "Charles Gregory* Alpha-63",
+        "*denotes Founders who have transitioned into our Alpha Iota Omega Memorial Chapter."
+      ],
+      "existingCatalogPerson": false,
+      "quotes": []
+    },
+    {
+      "personId": "elias-dorsey-jr",
+      "displayName": "Elias Dorsey, Jr.",
+      "organizationId": "iota-phi-theta",
+      "born": null,
+      "died": null,
+      "role": "One of the 12 founders of Iota Phi Theta",
+      "bio": "Elias Dorsey, Jr. was one of the 12 Morgan State College students who founded Iota Phi Theta on September 19, 1963. The fraternity’s history notes that he had known fellow founders Spruill, Coakley and Gregory since grade school.",
+      "bioSourceUrl": "https://iotaphitheta.org/historical-overview/",
+      "bioEvidence": [
+        "On September 19, 1963, at Morgan State College (now Morgan State University), 12 students founded what is now the nation's fifth largest, predominately African-American social service fraternity: The Iota Phi Theta Fraternity, Incorporated.",
+        "Spruill, Coakley, Dorsey, and Gregory had known one another since grade school, and Spruill and Coakley's friendship extended to when the two were pre-schoolers."
+      ],
+      "founderSourceUrl": "https://iotaphitheta.org/founders/",
+      "evidence": "Elias Dorsey, Jr.* Alpha-63",
+      "livingStatus": "deceased",
+      "livingStatusEvidence": [
+        "Elias Dorsey, Jr.* Alpha-63",
+        "*denotes Founders who have transitioned into our Alpha Iota Omega Memorial Chapter."
+      ],
+      "existingCatalogPerson": false,
+      "quotes": []
+    },
+    {
+      "personId": "michael-williams",
+      "displayName": "Michael Williams",
+      "organizationId": "iota-phi-theta",
+      "born": null,
+      "died": null,
+      "role": "One of the 12 founders of Iota Phi Theta",
+      "bio": "Michael Williams was one of the 12 Morgan State College students who founded Iota Phi Theta on September 19, 1963.",
+      "bioSourceUrl": "https://iotaphitheta.org/historical-overview/",
+      "bioEvidence": [
+        "On September 19, 1963, at Morgan State College (now Morgan State University), 12 students founded what is now the nation's fifth largest, predominately African-American social service fraternity: The Iota Phi Theta Fraternity, Incorporated."
+      ],
+      "founderSourceUrl": "https://iotaphitheta.org/founders/",
+      "evidence": "Michael Williams** Alpha-63",
+      "livingStatus": "not accounted for (per official roster)",
+      "livingStatusEvidence": [
+        "Michael Williams** Alpha-63",
+        "**denotes Founders who are not accounted for."
+      ],
+      "existingCatalogPerson": false,
+      "quotes": [],
+      "notes": "The official roster marks him as not accounted for, so his living status is unknown; do not use a portrait without separate confirmation."
+    }
+  ],
+  "verifiedAt": "2026-11-30",
+  "verificationMethod": "Independent re-fetch of every official roster, history, brand and licensing page cited in the draft, plus the bio and date sources; image-only PDFs were rendered and read visually; evidence snippets were re-matched against the fetched text. Web search was unavailable during this pass, so no new news search was run.",
+  "rejected": [
+    {
+      "id": "zeta-phi-beta-motto",
+      "organizationId": "zeta-phi-beta",
+      "type": "organization-slogan",
+      "text": "A Community-Conscious, Action-Oriented Organization",
+      "reason": "Held, not printable yet. Zeta Phi Beta’s own site and documents use this phrase only as a description (“Zeta is a community-conscious, action-oriented organization”, and “community conscious” without the hyphen in its Diversity Statement and Campus Professionals Resource Guide) and never call it a motto. Only campus pages call it the motto, and they disagree on wording: Florida Atlantic University “A Community-Conscious, Action-Oriented Organization”, University of Illinois “A community-conscious action-oriented organization”, University of Montevallo “Community Conscious, Action Oriented Service Organization”. Confirm the exact wording with Zeta Phi Beta headquarters, then restore it to this organization’s slogans and remove the Zeta founders’ noQuoteNote.",
+      "candidateSources": [
+        {
+          "sourceUrl": "https://www.fau.edu/campus/student-life/fslife/chapters/zeta-phi-beta/",
+          "evidence": "Motto: \"A Community-Conscious, Action-Oriented Organization\""
+        },
+        {
+          "sourceUrl": "https://fsaffairs.illinois.edu/organizations/sororities/ZetaPhiBeta",
+          "evidence": "Motto: A community-conscious action-oriented organization"
+        },
+        {
+          "sourceUrl": "https://www.montevallo.edu/campus-life/student-life/greek-life/national-pan-hellenic-council/zeta-phi-beta/",
+          "evidence": "“Community Conscious, Action Oriented Service Organization”"
+        },
+        {
+          "sourceUrl": "https://zphib1920.org/",
+          "evidence": "Never tiring in our efforts, Zeta is a community-conscious, action-oriented organization dedicated to transforming the lives of others."
+        },
+        {
+          "sourceUrl": "https://zphib1920.org/wp-content/uploads/2022/10/ZPHIB-DiversityStatement.pdf",
+          "evidence": "Zeta is a community conscious, action-oriented organization committed to uplifting the"
+        }
+      ]
+    }
+  ]
+}

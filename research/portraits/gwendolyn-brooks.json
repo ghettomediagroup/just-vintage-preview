@@ -1,0 +1,14 @@
+{
+  "personId": "gwendolyn-brooks",
+  "status": "accepted",
+  "file": "assets-src/portraits/original/gwendolyn-brooks.jpg",
+  "sourcePage": "https://commons.wikimedia.org/wiki/File:Gwendolyn_Brooks_ACME_1950.jpg",
+  "originalSource": "ACME Newspictures press photo, 1950 (Commons cites printings in The San Francisco News, the Elmira Star-Gazette and The Sphere)",
+  "author": "ACME Newspictures",
+  "date": "1950-05-02",
+  "license": "Public domain",
+  "licenseEvidence": "Commons extmetadata LicenseShortName = Public domain, Copyrighted = False; file page tag PD-US-not renewed (published in 1950, copyright not renewed).",
+  "credit": "Wikimedia Commons (public domain)",
+  "notes": "Press photo distributed after her 1950 Pulitzer Prize: seated at a typewriter in front of bookshelves, smiling at the camera, no glasses (the mockup shows her later, in glasses). Apple Vision lifts her with part of the typewriter at lower left, which falls in the bottom fade; face box about 630 px. File on disk: the Commons original, 1936x2592, SHA-1 verified.",
+  "rejectReason": null
+}

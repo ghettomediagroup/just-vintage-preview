@@ -1,0 +1,15 @@
+{
+  "personId": "elder-watson-diggs",
+  "status": "accepted",
+  "file": "assets-src/portraits/original/elder-watson-diggs.jpg",
+  "sourcePage": "https://commons.wikimedia.org/wiki/File:Elder_watson_diggs_1914.jpg",
+  "originalSource": "Kappa Alpha Nu Journal, April 1914, printed page 14 (scan hosted on FlippingBook: https://online.flippingbook.com/view/115633/16/)",
+  "author": "Not credited",
+  "date": "April 1914 (published)",
+  "license": "Public domain",
+  "licenseEvidence": "Commons extmetadata LicenseShortName = Public domain, Copyrighted = False, UsageTerms = Public domain, checked 2026-11-30; file page license tag PD-US-expired (published in the United States in 1914, before 1931).",
+  "credit": "Kappa Alpha Nu Journal, April 1914",
+  "notes": "Head and shoulders, frontal, round wire glasses, dark suit, white collar and tie, plain background: matches the approved mockup on the Alpha Kappa and Delta collage. File on disk: the Commons original, 319x475 JPEG, SHA-1 8f311e2eab26efebebad532a06afe70f214c8544 (verified against the Commons imageinfo sha1). The face is about 118 px wide, so the pipeline enlarges it about 2.2x; the 6.4 px halftone dot is coarser than the enlarged detail, so the print reads cleanly. No larger copy exists online: the source scan sits behind signed FlippingBook URLs.",
+  "lowResolutionReason": "The only public domain photo of this founder, on an approved collage. Accepted at 319x475 after proofing: the halftone screen hides the softness of the enlargement.",
+  "rejectReason": null
+}

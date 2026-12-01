@@ -1,0 +1,1521 @@
+{
+  "slice": "d9-a",
+  "generated": "2026-11-30",
+  "nphcYearsEvidence": {
+    "sourceUrl": "https://www.nphchq.com/our-history/",
+    "evidence": "1906 Alpha Phi Alpha Fraternity, Inc. 1908 Alpha Kappa Alpha Sorority, Inc. 1911 Kappa Alpha Psi Fraternity, Inc. 1911 Omega Psi Phi Fraternity, Inc."
+  },
+  "organizations": [
+    {
+      "id": "alpha-phi-alpha",
+      "legalName": "Alpha Phi Alpha Fraternity, Inc.",
+      "foundingDate": "1906-12-04",
+      "foundingYear": 1906,
+      "foundedAt": "Cornell University, Ithaca, New York",
+      "founderGroupName": "Seven Jewels",
+      "colors": [
+        {
+          "name": "Old Gold",
+          "hex": "#B8860B"
+        },
+        {
+          "name": "Black",
+          "hex": "#000000"
+        }
+      ],
+      "officialSiteUrl": "https://apa1906.net/",
+      "founderRosterUrl": "https://apa1906.net/our-history/",
+      "foundingSourceUrl": "https://apa1906.net/our-history/",
+      "foundingEvidence": "Alpha Phi Alpha™, the first intercollegiate Greek-letter fraternity established for African American Men, was founded on December 4, 1906™ at Cornell University in Ithaca, New York by seven college men",
+      "foundingYearCheck": "1906 matches the brief's sleeve table and the National Pan-Hellenic Council history page.",
+      "founderGroupEvidence": [
+        "founders, The Seven Jewels, had in mind on the fateful day they created our beloved fraternity",
+        "The seven visionary founders, known as the “Jewels” of the fraternity, are Henry Arthur Callis, Charles Henry Chapman, Eugene Kinckle Jones, George Biddle Kelley, Nathaniel Allison Murray, Robert Harold Ogle, and Vertner Woodson Tandy."
+      ],
+      "colorsSourceUrl": "https://apa1906.net/wp-content/uploads/2026/07/APA_brandguidelines_Apr2025-Folder.pdf",
+      "colorsEvidence": [
+        "Alpha’s primary colors are Old Gold and Black. Approved complimentary colors are white and cream.",
+        "PMS: 132 Hex: #B8860B",
+        "PMS: Process Black Hex: #000000",
+        "the official colors of Old Gold (Pantone132) & Black (Process Black)"
+      ],
+      "colorsNote": "Hex values are the official ones from the Alpha Phi Alpha brand guidelines (Old Gold PMS 132 #B8860B, Black Process Black #000000). The current catalog palette uses #C9A24A and #1C1C1C.",
+      "slogans": [
+        {
+          "id": "alpha-phi-alpha-motto",
+          "text": "First of All, Servants of All, We Shall Transcend All",
+          "label": "Alpha Phi Alpha motto",
+          "sourceUrl": "https://apa1906.net/areas-of-focus/",
+          "sourceTitle": "Alpha Phi Alpha Fraternity, Inc., Areas of Focus (official site)",
+          "evidence": "Our Fraternity's motto of \"First of All, Servants of All, We Shall Transcend All\", embodies our history as the first intercollegiate Fraternity founded by African American men",
+          "additionalSources": [
+            {
+              "url": "https://apa1906.net/wp-content/uploads/2026/07/APA_brandguidelines_Apr2025-Folder.pdf",
+              "title": "Alpha Phi Alpha Fraternity, Inc., Brand Guidelines (cover: “Updated March 2025”), Identity",
+              "evidence": "Our Fraternity’s motto of “First of All, Servants of All, We Shall Transcend All,” embodies our history"
+            },
+            {
+              "url": "https://apa1906.net/national-programs/a-voteless-people-is-a-hopeless-people/",
+              "title": "Alpha Phi Alpha Fraternity, Inc., A Voteless People Is a Hopeless People (official site)",
+              "evidence": "the Fraternity’s motto, “First Of All, Servants Of All, We Shall Transcend All” used since our founding in 1906"
+            }
+          ],
+          "notes": "Same wording and capitalization on the Areas of Focus page and in the official brand guidelines, so that form is used. The official site also shows two capitalization variants with the same words: “First of all, Servants of All” on the What We Do page and “First Of All, Servants Of All, We Shall Transcend All” on the voting program page, which also shows “First Of All®” as a registered mark.",
+          "verification": {
+            "verdict": "confirmed",
+            "checkedUrl": "https://apa1906.net/areas-of-focus/",
+            "notes": "Exact wording, capitalization and punctuation confirmed on the Areas of Focus page and in the brand guidelines (both call it the motto). Label uses the fraternity's own term, motto."
+          }
+        }
+      ],
+      "licensing": {
+        "sourceUrls": [
+          "https://apa1906.net/wp-content/uploads/2026/07/APA_brandguidelines_Apr2025-Folder.pdf",
+          "https://apa1906.net/official-alpha-vendors/",
+          "https://apa1906.net/licensing-application/"
+        ],
+        "evidence": [
+          "Using AΦA without the registration mark is also prohibited.",
+          "Presenting AΦA or the Chapter name in any colors other than the designated two official colors is prohibited.",
+          "We encourage members and Friends of Alpha Phi Alpha to support the Fraternity and buy exclusively from officially licensed vendors."
+        ],
+        "summary": "The fraternity runs a vendor licensing program and its brand rules require the registration mark with the Greek letters and allow only the two official colors for the letters."
+      },
+      "notes": [
+        "The official history page calls the founders the “Jewels”; the official brand guidelines call them “The Seven Jewels”."
+      ],
+      "verification": {
+        "verdict": "corrected",
+        "checkedUrl": "https://apa1906.net/our-history/",
+        "notes": "Roster confirmed: 7 Jewels, every name and birth and death year exactly as on the official history page; nobody missing or extra. Legal name, founding date (December 4, 1906), place (Cornell University, Ithaca, New York) and the Seven Jewels group name confirmed. Colors confirmed in the brand guidelines (Old Gold PMS 132 #B8860B, Black Process Black #000000). Founding year 1906 matches the brief. Corrections: Eugene Kinckle Jones bio now says his founder status was “not finally established until 1952”, as the source says (the draft said “formally established”); the brand guide's date is “Updated March 2025” on its cover (the draft called it April 2025 after the file name).",
+        "checkedOn": "2026-11-30",
+        "additionalCheckedUrls": [
+          "https://apa1906.net/areas-of-focus/",
+          "https://apa1906.net/what-we-do/",
+          "https://apa1906.net/national-programs/a-voteless-people-is-a-hopeless-people/",
+          "https://apa1906.net/wp-content/uploads/2026/07/APA_brandguidelines_Apr2025-Folder.pdf",
+          "https://apa1906.net/official-alpha-vendors/",
+          "https://www.nphchq.com/our-history/"
+        ]
+      }
+    },
+    {
+      "id": "alpha-kappa-alpha",
+      "legalName": "Alpha Kappa Alpha Sorority, Incorporated",
+      "foundingDate": "1908-01-15",
+      "foundingYear": 1908,
+      "foundedAt": "Howard University, Washington, D.C.",
+      "founderGroupName": null,
+      "colors": [
+        {
+          "name": "Salmon Pink",
+          "hex": "#F3B0B1",
+          "hexStatus": "unconfirmed"
+        },
+        {
+          "name": "Apple Green",
+          "hex": "#A8DA61",
+          "hexStatus": "unconfirmed"
+        }
+      ],
+      "officialSiteUrl": "https://aka1908.com/",
+      "founderRosterUrl": "https://aka1908.com/about/our-founders/",
+      "foundingSourceUrl": "https://aka1908.com/about/our-history/",
+      "foundingEvidence": "Alpha Kappa Alpha Sorority, Incorporated® was founded on January 15, 1908, at Howard University’s Miner Hall in Washington, D.C. by Ethel Hedgemon Lyle and eight other collegiate women",
+      "foundingYearCheck": "1908 matches the brief's sleeve table and the National Pan-Hellenic Council history page.",
+      "incorporatedDate": "1913-01-29",
+      "incorporationEvidence": "On January 29, 1913, Nellie M. Quander, along with Norma E. Boyd and Minnie B. Smith, led the effort to incorporate Alpha Kappa Alpha Sorority.",
+      "founderGroupEvidence": [
+        "The Sixteen Founders",
+        "honoring the legacy of the sixteen women who shaped the sorority’s historic foundation",
+        "Guided by the vision of Ethel Hedgemon Lyle and eight other pioneering collegiate women",
+        "Shortly after its founding, additional visionary women joined the organization and helped strengthen its structure, leadership, and future growth, ultimately earning the honored title of Founders",
+        "Nine juniors and seniors constituted the founding members. Seven sophomores who were extended an invitation for membership without initiation were endowed with founder status.",
+        "“Twenty Pearls”: Refers to Founders and Incorporators"
+      ],
+      "colorsSourceUrl": "https://aka1908.com/about/our-history/",
+      "colorsEvidence": [
+        "The sorority’s official colors, salmon pink and apple green",
+        "Colors: Salmon Pink and Apple Green"
+      ],
+      "colorsNote": "Color names are official (current history page and the archived Quick Facts page). The hex values are NOT confirmed. They come from search-engine text of the “AKA Brand Style Guide 2022 Edition” posted on Issuu by the sorority's Mid-Atlantic Region (the text reads Salmon Pink Pantone 182, Apple Green Pantone 354, web colors #F3B0B1 and #A8DA61). The Issuu document now returns 404 and the March 2023 Wayback copy of its page has no text, so the values could not be read from the guide itself. The current catalog palette uses #E8A3A0 and #3C8D45, which are unsourced.",
+      "slogans": [
+        {
+          "id": "alpha-kappa-alpha-motto",
+          "text": "By Culture and By Merit",
+          "label": "Alpha Kappa Alpha motto",
+          "sourceUrl": "https://web.archive.org/web/20240920175248/https://excellence.aka1908.com/about/quick-facts",
+          "sourceTitle": "Alpha Kappa Alpha Sorority, Incorporated, Quick Facts (official site, archived September 20, 2024)",
+          "evidence": "Motto: “By Culture and By Merit”",
+          "alternateWordingsOnOfficialSite": [
+            {
+              "text": "By Merit and By Culture",
+              "url": "https://aka1908.com/about/our-history/",
+              "evidence": "Guided by the ideals captured in the phrase “By Merit and By Culture,” the founders established a sisterhood"
+            },
+            {
+              "text": "By merit and by culture",
+              "url": "https://aka1908.com/about/",
+              "evidence": "“By merit and by culture” embodies the ideals for Negro progress with the official colors as salmon pink and apple green."
+            },
+            {
+              "text": "By Culture, By Merit",
+              "url": "https://aka1908.com/membership/",
+              "evidence": "Membership By Culture, By Merit"
+            }
+          ],
+          "notes": "OWNER DECISION NEEDED. The only official page that labels the motto as \"Motto\" is the sorority's Quick Facts page (archived; the excellence.aka1908.com subdomain now returns an error), which gives \"By Culture and By Merit\". The current aka1908.com pages present the phrase in other orders without calling it the motto. Confirm the exact wording with the sorority before printing.",
+          "verification": {
+            "verdict": "confirmed",
+            "checkedUrl": "https://web.archive.org/web/20240920175248/https://excellence.aka1908.com/about/quick-facts",
+            "notes": "Confirmed only on the archived official Quick Facts page (Motto: “By Culture and By Merit”); the live excellence.aka1908.com subdomain returned 502 Bad Gateway on 2026-11-30. The three current aka1908.com variants were re-checked word for word and none is labeled as the motto. Owner should confirm wording with the sorority before printing."
+          }
+        }
+      ],
+      "licensing": {
+        "sourceUrls": [
+          "https://aka1908.com/alliances/aka-marketplace/"
+        ],
+        "evidence": [
+          "Businesses interested in manufacturing, producing, or selling merchandise featuring the name, trademarks, logos, symbols, or other intellectual property of Alpha Kappa Alpha Sorority, Incorporated® must obtain an official vendor agreement and licensing approval."
+        ],
+        "summary": "Merchandise using the sorority's name, trademarks or symbols requires a vendor agreement and licensing approval."
+      },
+      "notes": [
+        "The official roster page is titled “The Sixteen Founders”: the nine original founders plus seven sophomores who were given founder status. This file lists all sixteen.",
+        "Incorporators are honored separately. Two of the six incorporators (Norma Elizabeth Boyd and Ethel Jones Mowbray) are also founders; the other four are listed under relatedHonorees, not as founders.",
+        "The roster shows married surnames in parentheses (for example “Marie Woolfolk (Taylor)”). displayName drops the parentheses; officialRosterName keeps the exact roster heading. The image alt text on the roster gives fuller names for two founders (“Lillie Essie Burke”, “Margaret Alberta Flagg (Holmes)”); the visible headings are used.",
+        "Founded in Miner Hall on the Howard University campus."
+      ],
+      "verification": {
+        "verdict": "corrected",
+        "checkedUrl": "https://aka1908.com/about/our-founders/",
+        "notes": "Roster confirmed: the official page lists exactly 16 founders (the sorority's WordPress founder records also return exactly 16), and every officialRosterName matches the visible heading. The nine-and-seven split and the six incorporators were confirmed on the archived January 2025 official founders page. All 16 birth and death years match the profile cards. Legal name, founding date (January 15, 1908), place (Miner Hall, Howard University, Washington, D.C.), incorporation date (January 29, 1913), color names and the licensing rule confirmed. Founding year 1908 matches the brief. Corrections: bios for Ethel Jones Mowbray, Alice Porter Murray and Joanna Mary Berry Shields reworded to stay closer to the source; Ethel Hedgemon Lyle's bio now uses “Lyle” so it reads correctly under either spelling; the Meriwether spelling note and the color note were made more precise. The hex values remain unconfirmed.",
+        "checkedOn": "2026-11-30",
+        "additionalCheckedUrls": [
+          "https://aka1908.com/wp-json/wp/v2/founder?per_page=100",
+          "https://aka1908.com/about/our-history/",
+          "https://aka1908.com/about/",
+          "https://aka1908.com/membership/",
+          "https://aka1908.com/alliances/aka-marketplace/",
+          "https://web.archive.org/web/20250115164401/https://aka1908.com/about/founders/",
+          "https://web.archive.org/web/20240920175248/https://excellence.aka1908.com/about/quick-facts",
+          "https://web.archive.org/web/2018/https://aka1908.com/about/founders"
+        ]
+      }
+    },
+    {
+      "id": "kappa-alpha-psi",
+      "legalName": "Kappa Alpha Psi Fraternity, Inc.",
+      "foundingDate": "1911-01-05",
+      "foundingYear": 1911,
+      "foundedAt": "Indiana University, Bloomington, Indiana",
+      "founderGroupName": null,
+      "colors": [
+        {
+          "name": "Crimson",
+          "hex": "#70110C"
+        },
+        {
+          "name": "Cream",
+          "hex": "#F2EBD7"
+        }
+      ],
+      "officialSiteUrl": "https://www.kappaalphapsi1911.com/",
+      "founderRosterUrl": "https://www.kappaalphapsi1911.com/founders/",
+      "foundingSourceUrl": "https://www.kappaalphapsi1911.com/",
+      "foundingEvidence": "Kappa Alpha Psi® Fraternity, Inc. (ΚΑΨ) is a collegiate Greek-letter fraternity, founded on January 5, 1911 at Indiana University Bloomington.",
+      "foundingYearCheck": "1911 matches the brief's sleeve table and the National Pan-Hellenic Council history page.",
+      "nameHistoryEvidence": [
+        "On January 5, 1911, the fraternity was originally known as Kappa Alpha Nu",
+        "The name was officially changed to Kappa Alpha Psi® on a resolution adopted at the Grand Chapter Meeting in December 1914. This change became effective on April 15, 1915."
+      ],
+      "founderGroupEvidence": [
+        "The charter members were Elder Watson Diggs, Byron K. Armstrong, John M. Lee, Henry T. Asher, Marcus P. Blakemore, Guy L. Grant, Paul W. Caine, George W. Edmonds, Ezra D. Alexander, and Edward G. Irvin.",
+        "At only 17 years of age, Irvin was the youngest of ten Black students who founded Kappa Alpha Psi® Fraternity."
+      ],
+      "colorsSourceUrl": "https://mediakit.kappaalphapsi1911.com/",
+      "colorsEvidence": [
+        "The Colors of Kappa Alpha Psi are Crimson and Cream.",
+        "Official Colors: Crimson & Cream Crimson HEX: #70110C RGB: 112, 17, 12 CMYK: 0, 85, 89, 56 Pantone: 199C Cream HEX: #F2EBD7 RGB: 242, 235, 215 CMYK: 0, 3, 11, 5 Pantone: 461C"
+      ],
+      "colorsNote": "Hex values are the official ones from the fraternity's Brand Guidelines & Media Kit. The current catalog palette uses #9B1B30 and #F3E9D2.",
+      "slogans": [
+        {
+          "id": "kappa-alpha-psi-motto",
+          "text": "Achievement In Every Field Of Human Endeavor",
+          "label": "Kappa Alpha Psi motto",
+          "sourceUrl": "https://mediakit.kappaalphapsi1911.com/",
+          "sourceTitle": "Kappa Alpha Psi Fraternity, Inc., Brand Guidelines & Media Kit, Our Objectives (official)",
+          "evidence": "Kappa Alpha Psi, a college Fraternity, was founded on January 5, 1911. The Fraternity was founded in 1911 with the motto of \"Achievement In Every Field Of Human Endeavor.\"",
+          "additionalSources": [
+            {
+              "url": "https://www.kappaalphapsi1911.com/history/",
+              "title": "Kappa Alpha Psi Fraternity, Inc., History (official site)",
+              "evidence": "Kappa Alpha Psi® proudly boasts of members who epitomize the essence of “Achievement in Every Field of Human Endeavor.”"
+            }
+          ],
+          "notes": "The brand guide capitalizes every word (also in its footer: \"Founded January 5, 1911 · Achievement In Every Field Of Human Endeavor\"); the History page uses \"Achievement in Every Field of Human Endeavor\". Same words either way.",
+          "verification": {
+            "verdict": "confirmed",
+            "checkedUrl": "https://mediakit.kappaalphapsi1911.com/",
+            "notes": "Exact wording and capitalization confirmed in the Brand Guidelines & Media Kit (Our Objectives section, where it is called the motto, and the page footer). The History page uses lowercase “in” and “of” with the same words."
+          }
+        }
+      ],
+      "licensing": {
+        "sourceUrls": [
+          "https://mediakit.kappaalphapsi1911.com/",
+          "https://www.kappaalphapsi1911.com/vendor-program"
+        ],
+        "evidence": [
+          "No person or entity can reproduce registered trademarks for profit without a current vendor's license.",
+          "A vendor's license does not include the right to use the individual or collective names, likenesses or images of the Fraternity Founders.",
+          "The letters should be displayed in souvenirs and Kappa Alpha Psi specific apparel using non-print, non-screen printed representations of Crimson on Cream, Cream on Crimson or some format of Crimson and Cream or Cream and Crimson.",
+          "Apparel paraphernalia must use the color combinations as defined in this document, namely \"Crimson and White\" or \"Red and White\".",
+          "Color Policy: The Fraternity has relaxed its policy on the sale of items using white, red or cream colors. Production and sale of merchandise in any other colors is strongly prohibited."
+        ],
+        "summary": "A paid vendor license is required to sell goods with the fraternity's marks, and even a licensed vendor may not use the founders' names, likenesses or images. The guide also asks for non-printed Greek letters on apparel, Crimson and White or Red and White apparel color combinations, and prohibits merchandise in colors other than white, red or cream."
+      },
+      "notes": [
+        "Founded as Kappa Alpha Nu; renamed Kappa Alpha Psi effective April 15, 1915. The founding year stays 1911.",
+        "No founder group name is used. The official site says “Founders” and, in places, “Revered Founders”."
+      ],
+      "verification": {
+        "verdict": "corrected",
+        "checkedUrl": "https://www.kappaalphapsi1911.com/founders/",
+        "notes": "Roster confirmed: 10 founders, every name exactly as on the official founders page, matching the charter member list on the History page; nobody missing or extra. All 10 full birth and death dates confirmed on each founder's own official page. Legal name, founding date (January 5, 1911), place (Indiana University Bloomington), the 1915 name change from Kappa Alpha Nu, colors (Crimson #70110C, Cream #F2EBD7) and the licensing lines confirmed. Founding year 1911 matches the brief. Corrections: Blakemore and Asher were “the first three freshman initiates” (the draft said “first three initiates”); Edmonds reworded the same way; Grant's 1915 degree is an A.B. with a chemistry major; Lee's page says he enlisted in 1917 rather than naming World War I; added the media kit's color policy to the licensing evidence.",
+        "checkedOn": "2026-11-30",
+        "additionalCheckedUrls": [
+          "https://www.kappaalphapsi1911.com/",
+          "https://www.kappaalphapsi1911.com/history/",
+          "https://mediakit.kappaalphapsi1911.com/",
+          "https://www.kappaalphapsi1911.com/vendor-program"
+        ]
+      }
+    },
+    {
+      "id": "omega-psi-phi",
+      "legalName": "Omega Psi Phi Fraternity, Inc.",
+      "foundingDate": "1911-11-17",
+      "foundingYear": 1911,
+      "foundedAt": "Howard University, Washington, D.C.",
+      "founderGroupName": null,
+      "colors": [
+        {
+          "name": "Royal Purple",
+          "hex": "#6D2077"
+        },
+        {
+          "name": "Old Gold",
+          "hex": "#B7A57A"
+        }
+      ],
+      "officialSiteUrl": "https://oppf.org/",
+      "founderRosterUrl": "https://oppf.org/about-omega/",
+      "foundingSourceUrl": "https://oppf.org/about-omega/",
+      "foundingEvidence": "On the evening of November 17, 1911, Omega Psi Phi was founded inside the Science Building (later renamed Thirkield Hall) at Howard University located in Washington, D.C.",
+      "foundingYearCheck": "1911 matches the brief's sleeve table and the National Pan-Hellenic Council history page.",
+      "founderGroupEvidence": [
+        "Joining them was their faculty adviser, Ernest Everett Just.",
+        "The three liberal arts students were Edgar A. Love, Oscar J. Cooper and Frank Coleman.",
+        "an impressive granite monument was dedicated to the memory of the four founders"
+      ],
+      "colorsSourceUrl": "https://oppf.org/wp-content/uploads/branding-guide.pdf",
+      "colorsEvidence": [
+        "COLOR PALETTE PRIMARY PRIMARY OLD GOLD ROYAL PURPLE HEX: #6D2077 RGB: 109, 32, 119 HSL: 293.1, 57.6%, 29.6% CMYK: 8, 73, 0, 53 PMS 259C HEX: RGB: HSL: CMYK: #B7A57A 83, 165, 122 42.3, 29.8%, 59.8% 0,10,33,28 PMS 7502C",
+        "ROYAL PURPLE HEX: #6D2077 RGB: 109, 32, 119 HSL: 293.1, 57.6%, 29.6% CMYK: 8, 73, 0, 53"
+      ],
+      "colorsNote": "Hex values are the official primary colors from the fraternity's Design and Brand Guidelines, Volume 1.2 (Royal Purple PMS 259C #6D2077, Old Gold PMS 7502C #B7A57A). In the guide's two-column layout, Royal Purple sits with #6D2077 and Old Gold with #B7A57A. The guide prints Old Gold's RGB as 83, 165, 122, which does not match #B7A57A (183, 165, 122); the hex value is used. The current catalog palette uses #4B2A6B and #C9A24A.",
+      "slogans": [
+        {
+          "id": "omega-psi-phi-motto",
+          "text": "Friendship is essential to the soul",
+          "label": "Omega Psi Phi motto",
+          "sourceUrl": "https://oppf.org/interested-in-omega-psi-phi-fraternity/",
+          "sourceTitle": "Omega Psi Phi Fraternity, Inc., Interested in Omega Psi Phi Fraternity (official site)",
+          "evidence": "Our fraternity’s motto is “Friendship is essential to the soul”.",
+          "additionalSources": [
+            {
+              "url": "https://oppf.org/about-omega/",
+              "title": "Omega Psi Phi Fraternity, Inc., About Omega (official site)",
+              "evidence": "the name Omega Psi Phi was derived. That phrase was selected as the motto."
+            },
+            {
+              "url": "https://oppf.org/happy-founders-day-to-the-men-of-omega-psi-phi/",
+              "title": "Omega Psi Phi Fraternity, Inc., Happy Founders Day to the Men of Omega Psi Phi (November 17, 2025)",
+              "evidence": "The immortal motto, “Friendship is Essential to the Soul,” symbolized by the Greek letters ΩΨΦ"
+            }
+          ],
+          "notes": "Sentence case is used on the membership page and in the brand guidelines; a 2025 Founders Day post uses title case (\"Friendship is Essential to the Soul\"). Same words either way.",
+          "verification": {
+            "verdict": "confirmed",
+            "checkedUrl": "https://oppf.org/interested-in-omega-psi-phi-fraternity/",
+            "notes": "Exact wording and sentence case confirmed (“Our fraternity’s motto is “Friendship is essential to the soul”.”). The About page and brand guide give the same phrase as the meaning of the Greek motto; the 2025 Founders Day post uses title case."
+          }
+        }
+      ],
+      "licensing": {
+        "sourceUrls": [
+          "https://oppf.org/wp-content/uploads/branding-guide.pdf",
+          "https://oppf.org/wp-content/uploads/2026-prospective-letter-1.pdf",
+          "https://oppf.org/wp-content/uploads/authorized-vendor-rules.pdf"
+        ],
+        "evidence": [
+          "Please note that the right to market/showcase the name(s), likeness, or reference to OPPF Founders, or Past or Present Grand Basilei is explicitly prohibited without prior separate written permission.",
+          "All entities selling goods bearing Omega Psi Phi Fraternity, Inc., registered and common law trademarks must be licensed in the Official vendor program.",
+          "Please note that the right to sell goods/merchandise bearing the name(s), likeness, or reference to OPPF Founders, or Past or Present Grand Basilei (International Presidents) is explicitly prohibited without prior separate written permission."
+        ],
+        "summary": "Selling goods with the fraternity's marks requires a vendor license, and goods bearing the founders' names or likenesses need separate written permission."
+      },
+      "notes": [
+        "Founded in the office of biology professor Ernest E. Just in Science Hall, now Thirkield Hall.",
+        "No founder group name is used. The official site says “Founders” and “one of the four Founders”."
+      ],
+      "founderCountEvidence": [
+        {
+          "url": "https://oppf.org/new-york-city-names-queens-street-for-omega-psi-phi-founder-bishop-edgar-a-love/",
+          "title": "Omega Psi Phi Fraternity, Inc., New York City Names Queens Street for Omega Psi Phi Founder Bishop Edgar A. Love (September 26, 2026)",
+          "evidence": "one of the four Founders of Omega Psi Phi Fraternity, Inc."
+        },
+        {
+          "url": "https://oppf.org/founder-cooper-honored/",
+          "title": "Omega Psi Phi Fraternity, Inc., Founder Cooper honored (March 19, 2020)",
+          "evidence": "His legacy as one of the Fraternity’s four founders"
+        }
+      ],
+      "verification": {
+        "verdict": "corrected",
+        "checkedUrl": "https://oppf.org/about-omega/",
+        "notes": "Roster confirmed: 4 founders (Love, Cooper, Coleman and faculty adviser Just), names and years as on the official About Omega page; nobody missing or extra. Legal name, founding date (November 17, 1911), place (Science Hall, now Thirkield Hall, Howard University, Washington, D.C.), colors (Royal Purple #6D2077, Old Gold #B7A57A) and the founders-mark licensing rule confirmed. Founding year 1911 matches the brief. Corrections: the “one of the four Founders” evidence now cites the official article it comes from; the color evidence that had been pieced together from the PDF layout was replaced with verbatim text; a licensing snippet was trimmed so it carries no dash; Cooper's 1888 birth year now also cites the City of Philadelphia historical designation nomination.",
+        "checkedOn": "2026-11-30",
+        "additionalCheckedUrls": [
+          "https://oppf.org/interested-in-omega-psi-phi-fraternity/",
+          "https://oppf.org/founder-cooper-honored/",
+          "https://oppf.org/happy-founders-day-to-the-men-of-omega-psi-phi/",
+          "https://oppf.org/new-york-city-names-queens-street-for-omega-psi-phi-founder-bishop-edgar-a-love/",
+          "https://oppf.org/wp-content/uploads/branding-guide.pdf",
+          "https://oppf.org/wp-content/uploads/2026-prospective-letter-1.pdf",
+          "https://oppf.org/wp-content/uploads/authorized-vendor-rules.pdf",
+          "https://www.phila.gov/media/20231017143912/1621-Jefferson-St-nomination.pdf"
+        ]
+      }
+    }
+  ],
+  "founders": [
+    {
+      "personId": "henry-arthur-callis",
+      "displayName": "Henry Arthur Callis",
+      "officialRosterName": "Henry Arthur Callis",
+      "organizationId": "alpha-phi-alpha",
+      "born": 1887,
+      "died": 1974,
+      "role": "One of the Seven Jewels of Alpha Phi Alpha",
+      "bio": "Callis became a practicing physician, a professor of medicine at Howard University and a prolific contributor to medical journals. He was the only one of the founders to become the fraternity’s general president.",
+      "bioSourceUrl": "https://apa1906.net/our-history/",
+      "founderSourceUrl": "https://apa1906.net/our-history/",
+      "evidence": "HENRY ARTHUR CALLIS 1887-1974 Callis became a practicing physician, Howard University Professor of Medicine and prolific contributor to medical journals.",
+      "bioEvidence": [
+        "he was the only one of the “Cornell Seven” to become general president."
+      ],
+      "quotes": [],
+      "verification": {
+        "verdict": "confirmed",
+        "checkedUrl": "https://apa1906.net/our-history/",
+        "notes": "Name, years and every bio sentence confirmed against the official history page. Existing catalog ID kept. The approved mockup prints a personal line for Callis (“this experiment in brotherly cooperation and comradeship”) that this slice did not research; it is not cataloged here."
+      }
+    },
+    {
+      "personId": "charles-henry-chapman",
+      "displayName": "Charles Henry Chapman",
+      "officialRosterName": "Charles Henry Chapman",
+      "organizationId": "alpha-phi-alpha",
+      "born": 1870,
+      "died": 1934,
+      "role": "One of the Seven Jewels of Alpha Phi Alpha",
+      "bio": "Chapman became a professor of agriculture at what is now Florida A&M University and was a founder of the fraternity’s Beta Nu Chapter there. During the organization of Alpha Chapter he was the first chairman of its committees on initiation and organization.",
+      "bioSourceUrl": "https://apa1906.net/our-history/",
+      "founderSourceUrl": "https://apa1906.net/our-history/",
+      "evidence": "CHARLES HENRY CHAPMAN 1870-1934 Chapman entered higher education and eventually became Professor of Agriculture at what is now Florida A&M University.",
+      "bioEvidence": [
+        "Chapman was a founder of FAMU’s Beta Nu Chapter.",
+        "During the organization stages of Alpha Chapter, he was the first chairman of the Committees on Initiation and Organization."
+      ],
+      "notes": "Birth year 1870 is from the official roster. BlackPast (https://www.blackpast.org/african-american-history/charles-henry-chapman-1876-1934/) and Wikipedia give 1876, so the year is disputed.",
+      "quotes": [],
+      "verification": {
+        "verdict": "confirmed",
+        "checkedUrl": "https://apa1906.net/our-history/",
+        "notes": "Name, years and every bio sentence confirmed against the official history page."
+      }
+    },
+    {
+      "personId": "eugene-kinckle-jones",
+      "displayName": "Eugene Kinckle Jones",
+      "officialRosterName": "Eugene Kinckle Jones",
+      "organizationId": "alpha-phi-alpha",
+      "born": 1885,
+      "died": 1954,
+      "role": "One of the Seven Jewels of Alpha Phi Alpha",
+      "bio": "Jones became the first executive secretary of the National Urban League. He organized the fraternity’s first three chapters beyond Cornell, and his status as a founder was not finally established until 1952.",
+      "bioSourceUrl": "https://apa1906.net/our-history/",
+      "founderSourceUrl": "https://apa1906.net/our-history/",
+      "evidence": "EUGENE KINCKLE JONES 1885-1954 Jones became the first executive secretary of the National Urban League.",
+      "bioEvidence": [
+        "A versatile leader, he organized the first three fraternity chapters that branched out from Cornell",
+        "His status as a founder was not finally established until 1952."
+      ],
+      "quotes": [],
+      "verification": {
+        "verdict": "corrected",
+        "checkedUrl": "https://apa1906.net/our-history/",
+        "notes": "Name and years confirmed. Bio wording changed from “formally established in 1952” to the source's “not finally established until 1952”."
+      }
+    },
+    {
+      "personId": "george-biddle-kelley",
+      "displayName": "George Biddle Kelley",
+      "officialRosterName": "George Biddle Kelley",
+      "organizationId": "alpha-phi-alpha",
+      "born": 1884,
+      "died": 1962,
+      "role": "One of the Seven Jewels of Alpha Phi Alpha",
+      "bio": "Kelley, a civil engineering student, was Alpha Chapter’s first president and served on the committees that worked out the fraternity’s handshake and ritual. He became the first African American engineer registered in the state of New York.",
+      "bioSourceUrl": "https://apa1906.net/our-history/",
+      "founderSourceUrl": "https://apa1906.net/our-history/",
+      "evidence": "GEORGE BIDDLE KELLEY 1884-1962 Kelley became the first African-American engineer registered in the state of New York.",
+      "bioEvidence": [
+        "the civil engineering student also became Alpha Chapter’s first president.",
+        "In addition, he served on committees that worked out the handshake and ritual."
+      ],
+      "quotes": [],
+      "verification": {
+        "verdict": "confirmed",
+        "checkedUrl": "https://apa1906.net/our-history/",
+        "notes": "Name, years and every bio sentence confirmed against the official history page."
+      }
+    },
+    {
+      "personId": "nathaniel-allison-murray",
+      "displayName": "Nathaniel Allison Murray",
+      "officialRosterName": "Nathaniel Allison Murray",
+      "organizationId": "alpha-phi-alpha",
+      "born": 1884,
+      "died": 1959,
+      "role": "One of the Seven Jewels of Alpha Phi Alpha",
+      "bio": "Murray served on Alpha Chapter’s first committee on organization of the new fraternity. He later taught in the public schools of Washington, D.C., spending much of his career at Armstrong Vocational High School.",
+      "bioSourceUrl": "https://apa1906.net/our-history/",
+      "founderSourceUrl": "https://apa1906.net/our-history/",
+      "evidence": "NATHANIEL ALLISON MURRAY 1884-1959 Murray pursued graduate work after completing his undergraduate studies at Howard.",
+      "bioEvidence": [
+        "He later returned home to Washington, D.C., where he taught in public schools. Much of his career was spent at Armstrong Vocational High School in the District of Columbia.",
+        "He was a member of Alpha Chapter’s first committee on organization of the new fraternal group"
+      ],
+      "quotes": [],
+      "verification": {
+        "verdict": "confirmed",
+        "checkedUrl": "https://apa1906.net/our-history/",
+        "notes": "Name, years and every bio sentence confirmed against the official history page."
+      }
+    },
+    {
+      "personId": "robert-harold-ogle",
+      "displayName": "Robert Harold Ogle",
+      "officialRosterName": "Robert Harold Ogle",
+      "organizationId": "alpha-phi-alpha",
+      "born": 1886,
+      "died": 1936,
+      "role": "One of the Seven Jewels of Alpha Phi Alpha",
+      "bio": "Ogle proposed the fraternity’s colors and was Alpha Chapter’s first secretary. He later served as a professional staff member of the United States Senate Committee on Appropriations.",
+      "bioSourceUrl": "https://apa1906.net/our-history/",
+      "founderSourceUrl": "https://apa1906.net/our-history/",
+      "evidence": "ROBERT HAROLD OGLE 1886-1936 Ogle entered the career secretarial field and had the unique privilege of serving as a professional staff member to the United States Senate Committee on Appropriations.",
+      "bioEvidence": [
+        "He proposed the fraternity’s colors and was Alpha Chapter’s first secretary."
+      ],
+      "quotes": [],
+      "verification": {
+        "verdict": "confirmed",
+        "checkedUrl": "https://apa1906.net/our-history/",
+        "notes": "Name, years and every bio sentence confirmed against the official history page."
+      }
+    },
+    {
+      "personId": "vertner-woodson-tandy",
+      "displayName": "Vertner Woodson Tandy",
+      "officialRosterName": "Vertner Woodson Tandy",
+      "organizationId": "alpha-phi-alpha",
+      "born": 1885,
+      "died": 1949,
+      "role": "One of the Seven Jewels of Alpha Phi Alpha",
+      "bio": "Tandy designed the fraternity pin, served as Alpha Chapter’s first treasurer and took the initiative to incorporate the fraternity. He became the state of New York’s first registered Black architect, with offices on Broadway in New York City.",
+      "bioSourceUrl": "https://apa1906.net/our-history/",
+      "founderSourceUrl": "https://apa1906.net/our-history/",
+      "evidence": "VERTNER WOODSON TANDY 1885-1949 Tandy became the state of New York’s first registered black architect, with offices on Broadway in New York City.",
+      "bioEvidence": [
+        "Tandy was the designer of the fraternity pin",
+        "He was Alpha Chapter’s first treasurer and took the initiative to incorporate the fraternity."
+      ],
+      "quotes": [],
+      "verification": {
+        "verdict": "confirmed",
+        "checkedUrl": "https://apa1906.net/our-history/",
+        "notes": "Name, years and every bio sentence confirmed against the official history page."
+      }
+    },
+    {
+      "personId": "anna-easter-brown",
+      "displayName": "Anna Easter Brown",
+      "officialRosterName": "Anna Easter Brown",
+      "organizationId": "alpha-kappa-alpha",
+      "born": 1879,
+      "died": 1957,
+      "role": "One of the nine original founders of Alpha Kappa Alpha",
+      "bio": "Brown was the first treasurer of Alpha Chapter and graduated from Howard University in 1909. She taught in Rocky Mount, North Carolina, for more than 30 years and became the chartering president of Chi Omega Chapter.",
+      "bioSourceUrl": "https://aka1908.com/about/our-founders/",
+      "founderSourceUrl": "https://aka1908.com/about/our-founders/",
+      "evidence": "Birth: 1879 Death: 1957 Anna Easter Brown Founder Anna Easter Brown was the first treasurer of Alpha Chapter of Alpha Kappa Alpha Sorority.",
+      "bioEvidence": [
+        "She graduated from Howard University in 1909 and began her teaching career in Bricks, NC. She went on to teach in Rocky Mount, NC for more than 30 years and became the chartering president of Chi Omega Chapter."
+      ],
+      "groupSourceUrl": "https://web.archive.org/web/20250115164401/https://aka1908.com/about/founders/",
+      "groupEvidence": [
+        "The Nine Founders were: Anna Easter Brown, Beulah Burke, Lillie Burke, Marjorie Hill, Margaret Flagg Holmes, Ethel Hedgemon (Lyle), Lavinia Norman, Lucy Diggs Slowe and Marie Woolfolk (Taylor)."
+      ],
+      "quotes": [],
+      "verification": {
+        "verdict": "confirmed",
+        "checkedUrl": "https://aka1908.com/about/our-founders/",
+        "notes": "Name heading, birth and death years and every bio sentence confirmed against the official profile card; group (nine or sophomores) confirmed on the archived January 2025 official page."
+      }
+    },
+    {
+      "personId": "beulah-elizabeth-burke",
+      "displayName": "Beulah Elizabeth Burke",
+      "officialRosterName": "Beulah Elizabeth Burke",
+      "organizationId": "alpha-kappa-alpha",
+      "born": 1885,
+      "died": 1975,
+      "role": "One of the nine original founders of Alpha Kappa Alpha",
+      "bio": "Burke is credited with creating the sorority’s name, motto and colors. She later chartered the first three undergraduate chapters established after the sorority’s incorporation.",
+      "bioSourceUrl": "https://aka1908.com/about/our-founders/",
+      "founderSourceUrl": "https://aka1908.com/about/our-founders/",
+      "evidence": "Birth: 1885 Death: 1975 Beulah Elizabeth Burke Founder Beulah Elizabeth Burke is credited with having created the name, motto and colors of Alpha Kappa Alpha Sorority.",
+      "bioEvidence": [
+        "chartered the first three undergraduate chapters of the sorority that were established after incorporation"
+      ],
+      "groupSourceUrl": "https://web.archive.org/web/20250115164401/https://aka1908.com/about/founders/",
+      "groupEvidence": [
+        "The Nine Founders were: Anna Easter Brown, Beulah Burke, Lillie Burke, Marjorie Hill, Margaret Flagg Holmes, Ethel Hedgemon (Lyle), Lavinia Norman, Lucy Diggs Slowe and Marie Woolfolk (Taylor)."
+      ],
+      "quotes": [],
+      "verification": {
+        "verdict": "confirmed",
+        "checkedUrl": "https://aka1908.com/about/our-founders/",
+        "notes": "Name heading, birth and death years and every bio sentence confirmed against the official profile card; group (nine or sophomores) confirmed on the archived January 2025 official page."
+      }
+    },
+    {
+      "personId": "lillie-e-burke",
+      "displayName": "Lillie E. Burke",
+      "officialRosterName": "Lillie E. Burke",
+      "organizationId": "alpha-kappa-alpha",
+      "born": 1884,
+      "died": 1949,
+      "role": "One of the nine original founders of Alpha Kappa Alpha",
+      "bio": "Burke, the older sister of fellow founder Beulah Burke, was an honor student, a Greek scholar and a senior when the sorority was formed, and she is credited with helping create its motto. She was a charter member of Xi Omega Chapter, the first graduate chapter in the District of Columbia.",
+      "bioSourceUrl": "https://aka1908.com/about/our-founders/",
+      "founderSourceUrl": "https://aka1908.com/about/our-founders/",
+      "evidence": "Birth: 1884 Death: 1949 Lillie E. Burke Founder Lillie E. Burke enrolled in Howard University’s preparatory academy in tandem with her younger sister, Beulah",
+      "bioEvidence": [
+        "At the time of the formation of the Sorority, Burke, like her sister, was an honor student, a Greek scholar and a senior. She is credited with having helped with the creation of the Alpha Kappa Alpha Sorority motto and was a charter member of Xi Omega Chapter, the first graduate chapter in the District of Columbia."
+      ],
+      "groupSourceUrl": "https://web.archive.org/web/20250115164401/https://aka1908.com/about/founders/",
+      "groupEvidence": [
+        "The Nine Founders were: Anna Easter Brown, Beulah Burke, Lillie Burke, Marjorie Hill, Margaret Flagg Holmes, Ethel Hedgemon (Lyle), Lavinia Norman, Lucy Diggs Slowe and Marie Woolfolk (Taylor)."
+      ],
+      "quotes": [],
+      "verification": {
+        "verdict": "confirmed",
+        "checkedUrl": "https://aka1908.com/about/our-founders/",
+        "notes": "Name heading, birth and death years and every bio sentence confirmed against the official profile card; group (nine or sophomores) confirmed on the archived January 2025 official page."
+      }
+    },
+    {
+      "personId": "margaret-flagg-holmes",
+      "displayName": "Margaret Flagg Holmes",
+      "officialRosterName": "Margaret Flagg (Holmes)",
+      "organizationId": "alpha-kappa-alpha",
+      "born": 1886,
+      "died": 1976,
+      "role": "One of the nine original founders of Alpha Kappa Alpha",
+      "bio": "Flagg helped write the sorority’s first constitution and bylaws, and her recorded recollections preserve character sketches of the other founders. She later served as vice president and recording secretary of Theta Omega Chapter in Chicago.",
+      "bioSourceUrl": "https://aka1908.com/about/our-founders/",
+      "founderSourceUrl": "https://aka1908.com/about/our-founders/",
+      "evidence": "Birth: 1886 Death: 1976 Margaret Flagg (Holmes) Founder Margaret Flagg helped write Alpha Kappa Alpha Sorority’s first constitution and bylaws.",
+      "bioEvidence": [
+        "It is through her recorded recollections about the personalities of the other founders that the character sketches of those pioneering young women now exist for future generations of members.",
+        "moved back to her childhood home of Chicago, IL. Once back home, Holmes served as vice president and recording secretary of Theta Omega Chapter."
+      ],
+      "groupSourceUrl": "https://web.archive.org/web/20250115164401/https://aka1908.com/about/founders/",
+      "groupEvidence": [
+        "The Nine Founders were: Anna Easter Brown, Beulah Burke, Lillie Burke, Marjorie Hill, Margaret Flagg Holmes, Ethel Hedgemon (Lyle), Lavinia Norman, Lucy Diggs Slowe and Marie Woolfolk (Taylor)."
+      ],
+      "quotes": [],
+      "verification": {
+        "verdict": "confirmed",
+        "checkedUrl": "https://aka1908.com/about/our-founders/",
+        "notes": "Name heading, birth and death years and every bio sentence confirmed against the official profile card; group (nine or sophomores) confirmed on the archived January 2025 official page."
+      }
+    },
+    {
+      "personId": "ethel-hedgeman-lyle",
+      "displayName": "Ethel Hedgemon Lyle",
+      "officialRosterName": "Ethel Hedgemon (Lyle)",
+      "organizationId": "alpha-kappa-alpha",
+      "born": 1887,
+      "died": 1950,
+      "role": "One of the nine original founders of Alpha Kappa Alpha",
+      "bio": "Lyle led the effort that created Alpha Kappa Alpha, and the sorority calls her its visionary and principal founder. She served as national treasurer for 23 years and is the only member ever named Honorary International President.",
+      "bioSourceUrl": "https://aka1908.com/about/our-founders/",
+      "founderSourceUrl": "https://aka1908.com/about/our-founders/",
+      "evidence": "Birth: 1887 Death: 1950 Ethel Hedgemon (Lyle) Founder Ethel Hedgemon was the visionary and principal founder of Alpha Kappa Alpha Sorority.",
+      "bioEvidence": [
+        "Ethel Hedgemon was the visionary and principal founder of Alpha Kappa Alpha Sorority.",
+        "propelled her to spearhead the movement that led to the founding of the nation’s first black sorority.",
+        "served as national treasurer for 23 years, was a charter member and president of Omega Omega Chapter in Philadelphia, PA and is the only member ever to be named Honorary International President."
+      ],
+      "groupSourceUrl": "https://web.archive.org/web/20250115164401/https://aka1908.com/about/founders/",
+      "groupEvidence": [
+        "The Nine Founders were: Anna Easter Brown, Beulah Burke, Lillie Burke, Marjorie Hill, Margaret Flagg Holmes, Ethel Hedgemon (Lyle), Lavinia Norman, Lucy Diggs Slowe and Marie Woolfolk (Taylor)."
+      ],
+      "notes": "Existing personId kept. The current official visible spelling is “Hedgemon” (roster heading, profile, history and about pages). The same official founders page still uses “Hedgeman” in its image file names (Ethel-Hedgeman-Lyle.jpg) and alt text, the 2018 official site used “Hedgeman”, and the approved mockup prints “Ethel Hedgeman Lyle”. Note that scripts/build-catalog.mjs does not change displayName for people already in the catalog, so the site keeps “Ethel Hedgeman Lyle” unless the owner adds an override. Owner decision needed.",
+      "quotes": [],
+      "verification": {
+        "verdict": "corrected",
+        "checkedUrl": "https://aka1908.com/about/our-founders/",
+        "notes": "Name heading, years and bio facts confirmed. Bio subject changed from “Ethel Hedgemon” to “Lyle” so it does not conflict with whichever spelling the owner prints. The approved mockup prints a personal line for her (“It is a force bigger than we are; stronger than we are”) that this slice did not research; it is not cataloged here."
+      }
+    },
+    {
+      "personId": "marjorie-hill",
+      "displayName": "Marjorie Hill",
+      "officialRosterName": "Marjorie Hill",
+      "organizationId": "alpha-kappa-alpha",
+      "born": null,
+      "died": 1909,
+      "role": "One of the nine original founders of Alpha Kappa Alpha",
+      "bio": "Hill was a senior at Howard University when she joined the small group that formed the sorority, and she began a teaching career after graduating. She died in the summer of 1909, the first member of the sorority to die.",
+      "bioSourceUrl": "https://aka1908.com/about/our-founders/",
+      "founderSourceUrl": "https://aka1908.com/about/our-founders/",
+      "evidence": "Birth: Unknown Death: 1909 Marjorie Hill Founder Marjorie Hill was a senior at Howard University when she joined the small group that went on to form the sorority and graduated shortly after our founding.",
+      "bioEvidence": [
+        "she died during the summer of 1909, becoming our first Ivy Beyond the Wall"
+      ],
+      "groupSourceUrl": "https://web.archive.org/web/20250115164401/https://aka1908.com/about/founders/",
+      "groupEvidence": [
+        "The Nine Founders were: Anna Easter Brown, Beulah Burke, Lillie Burke, Marjorie Hill, Margaret Flagg Holmes, Ethel Hedgemon (Lyle), Lavinia Norman, Lucy Diggs Slowe and Marie Woolfolk (Taylor)."
+      ],
+      "quotes": [],
+      "verification": {
+        "verdict": "confirmed",
+        "checkedUrl": "https://aka1908.com/about/our-founders/",
+        "notes": "Name heading, birth and death years and every bio sentence confirmed against the official profile card; group (nine or sophomores) confirmed on the archived January 2025 official page."
+      }
+    },
+    {
+      "personId": "lavinia-norman",
+      "displayName": "Lavinia Norman",
+      "officialRosterName": "Lavinia Norman",
+      "organizationId": "alpha-kappa-alpha",
+      "born": 1882,
+      "died": 1983,
+      "role": "One of the nine original founders of Alpha Kappa Alpha",
+      "bio": "Norman served on the sorority’s first constitution and bylaws committee and presided at its first Ivy Day ceremony in 1909. She taught English, Latin and French at Douglass High School for more than four decades and was the last survivor of the nine original founders, dying at age 100.",
+      "bioSourceUrl": "https://aka1908.com/about/our-founders/",
+      "founderSourceUrl": "https://aka1908.com/about/our-founders/",
+      "evidence": "Birth: 1882 Death: 1983 Lavinia Norman Founder Lavinia Norman was a member of Alpha Kappa Alpha Sorority’s first constitution and bylaws committee and the presiding officer at the first Ivy Day ceremony in 1909",
+      "bioEvidence": [
+        "Norman was the last survivor of the nine founders when she died at the age of 100.",
+        "During her career at Douglass High School which spanned more than four decades, Norman taught English, Latin and French"
+      ],
+      "groupSourceUrl": "https://web.archive.org/web/20250115164401/https://aka1908.com/about/founders/",
+      "groupEvidence": [
+        "The Nine Founders were: Anna Easter Brown, Beulah Burke, Lillie Burke, Marjorie Hill, Margaret Flagg Holmes, Ethel Hedgemon (Lyle), Lavinia Norman, Lucy Diggs Slowe and Marie Woolfolk (Taylor)."
+      ],
+      "quotes": [],
+      "verification": {
+        "verdict": "confirmed",
+        "checkedUrl": "https://aka1908.com/about/our-founders/",
+        "notes": "Name heading, birth and death years and every bio sentence confirmed against the official profile card; group (nine or sophomores) confirmed on the archived January 2025 official page."
+      }
+    },
+    {
+      "personId": "lucy-diggs-slowe",
+      "displayName": "Lucy Diggs Slowe",
+      "officialRosterName": "Lucy Diggs Slowe",
+      "organizationId": "alpha-kappa-alpha",
+      "born": 1885,
+      "died": 1937,
+      "role": "One of the nine original founders of Alpha Kappa Alpha",
+      "bio": "Slowe was the sorority’s first president and graduated from Howard University as valedictorian in 1908. She later became the first Black female college dean at Howard University and won the 1917 American Tennis Association national tournament.",
+      "bioSourceUrl": "https://aka1908.com/about/our-founders/",
+      "founderSourceUrl": "https://aka1908.com/about/our-founders/",
+      "evidence": "Birth: 1885 Death: 1937 Lucy Diggs Slowe Founder A conscientious, hardworking and serious student, Lucy Slowe became the first president of Alpha Kappa Alpha Sorority",
+      "bioEvidence": [
+        "After graduating as valedictorian in 1908",
+        "Her notable achievements included being the first Black female college dean at Howard University",
+        "winning the 1917 American Tennis Association national tournament in Baltimore"
+      ],
+      "groupSourceUrl": "https://web.archive.org/web/20250115164401/https://aka1908.com/about/founders/",
+      "groupEvidence": [
+        "The Nine Founders were: Anna Easter Brown, Beulah Burke, Lillie Burke, Marjorie Hill, Margaret Flagg Holmes, Ethel Hedgemon (Lyle), Lavinia Norman, Lucy Diggs Slowe and Marie Woolfolk (Taylor)."
+      ],
+      "notes": "Birth year 1885 is from the official roster. Wikipedia gives July 4, 1883, citing a 2012 SUNY Press biography (Faithful to the Task at Hand) and a 2020 New York Times obituary, so the year is disputed.",
+      "quotes": [],
+      "verification": {
+        "verdict": "confirmed",
+        "checkedUrl": "https://aka1908.com/about/our-founders/",
+        "notes": "Name heading, birth and death years and every bio sentence confirmed against the official profile card; group (nine or sophomores) confirmed on the archived January 2025 official page."
+      }
+    },
+    {
+      "personId": "marie-woolfolk-taylor",
+      "displayName": "Marie Woolfolk Taylor",
+      "officialRosterName": "Marie Woolfolk (Taylor)",
+      "organizationId": "alpha-kappa-alpha",
+      "born": 1893,
+      "died": 1960,
+      "role": "One of the nine original founders of Alpha Kappa Alpha",
+      "bio": "Woolfolk helped Ethel Hedgemon make the case for a sorority to the Howard University administration in 1907, then served as the sorority’s first secretary and extended the invitations to the sophomores who were added to the founding group. She later became the chartering president of Kappa Omega Chapter in Atlanta.",
+      "bioSourceUrl": "https://aka1908.com/about/our-founders/",
+      "founderSourceUrl": "https://aka1908.com/about/our-founders/",
+      "evidence": "Birth: 1893 Death: 1960 Marie Woolfolk (Taylor) Founder As a result of her passion and strong-willed nature, Marie Woolfolk was selected by Ethel Hedgemon to help her make the case for a sorority to the Howard University administration in the fall of 1907.",
+      "bioEvidence": [
+        "Woolfolk served as the first secretary, was a member of the first constitution and bylaws committee, and she then extended invitations to the university sophomores who were eventually added to the founding group.",
+        "She became the chartering president of Kappa Omega Chapter in Atlanta, GA."
+      ],
+      "groupSourceUrl": "https://web.archive.org/web/20250115164401/https://aka1908.com/about/founders/",
+      "groupEvidence": [
+        "The Nine Founders were: Anna Easter Brown, Beulah Burke, Lillie Burke, Marjorie Hill, Margaret Flagg Holmes, Ethel Hedgemon (Lyle), Lavinia Norman, Lucy Diggs Slowe and Marie Woolfolk (Taylor)."
+      ],
+      "quotes": [],
+      "verification": {
+        "verdict": "confirmed",
+        "checkedUrl": "https://aka1908.com/about/our-founders/",
+        "notes": "Name heading, birth and death years and every bio sentence confirmed against the official profile card; group (nine or sophomores) confirmed on the archived January 2025 official page."
+      }
+    },
+    {
+      "personId": "norma-elizabeth-boyd",
+      "displayName": "Norma Elizabeth Boyd",
+      "officialRosterName": "Norma Elizabeth Boyd",
+      "organizationId": "alpha-kappa-alpha",
+      "born": 1888,
+      "died": 1985,
+      "role": "Sophomore founder and incorporator of Alpha Kappa Alpha",
+      "bio": "Boyd, one of the seven founders from the sophomore group, was also an incorporator of the sorority and its first national corresponding secretary. She founded the National Nonpartisan Council on Public Affairs and was the sorority’s last surviving endowed founder.",
+      "bioSourceUrl": "https://aka1908.com/about/our-founders/",
+      "founderSourceUrl": "https://aka1908.com/about/our-founders/",
+      "evidence": "Birth: 1888 Death: 1985 Norma Elizabeth Boyd Founder In addition to being one of the seven endowed founders in the sophomore group, Norma Boyd was also an incorporator of Alpha Kappa Alpha Sorority",
+      "bioEvidence": [
+        "She served as Alpha Kappa Alpha’s first national corresponding secretary",
+        "founder of the National Nonpartisan Council (NPC) on Public Affairs",
+        "Boyd was Alpha Kappa Alpha Sorority’s last surviving endowed founder."
+      ],
+      "groupSourceUrl": "https://web.archive.org/web/20250115164401/https://aka1908.com/about/founders/",
+      "groupEvidence": [
+        "Those seven, “The Sophomores,” included: Norma Boyd, Ethel Jones (Mowbray), Alice Murray, Sarah Meriweather (Nutter), Joanna Berry (Shields), Carrie Snowden and Harriet Terry.",
+        "Incorporators Nellie May Quander, Norma E. Boyd, Minnie Beatrice Smith, Julia Evangeline Brooks, Ethel Jones, Nellie Pratt"
+      ],
+      "quotes": [],
+      "verification": {
+        "verdict": "confirmed",
+        "checkedUrl": "https://aka1908.com/about/our-founders/",
+        "notes": "Name heading, birth and death years and every bio sentence confirmed against the official profile card; group (nine or sophomores) confirmed on the archived January 2025 official page."
+      }
+    },
+    {
+      "personId": "ethel-jones-mowbray",
+      "displayName": "Ethel Jones Mowbray",
+      "officialRosterName": "Ethel Jones (Mowbray)",
+      "organizationId": "alpha-kappa-alpha",
+      "born": null,
+      "died": 1948,
+      "role": "Sophomore founder and incorporator of Alpha Kappa Alpha",
+      "bio": "Jones, one of the seven sophomores given founder status, was president of Alpha Chapter in her final semester in 1910. When the sorority’s existence was threatened in 1912 she worked with Nellie Quander to take measures to ensure its survival, and after incorporation she became vice president of the first board of directors.",
+      "bioSourceUrl": "https://aka1908.com/about/our-founders/",
+      "founderSourceUrl": "https://aka1908.com/about/our-founders/",
+      "evidence": "Birth: Unknown Death: 1948 Ethel Jones (Mowbray) Founder Like Lucy Slowe, Ethel Hedgemon, Lavinia Norman and Harriet Terry before her, Ethel Jones, one of the seven sophomores accorded founder status, became the president of Alpha Chapter of Alpha Kappa Alpha Sorority in the last semester of her senior year in 1910.",
+      "bioEvidence": [
+        "When the sorority’s existence was threatened in 1912, she worked with incorporator, Nellie Quander, to take measures to ensure our survival.",
+        "Jones was installed as vice president of the first board of directors."
+      ],
+      "groupSourceUrl": "https://web.archive.org/web/20250115164401/https://aka1908.com/about/founders/",
+      "groupEvidence": [
+        "Those seven, “The Sophomores,” included: Norma Boyd, Ethel Jones (Mowbray), Alice Murray, Sarah Meriweather (Nutter), Joanna Berry (Shields), Carrie Snowden and Harriet Terry.",
+        "Incorporators Nellie May Quander, Norma E. Boyd, Minnie Beatrice Smith, Julia Evangeline Brooks, Ethel Jones, Nellie Pratt"
+      ],
+      "quotes": [],
+      "verification": {
+        "verdict": "corrected",
+        "checkedUrl": "https://aka1908.com/about/our-founders/",
+        "notes": "Name heading and years confirmed; listed as an incorporator on the archived official founders page. Bio wording changed from “to secure its survival” to the source's “to take measures to ensure” its survival."
+      }
+    },
+    {
+      "personId": "alice-porter-murray",
+      "displayName": "Alice Porter Murray",
+      "officialRosterName": "Alice Porter Murray",
+      "organizationId": "alpha-kappa-alpha",
+      "born": null,
+      "died": null,
+      "role": "One of the seven sophomore founders of Alpha Kappa Alpha",
+      "bio": "Murray was one of the sophomores invited to join the sorority, where she took part in its literary and social activities and was noted for her poetry and prose. Upon her graduation in 1910 she lost contact with the sorority.",
+      "bioSourceUrl": "https://aka1908.com/about/our-founders/",
+      "founderSourceUrl": "https://aka1908.com/about/our-founders/",
+      "evidence": "Birth: Unknown Death: Unknown Alice Porter Murray Founder Alice Porter Murray was one of the sophomores invited to join Alpha Kappa Alpha Sorority in 1909.",
+      "bioEvidence": [
+        "She was also a gifted writer, noted for her poetry, prose and cultural commentary.",
+        "Upon her graduation in 1910 with a degree in liberal arts and pedagogy, Murray lost contact with Alpha Kappa Alpha Sorority."
+      ],
+      "groupSourceUrl": "https://web.archive.org/web/20250115164401/https://aka1908.com/about/founders/",
+      "groupEvidence": [
+        "Those seven, “The Sophomores,” included: Norma Boyd, Ethel Jones (Mowbray), Alice Murray, Sarah Meriweather (Nutter), Joanna Berry (Shields), Carrie Snowden and Harriet Terry."
+      ],
+      "notes": "The official profile says she was invited to join in 1909; other official text places the sophomores' admission soon after the January 1908 founding. The bio omits the year.",
+      "quotes": [],
+      "verification": {
+        "verdict": "corrected",
+        "checkedUrl": "https://aka1908.com/about/our-founders/",
+        "notes": "Name heading confirmed; birth and death are “Unknown” on the official card. Bio reworded to follow the source (she lost contact upon graduating in 1910, not “later”)."
+      }
+    },
+    {
+      "personId": "sarah-meriwether-nutter",
+      "displayName": "Sarah Meriwether Nutter",
+      "officialRosterName": "Sarah Meriwether (Nutter)",
+      "organizationId": "alpha-kappa-alpha",
+      "born": null,
+      "died": 1950,
+      "role": "One of the seven sophomore founders of Alpha Kappa Alpha",
+      "bio": "Meriwether delivered the oration at the sorority’s May 1909 Ivy Day celebration. After moving to Charleston, West Virginia, she helped establish Nu Chapter at what is now West Virginia State University in 1922 and Beta Beta Omega Chapter in 1934.",
+      "bioSourceUrl": "https://aka1908.com/about/our-founders/",
+      "founderSourceUrl": "https://aka1908.com/about/our-founders/",
+      "evidence": "Birth: Unknown Death: 1950 Sarah Meriwether (Nutter) Founder Sarah Meriwether’s father, James, was a Howard alumnus and trustee",
+      "bioEvidence": [
+        "delivering the oration at the May 1909 Ivy Day Celebration",
+        "she helped to establish two chapters of Alpha Kappa Alpha Sorority: Nu Chapter at West Collegiate Institute (now West Virginia State University) in 1922 and Beta Beta Omega Chapter in Charleston during 1934."
+      ],
+      "groupSourceUrl": "https://web.archive.org/web/20250115164401/https://aka1908.com/about/founders/",
+      "groupEvidence": [
+        "Those seven, “The Sophomores,” included: Norma Boyd, Ethel Jones (Mowbray), Alice Murray, Sarah Meriweather (Nutter), Joanna Berry (Shields), Carrie Snowden and Harriet Terry."
+      ],
+      "notes": "The current official spelling is “Meriwether”. The January 2025 version of the official founders page spelled it “Meriweather” in its paragraph but “Meriwether” on her card.",
+      "quotes": [],
+      "verification": {
+        "verdict": "confirmed",
+        "checkedUrl": "https://aka1908.com/about/our-founders/",
+        "notes": "Name heading, birth and death years and every bio sentence confirmed against the official profile card; group (nine or sophomores) confirmed on the archived January 2025 official page."
+      }
+    },
+    {
+      "personId": "joanna-mary-berry-shields",
+      "displayName": "Joanna Mary Berry Shields",
+      "officialRosterName": "Joanna Mary Berry (Shields)",
+      "organizationId": "alpha-kappa-alpha",
+      "born": 1884,
+      "died": 1965,
+      "role": "One of the seven sophomore founders of Alpha Kappa Alpha",
+      "bio": "Berry served as custodian of Alpha Chapter’s records in the fall of 1909 and graduated in 1910. She taught in Virginia and worked in schools in North Carolina, New York and South Carolina, and she helped secure a grant that increased the school year for African Americans in South Carolina from three to six months.",
+      "bioSourceUrl": "https://aka1908.com/about/our-founders/",
+      "founderSourceUrl": "https://aka1908.com/about/our-founders/",
+      "evidence": "Birth: 1884 Death: 1965 Joanna Mary Berry (Shields) Founder Joanna Berry, a distant relative of co-founder Lavinia Norman, was known for her dignity, poise and grace.",
+      "bioEvidence": [
+        "She served as custodian of Alpha Chapter’s records during the fall of 1909. After graduating in 1910, she began her teaching career at Manassas Institute, her former high school in Virginia and continued her career working within schools located in North Carolina, New York and South Carolina.",
+        "she helped to secure a grant that increased the school year from three to six months for African Americans in South Carolina"
+      ],
+      "groupSourceUrl": "https://web.archive.org/web/20250115164401/https://aka1908.com/about/founders/",
+      "groupEvidence": [
+        "Those seven, “The Sophomores,” included: Norma Boyd, Ethel Jones (Mowbray), Alice Murray, Sarah Meriweather (Nutter), Joanna Berry (Shields), Carrie Snowden and Harriet Terry."
+      ],
+      "quotes": [],
+      "verification": {
+        "verdict": "corrected",
+        "checkedUrl": "https://aka1908.com/about/our-founders/",
+        "notes": "Name heading and years confirmed. Bio reworded to match the source: the grant lengthened the school year “for African Americans in South Carolina” (the draft said “for African American students”)."
+      }
+    },
+    {
+      "personId": "carrie-estelle-snowden",
+      "displayName": "Carrie Estelle Snowden",
+      "officialRosterName": "Carrie Estelle Snowden",
+      "organizationId": "alpha-kappa-alpha",
+      "born": null,
+      "died": 1948,
+      "role": "One of the seven sophomore founders of Alpha Kappa Alpha",
+      "bio": "Snowden was a sophomore when the sorority was founded and became its corresponding secretary in the fall of 1909. After graduating in 1910 she taught in Washington, D.C., and Baltimore schools and later worked at Howard University.",
+      "bioSourceUrl": "https://aka1908.com/about/our-founders/",
+      "founderSourceUrl": "https://aka1908.com/about/our-founders/",
+      "evidence": "Birth: Unknown Death: 1948 Carrie Estelle Snowden Founder A sophomore when the sorority was founded, Carrie E. Snowden was one who took on the mantle of leadership since six of the nine founders graduated in May 1908.",
+      "bioEvidence": [
+        "During the fall semester of 1909, she became the new sorority’s corresponding secretary.",
+        "After graduating in 1910 and teaching in DC and Baltimore schools, she returned to Howard University to work as a switchboard operator."
+      ],
+      "groupSourceUrl": "https://web.archive.org/web/20250115164401/https://aka1908.com/about/founders/",
+      "groupEvidence": [
+        "Those seven, “The Sophomores,” included: Norma Boyd, Ethel Jones (Mowbray), Alice Murray, Sarah Meriweather (Nutter), Joanna Berry (Shields), Carrie Snowden and Harriet Terry."
+      ],
+      "quotes": [],
+      "verification": {
+        "verdict": "confirmed",
+        "checkedUrl": "https://aka1908.com/about/our-founders/",
+        "notes": "Name heading, birth and death years and every bio sentence confirmed against the official profile card; group (nine or sophomores) confirmed on the archived January 2025 official page."
+      }
+    },
+    {
+      "personId": "harriet-josephine-terry",
+      "displayName": "Harriet Josephine Terry",
+      "officialRosterName": "Harriet Josephine Terry",
+      "organizationId": "alpha-kappa-alpha",
+      "born": 1885,
+      "died": 1967,
+      "role": "One of the seven sophomore founders of Alpha Kappa Alpha",
+      "bio": "Terry was the first of the sophomores to serve as the sorority’s president, succeeding Lavinia Norman in the fall of 1909, and she composed a hymn for its first induction ceremony. She taught at Alabama A&M University from 1922 until she retired in 1959.",
+      "bioSourceUrl": "https://aka1908.com/about/our-founders/",
+      "founderSourceUrl": "https://aka1908.com/about/our-founders/",
+      "evidence": "Birth: 1885 Death: 1967 Harriet Josephine Terry Founder Remembered fondly for her captivating smile, Harriet Josephine Terry brought congeniality, intellect and organizational skills with her membership in Alpha Kappa Alpha Sorority.",
+      "bioEvidence": [
+        "She was the first of the sophomores to assume the role of president in the sorority, succeeding Lavinia Norman in the fall of 1909",
+        "Terry was a skilled songwriter who composed a hymn for the sorority’s first induction ceremony in 1909.",
+        "returned to teaching at Alabama A&M University in Huntsville in 1922, where she taught until she retired in 1959."
+      ],
+      "groupSourceUrl": "https://web.archive.org/web/20250115164401/https://aka1908.com/about/founders/",
+      "groupEvidence": [
+        "Those seven, “The Sophomores,” included: Norma Boyd, Ethel Jones (Mowbray), Alice Murray, Sarah Meriweather (Nutter), Joanna Berry (Shields), Carrie Snowden and Harriet Terry."
+      ],
+      "quotes": [],
+      "verification": {
+        "verdict": "confirmed",
+        "checkedUrl": "https://aka1908.com/about/our-founders/",
+        "notes": "Name heading, birth and death years and every bio sentence confirmed against the official profile card; group (nine or sophomores) confirmed on the archived January 2025 official page."
+      }
+    },
+    {
+      "personId": "elder-watson-diggs",
+      "displayName": "Elder Watson Diggs",
+      "officialRosterName": "Elder Watson Diggs",
+      "organizationId": "kappa-alpha-psi",
+      "born": 1883,
+      "died": 1947,
+      "bornDate": "1883-12-23",
+      "diedDate": "1947-11-08",
+      "role": "One of the ten founders of Kappa Alpha Psi",
+      "bio": "Diggs was born in Christian County, Kentucky, and in 1916 became the first African American to graduate with an A.B. degree from Indiana University’s School of Education. He led the fraternity as Grand Polemarch during its first six years and wrote the lyrics to the Kappa Hymn.",
+      "bioSourceUrl": "https://www.kappaalphapsi1911.com/elder-watson-diggs/",
+      "founderSourceUrl": "https://www.kappaalphapsi1911.com/founders/",
+      "evidence": "Elder Watson Diggs Founder Elder Watson Diggs was a quiet, polished, scholarly, and prolific writer.",
+      "bioEvidence": [
+        "was the first African American to graduate with an A.B. degree from Indiana University’s School of Education in 1916.",
+        "He is the fraternity’s longest-serving Grand Polemarch; his tenure was during the first six years of the fraternity’s existence.",
+        "Diggs wrote the lyrics to the Kappa Hymn."
+      ],
+      "datesSourceUrl": "https://www.kappaalphapsi1911.com/elder-watson-diggs/",
+      "datesEvidence": [
+        "He was born in Christian County, Kentucky, on December 23, 1883",
+        "Diggs died on November 8, 1947."
+      ],
+      "quotes": [],
+      "verification": {
+        "verdict": "confirmed",
+        "checkedUrl": "https://www.kappaalphapsi1911.com/elder-watson-diggs/",
+        "notes": "Name, full birth and death dates and every bio sentence confirmed against the founder's official page. Existing catalog ID kept. The approved mockup prints a personal line for Diggs (“what a vitalizing influence it has exerted upon all of its members”) that this slice did not research; it is not cataloged here."
+      }
+    },
+    {
+      "personId": "byron-kenneth-armstrong",
+      "displayName": "Byron Kenneth Armstrong",
+      "officialRosterName": "Byron Kenneth Armstrong",
+      "organizationId": "kappa-alpha-psi",
+      "born": 1892,
+      "died": 1980,
+      "bornDate": "1892-04-08",
+      "diedDate": "1980-06-28",
+      "role": "One of the ten founders of Kappa Alpha Psi",
+      "bio": "Armstrong created the fraternity’s motto, helped Diggs prepare its coat of arms and produced the fraternity badge. He earned a Doctor of Philosophy degree from the University of Michigan in 1940 and taught at universities in several states.",
+      "bioSourceUrl": "https://www.kappaalphapsi1911.com/byron-kenneth-armstrong/",
+      "founderSourceUrl": "https://www.kappaalphapsi1911.com/founders/",
+      "evidence": "Byron Kenneth Armstrong Founder Byron Kenneth Armstrong was a scholar, imaginative and outspoken.",
+      "bioEvidence": [
+        "He created the motto, assisted Diggs in preparing the Coat of Arms, and produced the fraternity badge.",
+        "was decreed a Doctor of Philosophy by the University of Michigan in 1940. He held teaching positions as a professor at universities in Florida, Indiana, Kansas, Maryland, and Michigan"
+      ],
+      "datesSourceUrl": "https://www.kappaalphapsi1911.com/byron-kenneth-armstrong/",
+      "datesEvidence": [
+        "born in Westfield, Hamilton County, Indiana, on April 8, 1892",
+        "Armstrong died June 28, 1980"
+      ],
+      "quotes": [],
+      "verification": {
+        "verdict": "confirmed",
+        "checkedUrl": "https://www.kappaalphapsi1911.com/byron-kenneth-armstrong/",
+        "notes": "Name, full birth and death dates and every bio sentence confirmed against the founder's official page."
+      }
+    },
+    {
+      "personId": "guy-levis-grant",
+      "displayName": "Guy Levis Grant",
+      "officialRosterName": "Guy Levis Grant",
+      "organizationId": "kappa-alpha-psi",
+      "born": 1891,
+      "died": 1973,
+      "bornDate": "1891-04-09",
+      "diedDate": "1973-11-11",
+      "role": "One of the ten founders of Kappa Alpha Psi",
+      "bio": "Grant majored in chemistry at Indiana University, graduating with an A.B. degree in 1915, and received a D.D.S. degree from Indiana Dental School in 1920. He practiced dentistry in Indianapolis for over 50 years. The records he gathered became the basis of the fraternity’s written history, and he was named Grand Historian Emeritus in 1967.",
+      "bioSourceUrl": "https://www.kappaalphapsi1911.com/guy-levis-grant/",
+      "founderSourceUrl": "https://www.kappaalphapsi1911.com/founders/",
+      "evidence": "Guy Levis Grant Founder Guy Levis Grant was small in stature but was a giant in charitable endeavors and a preserver of history.",
+      "bioEvidence": [
+        "he majored in chemistry, graduating with an A.B. degree in 1915. In 1920, he received a D.D.S. degree from Indiana Dental School, then a part of Indiana University. He practiced dentistry in Indianapolis for over 50 years.",
+        "This archive collection became the factual supportive base for the written account of the Fraternity’s history.",
+        "the Fraternity conferred the title of Grand Historian Emeritus upon him at the 54th Grand Chapter Meeting in 1967."
+      ],
+      "datesSourceUrl": "https://www.kappaalphapsi1911.com/guy-levis-grant/",
+      "datesEvidence": [
+        "He was born in New Albany, Indiana, on April 9, 1891",
+        "Grant died on November 11, 1973"
+      ],
+      "quotes": [],
+      "verification": {
+        "verdict": "corrected",
+        "checkedUrl": "https://www.kappaalphapsi1911.com/guy-levis-grant/",
+        "notes": "Name and dates confirmed. Bio now says he majored in chemistry and earned an A.B. (the draft said “a chemistry degree”)."
+      }
+    },
+    {
+      "personId": "marcus-peter-blakemore",
+      "displayName": "Marcus Peter Blakemore",
+      "officialRosterName": "Marcus Peter Blakemore",
+      "organizationId": "kappa-alpha-psi",
+      "born": 1889,
+      "died": 1959,
+      "bornDate": "1889-01-03",
+      "diedDate": "1959-10-09",
+      "role": "One of the ten founders of Kappa Alpha Psi",
+      "bio": "Blakemore was one of the first three freshman initiates of Kappa Alpha Nu and pawned his watch to help raise the fraternity’s incorporation fee. He later earned a D.D.S. degree from the University of Pittsburgh and practiced dentistry in Pittsburgh for 35 years.",
+      "bioSourceUrl": "https://www.kappaalphapsi1911.com/marcus-peter-blakemore/",
+      "founderSourceUrl": "https://www.kappaalphapsi1911.com/founders/",
+      "evidence": "Marcus Peter Blakemore Founder Marcus Peter Blakemore was a man of deep religious convictions and quiet confidence.",
+      "bioEvidence": [
+        "He was one of the two Founders who pawned his watch to help raise the Fraternity’s incorporation fee. Blakemore was one of the first three freshmen initiates of Kappa Alpha Nu.",
+        "graduated from its Dental School with a D.D.S. degree in 1923.",
+        "Blakemore maintained his dentistry practice in Pittsburgh, Pennsylvania, for 35 years until his death on October 9, 1959"
+      ],
+      "datesSourceUrl": "https://www.kappaalphapsi1911.com/marcus-peter-blakemore/",
+      "datesEvidence": [
+        "was born in Franklin, Indiana, on January 3, 1889",
+        "until his death on October 9, 1959"
+      ],
+      "quotes": [],
+      "verification": {
+        "verdict": "corrected",
+        "checkedUrl": "https://www.kappaalphapsi1911.com/marcus-peter-blakemore/",
+        "notes": "Name and dates confirmed. “First three initiates” corrected to the source's “first three freshmen initiates of Kappa Alpha Nu”."
+      }
+    },
+    {
+      "personId": "ezra-dee-alexander",
+      "displayName": "Ezra Dee Alexander",
+      "officialRosterName": "Ezra Dee Alexander",
+      "organizationId": "kappa-alpha-psi",
+      "born": 1891,
+      "died": 1971,
+      "bornDate": "1891-07-18",
+      "diedDate": "1971-09-29",
+      "role": "One of the ten founders of Kappa Alpha Psi",
+      "bio": "Alexander, born in Bloomington, Indiana, received his medical degree from Indiana University in 1919 and practiced medicine in Indianapolis for nearly 50 years. He was one of three founders who helped establish the fraternity’s Indianapolis Alumni Chapter.",
+      "bioSourceUrl": "https://www.kappaalphapsi1911.com/ezra-dee-alexander/",
+      "founderSourceUrl": "https://www.kappaalphapsi1911.com/founders/",
+      "evidence": "Ezra Dee Alexander Founder Ezra Dee Alexander was an outgoing and dedicated worker.",
+      "bioEvidence": [
+        "He received his M.D. from the Medical School of Indiana University in 1919.",
+        "He practiced medicine in Indianapolis for nearly 50 years.",
+        "He was one of three Founders who helped establish the Indianapolis (IN) Alumni Chapter."
+      ],
+      "datesSourceUrl": "https://www.kappaalphapsi1911.com/ezra-dee-alexander/",
+      "datesEvidence": [
+        "was born in Bloomington, Indiana, on July 18, 1891",
+        "His affiliation with the Indianapolis (IN) Alumni Chapter lasted until his death on September 29, 1971."
+      ],
+      "quotes": [],
+      "verification": {
+        "verdict": "confirmed",
+        "checkedUrl": "https://www.kappaalphapsi1911.com/ezra-dee-alexander/",
+        "notes": "Name, full birth and death dates and every bio sentence confirmed against the founder's official page."
+      }
+    },
+    {
+      "personId": "john-milton-lee",
+      "displayName": "John Milton Lee",
+      "officialRosterName": "John Milton Lee",
+      "organizationId": "kappa-alpha-psi",
+      "born": 1890,
+      "died": 1958,
+      "bornDate": "1890-09-07",
+      "diedDate": "1958-01-03",
+      "role": "One of the ten founders of Kappa Alpha Psi",
+      "bio": "Lee was listed as secretary of Kappa Alpha Nu in its articles of incorporation and helped develop the fraternity’s emblems. He enlisted in the U.S. Army in 1917 and served overseas as a Sergeant First Class with Battery F of the 349th Field Artillery Regiment.",
+      "bioSourceUrl": "https://www.kappaalphapsi1911.com/john-milton-lee/",
+      "founderSourceUrl": "https://www.kappaalphapsi1911.com/founders/",
+      "evidence": "John Milton Lee Founder John Milton Lee was a scholar, loyal, and tireless worker for the growth of the fraternity.",
+      "bioEvidence": [
+        "The articles of incorporation listed Lee as the Secretary of Kappa Alpha Nu. He assisted in the development of the emblems of Kappa Alpha Nu.",
+        "Lee enlisted in the U.S. Army in 1917.",
+        "He was a non-commissioned officer assigned to Battery F, 349th Field Artillery Regiment",
+        "Lee subsequently served overseas as a Sergeant First Class and Gunner."
+      ],
+      "datesSourceUrl": "https://www.kappaalphapsi1911.com/john-milton-lee/",
+      "datesEvidence": [
+        "He was born in Danville, Indiana, on September 7, 1890",
+        "At the time of his death, January 3, 1958"
+      ],
+      "quotes": [],
+      "verification": {
+        "verdict": "corrected",
+        "checkedUrl": "https://www.kappaalphapsi1911.com/john-milton-lee/",
+        "notes": "Name and dates confirmed. “During World War I” replaced with the source's own wording that he enlisted in the U.S. Army in 1917."
+      }
+    },
+    {
+      "personId": "henry-tourner-asher",
+      "displayName": "Henry Tourner Asher",
+      "officialRosterName": "Henry Tourner Asher",
+      "organizationId": "kappa-alpha-psi",
+      "born": 1890,
+      "died": 1963,
+      "bornDate": "1890-06-30",
+      "diedDate": "1963-03-05",
+      "role": "One of the ten founders of Kappa Alpha Psi",
+      "bio": "Asher was one of the first three freshman initiates of Kappa Alpha Nu and earned degrees from Indiana University, the University of Minnesota and the Detroit College of Law. He served overseas in France during World War I and spent the rest of his life in Detroit.",
+      "bioSourceUrl": "https://www.kappaalphapsi1911.com/henry-tourner-asher/",
+      "founderSourceUrl": "https://www.kappaalphapsi1911.com/founders/",
+      "evidence": "Henry Tourner Asher Founder Henry Tourner Asher was an unassuming, dependable supporter of Negro youth, equal rights, higher education, and religious affairs and the son of a Baptist Minister.",
+      "bioEvidence": [
+        "Asher, along with Founders Edmonds and Blakemore, were the first three freshman initiates of the Alpha of Kappa Alpha Nu.",
+        "He enrolled at Indiana University in 1910, where he received the degree of Bachelor of Arts in 1914.",
+        "he transferred to the University of Minnesota, where he earned his Master of Arts in 1917. He received the degree of LL.B. at the Detroit College of Law in 1928.",
+        "Asher served a year overseas in France during World War I"
+      ],
+      "datesSourceUrl": "https://www.kappaalphapsi1911.com/henry-tourner-asher/",
+      "datesEvidence": [
+        "He was born in Owensboro, Kentucky, on June 30, 1890",
+        "He spent the remainder of his life in Detroit, Michigan, where he died on March 5, 1963."
+      ],
+      "quotes": [],
+      "verification": {
+        "verdict": "corrected",
+        "checkedUrl": "https://www.kappaalphapsi1911.com/henry-tourner-asher/",
+        "notes": "Name and dates confirmed. “First three initiates” corrected to the source's “first three freshman initiates”."
+      }
+    },
+    {
+      "personId": "edward-giles-irvin",
+      "displayName": "Edward Giles Irvin",
+      "officialRosterName": "Edward Giles Irvin",
+      "organizationId": "kappa-alpha-psi",
+      "born": 1893,
+      "died": 1982,
+      "bornDate": "1893-08-13",
+      "diedDate": "1982-11-04",
+      "role": "One of the ten founders of Kappa Alpha Psi",
+      "bio": "At 17, Irvin was the youngest of the ten students who founded the fraternity, and he served on its incorporation committee. He became a journalist and newspaper editor and was the fraternity’s last living founder.",
+      "bioSourceUrl": "https://www.kappaalphapsi1911.com/edward-giles-irvin/",
+      "founderSourceUrl": "https://www.kappaalphapsi1911.com/founders/",
+      "evidence": "Edward Giles Irvin Founder Edward Giles Irvin was a civic and religious leader, journalist, and entrepreneur.",
+      "bioEvidence": [
+        "At only 17 years of age, Irvin was the youngest of ten Black students who founded Kappa Alpha Psi® Fraternity. Irvin served on the fraternity’s Incorporation Committee.",
+        "He subsequently moved to Gary, Indiana, and became the editor of the Gary Sun newspaper.",
+        "The Fraternity’s last living Founder died on November 4, 1982"
+      ],
+      "datesSourceUrl": "https://www.kappaalphapsi1911.com/edward-giles-irvin/",
+      "datesEvidence": [
+        "He was born August 13, 1893, in Spencer, Indiana",
+        "The Fraternity’s last living Founder died on November 4, 1982"
+      ],
+      "quotes": [],
+      "verification": {
+        "verdict": "confirmed",
+        "checkedUrl": "https://www.kappaalphapsi1911.com/edward-giles-irvin/",
+        "notes": "Name, full birth and death dates and every bio sentence confirmed against the founder's official page."
+      }
+    },
+    {
+      "personId": "george-wesley-edmonds",
+      "displayName": "George Wesley Edmonds",
+      "officialRosterName": "George Wesley Edmonds",
+      "organizationId": "kappa-alpha-psi",
+      "born": 1890,
+      "died": 1962,
+      "bornDate": "1890-08-13",
+      "diedDate": "1962-06-13",
+      "role": "One of the ten founders of Kappa Alpha Psi",
+      "bio": "Edmonds was listed as corresponding secretary in the articles of incorporation of Kappa Alpha Nu and was one of the three freshmen who were its first initiates. After going home for the summer of 1911 he never returned to school, and he worked for many years in the coal mines and on the railroad of Vanderburgh County, Indiana.",
+      "bioSourceUrl": "https://www.kappaalphapsi1911.com/george-wesley-edmonds/",
+      "founderSourceUrl": "https://www.kappaalphapsi1911.com/founders/",
+      "evidence": "George Wesley Edmonds Founder George Wesley Edmonds was witty and an enigma to most in the fraternity.",
+      "bioEvidence": [
+        "Edmonds was listed as the Corresponding Secretary in the articles of incorporation of the Grand Chapter of Kappa Alpha Nu. He was one of the three freshmen, along with Asher and Blakemore, who were the first initiates of the Alpha of Kappa Alpha Nu.",
+        "After Edmonds returned home for the summer of 1911, he never returned to school. Instead, he worked in the coal mines and railroad of Vanderburgh County for many years"
+      ],
+      "datesSourceUrl": "https://www.kappaalphapsi1911.com/george-wesley-edmonds/",
+      "datesEvidence": [
+        "He was born in Knight Township, Vanderburgh County, Indiana, on August 13, 1890",
+        "Founder Edmonds died on June 13, 1962."
+      ],
+      "quotes": [],
+      "verification": {
+        "verdict": "corrected",
+        "checkedUrl": "https://www.kappaalphapsi1911.com/george-wesley-edmonds/",
+        "notes": "Name and dates confirmed. Initiate wording aligned with the source (“one of the three freshmen ... who were the first initiates”)."
+      }
+    },
+    {
+      "personId": "paul-waymond-caine",
+      "displayName": "Paul Waymond Caine",
+      "officialRosterName": "Paul Waymond Caine",
+      "organizationId": "kappa-alpha-psi",
+      "born": 1890,
+      "died": 1931,
+      "bornDate": "1890-05-17",
+      "diedDate": "1931-04-15",
+      "role": "One of the ten founders of Kappa Alpha Psi",
+      "bio": "Caine helped the other founders organize Kappa Alpha Nu and was among its first initiates. A caterer, he set up the Caine Catering Company and published a catering book, Artistic Dishes, copyrighted in 1919.",
+      "bioSourceUrl": "https://www.kappaalphapsi1911.com/paul-waymond-caine/",
+      "founderSourceUrl": "https://www.kappaalphapsi1911.com/founders/",
+      "evidence": "Paul Waymond Caine Founder Paul Waymond Caine was the consummate entrepreneur and chef before his time, always friendly and displaying a pleasant disposition.",
+      "bioEvidence": [
+        "Caine helped the other Founders in organizing Kappa Alpha Nu. He was among the first to be initiated into the Fraternity.",
+        "He subsequently set up the Caine Catering Company in his hometown",
+        "He also published a catering book, Artistic Dishes, copyrighted in 1919 by the Hurst Publishing Company."
+      ],
+      "datesSourceUrl": "https://www.kappaalphapsi1911.com/paul-waymond-caine/",
+      "datesEvidence": [
+        "He was born in Greencastle, Indiana on May 17, 1890.",
+        "Caine subsequently died of pneumonia on April 15, 1931"
+      ],
+      "quotes": [],
+      "verification": {
+        "verdict": "confirmed",
+        "checkedUrl": "https://www.kappaalphapsi1911.com/paul-waymond-caine/",
+        "notes": "Name, full birth and death dates and every bio sentence confirmed against the founder's official page."
+      }
+    },
+    {
+      "personId": "edgar-amos-love",
+      "displayName": "Edgar Amos Love",
+      "officialRosterName": "Bishop Edgar A. Love",
+      "organizationId": "omega-psi-phi",
+      "born": 1891,
+      "died": 1974,
+      "role": "One of the four founders of Omega Psi Phi",
+      "bio": "Love became the fraternity’s first Grand Basileus on November 23, 1911, and served as a U.S. Army chaplain in World War I. He became a bishop of the Methodist Church.",
+      "bioSourceUrl": "https://oppf.org/about-omega/",
+      "founderSourceUrl": "https://oppf.org/about-omega/",
+      "evidence": "Bishop Edgar A. Love (1891-1974) Edgar A. Love was born in Harrisonburg, Virginia",
+      "bioEvidence": [
+        "On November 23, 1911, Edgar A. Love became the first Grand Basileus (National President).",
+        "U.S. Army Chaplain, World War I Bishop, Methodist Church",
+        "Edgar Amos Love, Oscar James Cooper and Frank Coleman. Joining them was their faculty adviser, Ernest Everett Just."
+      ],
+      "quotes": [],
+      "verification": {
+        "verdict": "confirmed",
+        "checkedUrl": "https://oppf.org/about-omega/",
+        "notes": "Name, years and every bio sentence confirmed against the About Omega page. Existing catalog ID kept."
+      }
+    },
+    {
+      "personId": "oscar-james-cooper",
+      "displayName": "Oscar James Cooper",
+      "officialRosterName": "Dr. Oscar J. Cooper",
+      "organizationId": "omega-psi-phi",
+      "born": 1888,
+      "died": 1972,
+      "role": "One of the four founders of Omega Psi Phi",
+      "bio": "Cooper was selected as the fraternity’s Grand Keeper of the Records in November 1911 and became its second Grand Basileus in 1912. He earned his medical degree from Howard University in 1917 and practiced medicine in Philadelphia for 50 years.",
+      "bioSourceUrl": "https://oppf.org/about-omega/",
+      "founderSourceUrl": "https://oppf.org/about-omega/",
+      "evidence": "Dr. Oscar J. Cooper (1885-1972) Oscar J. Cooper was born in Washington, D.C.",
+      "bioEvidence": [
+        "On November 23, 1911, Edgar A. Love became the first Grand Basileus (National President). Oscar J. Cooper and Frank Coleman were selected to be the Grand Keeper of the Records (National Secretary) and Grand Keeper of Seals (National Treasurer), respectively.",
+        "Brother Cooper became the fraternity’s second Grand Basileus in 1912",
+        "Doctor of Medicine Degree, Howard University, 1917 Practiced medicine in Philadelphia, PA for 50 years"
+      ],
+      "datesSourceUrl": "https://oppf.org/founder-cooper-honored/",
+      "datesEvidence": [
+        "Born in Washington, D.C. in 1888, Cooper attended M Street High School"
+      ],
+      "notes": "Born 1888 per the fraternity's own article “Founder Cooper honored” (2020), the City of Philadelphia historical designation nomination (2023) and the Philadelphia Inquirer (2021). The About Omega roster says 1885-1972, so the official site is inconsistent.",
+      "quotes": [],
+      "additionalDateSources": [
+        {
+          "url": "https://www.phila.gov/media/20231017143912/1621-Jefferson-St-nomination.pdf",
+          "title": "City of Philadelphia, Philadelphia Register of Historic Places nomination, 1621 West Jefferson Street (2023)",
+          "evidence": "He was born in Washington, D.C., in 1888."
+        },
+        {
+          "url": "https://www.inquirer.com/news/oscar-cooper-omega-psi-phi-historical-marker-philadelphia-20211002.html",
+          "title": "The Philadelphia Inquirer, historical marker for Oscar J. Cooper (October 2, 2021)",
+          "evidence": "Cooper, born in Washington in 1888"
+        }
+      ],
+      "verification": {
+        "verdict": "confirmed",
+        "checkedUrl": "https://oppf.org/about-omega/",
+        "notes": "Name, roles and bio facts confirmed on the About Omega page. Existing catalog ID kept. Birth year 1888 kept (three sources) over the roster's 1885; flagged."
+      }
+    },
+    {
+      "personId": "frank-coleman",
+      "displayName": "Frank Coleman",
+      "officialRosterName": "Professor Frank Coleman",
+      "organizationId": "omega-psi-phi",
+      "born": 1889,
+      "died": 1967,
+      "role": "One of the four founders of Omega Psi Phi",
+      "bio": "Coleman was selected as the fraternity’s Grand Keeper of Seals in November 1911 and earned degrees from Howard University and the University of Chicago. He became professor and head of the Physics Department at Howard University and served as a U.S. Army officer in World War I.",
+      "bioSourceUrl": "https://oppf.org/about-omega/",
+      "founderSourceUrl": "https://oppf.org/about-omega/",
+      "evidence": "Professor Frank Coleman (1889-1967) Frank Coleman was born in Washington, D.C.",
+      "bioEvidence": [
+        "On November 23, 1911, Edgar A. Love became the first Grand Basileus (National President). Oscar J. Cooper and Frank Coleman were selected to be the Grand Keeper of the Records (National Secretary) and Grand Keeper of Seals (National Treasurer), respectively.",
+        "Bachelor of Science Degree, Howard University, 1913 Master of Science Degree, University of Chicago",
+        "Professor and head of the Physics Department, Howard University U.S. Army Officer, World War I"
+      ],
+      "notes": "Birth year 1889 is from the official roster; BlackPast (https://www.blackpast.org/african-american-history/frank-charles-coleman-1890-1967/) gives 1890.",
+      "quotes": [],
+      "verification": {
+        "verdict": "confirmed",
+        "checkedUrl": "https://oppf.org/about-omega/",
+        "notes": "Name, years and every bio sentence confirmed against the About Omega page. Existing catalog ID kept."
+      }
+    },
+    {
+      "personId": "ernest-everett-just",
+      "displayName": "Ernest Everett Just",
+      "officialRosterName": "Dr. Ernest E. Just",
+      "organizationId": "omega-psi-phi",
+      "born": 1883,
+      "died": 1941,
+      "role": "Founder and faculty adviser of Omega Psi Phi",
+      "bio": "Just, a Howard University biology professor, was the faculty adviser in whose office the fraternity was founded in 1911. He received the NAACP’s Spingarn Medal in 1915 as its first recipient and earned his doctorate at the University of Chicago in 1916.",
+      "bioSourceUrl": "https://oppf.org/about-omega/",
+      "founderSourceUrl": "https://oppf.org/about-omega/",
+      "evidence": "Dr. Ernest E. Just (1883-1941) Ernest E. Just was born in Charleston, South Carolina.",
+      "bioEvidence": [
+        "This event occurred in the office of biology Professor Ernest E. Just, the faculty adviser, in the Science Hall (now known as Thirkield Hall).",
+        "Awarded the Spingarn Medal by the NAACP, 1915 Doctor of Philosophy Degree, University of Chicago, 1916",
+        "the 1st recipient of the prestigious NAACP Spingarn Medal"
+      ],
+      "quotes": [],
+      "verification": {
+        "verdict": "confirmed",
+        "checkedUrl": "https://oppf.org/about-omega/",
+        "notes": "Name, years and every bio sentence confirmed against the About Omega page. Existing catalog ID kept."
+      }
+    }
+  ],
+  "relatedHonorees": [
+    {
+      "personId": "nellie-may-quander",
+      "displayName": "Nellie May Quander",
+      "organizationId": "alpha-kappa-alpha",
+      "isFounder": false,
+      "role": "Incorporator of Alpha Kappa Alpha (not a founder)",
+      "bio": "Quander, initiated in 1910 and president of Alpha Chapter from 1911 to 1912, formed the committee that secured the sorority’s incorporation on January 29, 1913, and signed the incorporation petition.",
+      "bioSourceUrl": "https://web.archive.org/web/20250115164401/https://aka1908.com/about/founders/",
+      "evidence": [
+        "Incorporators Nellie May Quander, Norma E. Boyd, Minnie Beatrice Smith, Julia Evangeline Brooks, Ethel Jones, Nellie Pratt",
+        "Nellie May Quander (initiated in 1910 and; president of Alpha Chapter from 1911-1912)",
+        "with Quander, Boyd and Smith as signers of the petition",
+        "led by Nellie May Quander, culminated on January 29, 1913"
+      ],
+      "verification": {
+        "verdict": "confirmed",
+        "checkedUrl": "https://web.archive.org/web/20250115164401/https://aka1908.com/about/founders/",
+        "notes": "Incorporator, not a founder. Every evidence line confirmed on the archived official founders page. Not a selectable founder."
+      }
+    },
+    {
+      "personId": "minnie-beatrice-smith",
+      "displayName": "Minnie Beatrice Smith",
+      "organizationId": "alpha-kappa-alpha",
+      "isFounder": false,
+      "role": "Incorporator of Alpha Kappa Alpha (not a founder)",
+      "bio": "Smith was one of the first three members of Nellie Quander’s incorporation committee and signed the petition that incorporated the sorority on January 29, 1913.",
+      "bioSourceUrl": "https://web.archive.org/web/20250115164401/https://aka1908.com/about/founders/",
+      "evidence": [
+        "Incorporators Nellie May Quander, Norma E. Boyd, Minnie Beatrice Smith, Julia Evangeline Brooks, Ethel Jones, Nellie Pratt",
+        "initially comprised of a trio including herself and members Norma E. Boyd and Minnie Beatrice Smith",
+        "with Quander, Boyd and Smith as signers of the petition"
+      ],
+      "verification": {
+        "verdict": "confirmed",
+        "checkedUrl": "https://web.archive.org/web/20250115164401/https://aka1908.com/about/founders/",
+        "notes": "Incorporator, not a founder. Every evidence line confirmed on the archived official founders page. Not a selectable founder."
+      }
+    },
+    {
+      "personId": "julia-evangeline-brooks",
+      "displayName": "Julia Evangeline Brooks",
+      "organizationId": "alpha-kappa-alpha",
+      "isFounder": false,
+      "role": "Incorporator of Alpha Kappa Alpha (not a founder)",
+      "bio": "Brooks, then a sorority officer, joined Nellie Quander’s committee that sought and secured the sorority’s incorporation in 1913.",
+      "bioSourceUrl": "https://web.archive.org/web/20250115164401/https://aka1908.com/about/founders/",
+      "evidence": [
+        "Incorporators Nellie May Quander, Norma E. Boyd, Minnie Beatrice Smith, Julia Evangeline Brooks, Ethel Jones, Nellie Pratt",
+        "later expanded to include three sorority officers, Julia Evangeline Brooks, Ethel Jones (Mowbray) and Nellie Pratt (Russell)"
+      ],
+      "verification": {
+        "verdict": "confirmed",
+        "checkedUrl": "https://web.archive.org/web/20250115164401/https://aka1908.com/about/founders/",
+        "notes": "Incorporator, not a founder. Every evidence line confirmed on the archived official founders page. Not a selectable founder."
+      }
+    },
+    {
+      "personId": "nellie-pratt-russell",
+      "displayName": "Nellie Pratt Russell",
+      "officialRosterName": "Nellie Pratt (Russell)",
+      "organizationId": "alpha-kappa-alpha",
+      "isFounder": false,
+      "role": "Incorporator of Alpha Kappa Alpha (not a founder)",
+      "bio": "Nellie Pratt, then a sorority officer, joined Nellie Quander’s committee that sought and secured the sorority’s incorporation in 1913.",
+      "bioSourceUrl": "https://web.archive.org/web/20250115164401/https://aka1908.com/about/founders/",
+      "evidence": [
+        "Incorporators Nellie May Quander, Norma E. Boyd, Minnie Beatrice Smith, Julia Evangeline Brooks, Ethel Jones, Nellie Pratt",
+        "later expanded to include three sorority officers, Julia Evangeline Brooks, Ethel Jones (Mowbray) and Nellie Pratt (Russell)"
+      ],
+      "verification": {
+        "verdict": "confirmed",
+        "checkedUrl": "https://web.archive.org/web/20250115164401/https://aka1908.com/about/founders/",
+        "notes": "Incorporator, not a founder. Every evidence line confirmed on the archived official founders page. Not a selectable founder."
+      }
+    }
+  ],
+  "flags": [
+    "LICENSING (all four organizations, most important): each requires a vendor license to sell merchandise bearing its name, Greek letters or other marks. Omega Psi Phi prohibits goods bearing its founders' names or likenesses without separate written permission, and Kappa Alpha Psi says even a licensed vendor may not use its founders' names, likenesses or images. Kappa also asks for non-printed Greek letters on apparel, Crimson and White or Red and White apparel, and prohibits merchandise in colors other than white, red or cream. Alpha Phi Alpha prohibits its Greek letters without the registration mark and in colors other than its two official colors; the approved mockup prints them without the mark. Alpha Kappa Alpha requires a signed licensing agreement before any trademarked merchandise is made or sold. See organizations[].licensing.",
+    "APPROVED MOCKUP LINES NOT CHECKED: the Alpha/Kappa/Delta collage prints personal lines for three founders in this slice: Henry Arthur Callis (“this experiment in brotherly cooperation and comradeship”), Ethel Hedgeman Lyle (“It is a force bigger than we are; stronger than we are”) and Elder Watson Diggs (“what a vitalizing influence it has exerted upon all of its members”). Neither the draft nor this check researched them, so none is cataloged and none is in rejected. They need their own quote check before they can be offered.",
+    "SPELLING, Ethel Hedgemon Lyle: the sorority's current visible text says “Hedgemon”; its own image file names and alt text, the 2018 official site, the catalog and the approved mockup say “Hedgeman”. displayName here follows the current official spelling, but scripts/build-catalog.mjs keeps the catalog's existing displayName (“Ethel Hedgeman Lyle”) unless an override is added. Owner decision needed before printing.",
+    "AKA MOTTO WORDING: only the archived official Quick Facts page labels the motto, as “By Culture and By Merit” (used here). Current aka1908.com pages say “By Merit and By Culture”, “By merit and by culture” and “By Culture, By Merit” without calling it the motto. Confirm with the sorority before printing.",
+    "AKA FOUNDER COUNT: the official roster is “The Sixteen Founders” (nine original founders plus seven sophomores with founder status). All sixteen are included. The four incorporators who are not founders (Nellie May Quander, Minnie Beatrice Smith, Julia Evangeline Brooks, Nellie Pratt Russell) are under relatedHonorees only. The archived Quick Facts page says “Twenty Pearls” refers to founders and incorporators together.",
+    "DATES: Oscar James Cooper is 1888 in the fraternity's 2020 article, the City of Philadelphia nomination and the Philadelphia Inquirer, but 1885 on the About Omega roster; 1888 is used. Disputed years kept as the official rosters publish them: Charles Henry Chapman 1870 (BlackPast 1876), Frank Coleman 1889 (BlackPast 1890), Lucy Diggs Slowe 1885 (Wikipedia, citing a 2012 SUNY Press biography, 1883).",
+    "COLORS: official hex values replace the catalog guesses for Alpha Phi Alpha (#B8860B, #000000), Kappa Alpha Psi (#70110C, #F2EBD7) and Omega Psi Phi (#6D2077, #B7A57A). The Alpha Kappa Alpha values (#F3B0B1, #A8DA61) are unconfirmed: they come from search text of a 2022 sorority style guide that can no longer be opened.",
+    "FOUNDING YEARS: all four match the brief (1906, 1908, 1911, 1911). No discrepancy.",
+    "QUOTES: the draft contains no personal founder quotes, so nothing was moved to rejected. The owner's starter Omega founder quotes remain in src/data/catalog/quotes.json for separate verification."
+  ],
+  "verified": "2026-11-30",
+  "verifiedBy": "Independent fact-check, slice d9-a-verify. Every official roster, motto page, brand guide and founder profile was re-downloaded and compared word for word.",
+  "rejected": []
+}

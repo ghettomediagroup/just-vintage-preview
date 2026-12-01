@@ -1,0 +1,14 @@
+{
+  "personId": "malcolm-x",
+  "status": "accepted",
+  "file": "assets-src/portraits/original/malcolm-x.jpg",
+  "sourcePage": "https://commons.wikimedia.org/wiki/File:Malcolm_X_NYWTS_4.jpg",
+  "originalSource": "Library of Congress, Prints and Photographs Division, New York World-Telegram and the Sun Newspaper Photograph Collection (LC-USZ62-119478; https://www.loc.gov/item/97519439/)",
+  "author": "Herman Hiller (New York World-Telegram and Sun staff photographer)",
+  "date": "1964",
+  "license": "Public domain",
+  "licenseEvidence": "Commons extmetadata LicenseShortName = Public domain; file page tag PD-NYWT&S. Library of Congress rights advisory on record 97519439: No known restrictions on publication for NYWT&S staff photographs (the record says NYWT&S staff photo).",
+  "credit": "Library of Congress, Prints and Photographs Division",
+  "notes": "LOC title: Malcolm X at Queens Court. Glasses and goatee, head raised and looking toward screen right, suit and tie: the closest match to the approved mockup among the public domain photos. Chosen over the Commons lead image (1964 press photo, hand on chin, PD-US-no notice) because this one has a Library of Congress rights statement and the mockup pose. File on disk: the Commons original, 2191x3000, SHA-1 verified against Commons. Fetched from the Internet Archive copy of the Commons file (snapshot 20260726055512) because Wikimedia rate-limited original downloads during sourcing.",
+  "rejectReason": null
+}

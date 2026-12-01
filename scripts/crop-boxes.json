@@ -1,0 +1,231 @@
+{
+  "$comment": [
+    "Crop boxes for scripts/build-images.mjs. Coordinates are pixels in the original design-kit PNG,",
+    "as [left, top, right, bottom) with right and bottom exclusive.",
+    "shirt.box: measured extent of one shirt (sleeve tip to sleeve tip, collar to hem plus its contact shadow).",
+    "shirt.hem: left and right edge of the hem; near the bottom of the box only this width is the shirt.",
+    "shirt.frame: the crop for public/mockups/<personId>.webp. It may extend past the image edge or over a",
+    "neighboring shirt; those pixels are replaced with synthesized background so only one shirt shows.",
+    "exclude: areas that are not page background (the inside-collar detail). texture: a clean patch of page",
+    "background used for grain. collar: crop for public/collar/<collageId>.webp.",
+    "Slots are row-major (left to right, top to bottom), matching mockup.slot in people.json.",
+    "og: crop used for public/og-image.jpg."
+  ],
+  "output": {
+    "mockupWidth": 600,
+    "collarWidth": 900,
+    "collageWidths": [480, 800],
+    "webpQuality": 80
+  },
+  "og": {
+    "$comment": "Crop of the Heritage Six collage for public/og-image.jpg: the shirts in these slots, nothing else.",
+    "collageId": "heritage-six",
+    "slots": [1, 3],
+    "frame": [522, -26, 1104, 760]
+  },
+  "collages": {
+    "heritage-six": {
+      "source": "design-kit/01_Black_History_Collection/01-Heritage-Six.png",
+      "layout": "2 columns x 3 rows above a full-width inside-collar strip",
+      "mockupSize": [600, 531],
+      "margin": 21,
+      "exclude": [
+        [0, 1100, 1122, 1402]
+      ],
+      "texture": [528, 24, 592, 1088],
+      "collar": [111, 1113, 1011, 1402],
+      "shirts": [
+        { "slot": 0, "personId": "james-baldwin", "box": [97, 3, 510, 374], "hem": [162, 449], "frame": [70, -18, 537, 395] },
+        { "slot": 1, "personId": "frederick-douglass", "box": [599, 2, 1025, 374], "hem": [662, 965], "frame": [578, -19, 1046, 395] },
+        { "slot": 2, "personId": "ida-b-wells", "box": [96, 374, 518, 739], "hem": [160, 458], "frame": [75, 351, 539, 762] },
+        { "slot": 3, "personId": "shirley-chisholm", "box": [600, 375, 1026, 738], "hem": [661, 964], "frame": [579, 350, 1047, 764] },
+        { "slot": 4, "personId": "martin-luther-king-jr", "box": [97, 739, 519, 1108], "hem": [157, 460], "frame": [76, 718, 540, 1129] },
+        { "slot": 5, "personId": "fannie-lou-hamer", "box": [602, 740, 1023, 1107], "hem": [663, 965], "frame": [581, 719, 1044, 1129] }
+      ]
+    },
+    "justice-and-activism": {
+      "source": "design-kit/01_Black_History_Collection/02-Justice-and-Activism.png",
+      "layout": "2 columns x 3 rows above a full-width inside-collar strip",
+      "mockupSize": [600, 531],
+      "margin": 21,
+      "exclude": [
+        [0, 1100, 1122, 1402]
+      ],
+      "texture": [528, 24, 592, 1088],
+      "collar": [111, 1113, 1011, 1402],
+      "shirts": [
+        { "slot": 0, "personId": "malcolm-x", "box": [98, 3, 512, 375], "hem": [157, 454], "frame": [71, -18, 539, 396] },
+        { "slot": 1, "personId": "ella-baker", "box": [598, 3, 1008, 374], "hem": [661, 950], "frame": [570, -18, 1037, 395] },
+        { "slot": 2, "personId": "john-lewis", "box": [96, 375, 514, 739], "hem": [157, 453], "frame": [75, 354, 535, 761] },
+        { "slot": 3, "personId": "toni-morrison", "box": [596, 376, 1018, 739], "hem": [660, 956], "frame": [575, 352, 1039, 763] },
+        { "slot": 4, "personId": "audre-lorde", "box": [97, 740, 515, 1107], "hem": [155, 458], "frame": [75, 719, 537, 1128] },
+        { "slot": 5, "personId": "fred-hampton", "box": [596, 741, 1018, 1108], "hem": [659, 959], "frame": [575, 719, 1039, 1130] }
+      ]
+    },
+    "arts-and-liberation": {
+      "source": "design-kit/01_Black_History_Collection/03-Arts-and-Liberation.png",
+      "layout": "2 columns x 3 rows above a full-width inside-collar strip",
+      "mockupSize": [600, 531],
+      "margin": 21,
+      "exclude": [
+        [0, 1100, 1122, 1402]
+      ],
+      "texture": [528, 24, 592, 1088],
+      "collar": [111, 1113, 1011, 1402],
+      "shirts": [
+        { "slot": 0, "personId": "rosa-parks", "box": [97, 3, 510, 375], "hem": [161, 450], "frame": [70, -18, 538, 396] },
+        { "slot": 1, "personId": "bayard-rustin", "box": [597, 2, 1024, 373], "hem": [661, 963], "frame": [576, -20, 1045, 395] },
+        { "slot": 2, "personId": "angela-davis", "box": [95, 375, 518, 738], "hem": [157, 457], "frame": [74, 351, 539, 763] },
+        { "slot": 3, "personId": "w-e-b-du-bois", "box": [597, 375, 1025, 738], "hem": [660, 964], "frame": [576, 349, 1046, 765] },
+        { "slot": 4, "personId": "nina-simone", "box": [99, 739, 517, 1107], "hem": [157, 460], "frame": [77, 718, 540, 1128] },
+        { "slot": 5, "personId": "sojourner-truth", "box": [600, 740, 1023, 1107], "hem": [662, 964], "frame": [579, 718, 1044, 1130] }
+      ]
+    },
+    "speaking-out": {
+      "source": "design-kit/01_Black_History_Collection/04-Speaking-Out.png",
+      "layout": "2 columns x 3 rows above a full-width inside-collar strip",
+      "mockupSize": [600, 531],
+      "margin": 21,
+      "exclude": [
+        [0, 1100, 1122, 1402]
+      ],
+      "texture": [528, 24, 592, 1088],
+      "collar": [111, 1113, 1011, 1402],
+      "shirts": [
+        { "slot": 0, "personId": "mamie-till-mobley", "box": [97, 3, 510, 373], "hem": [157, 448], "frame": [71, -18, 537, 394] },
+        { "slot": 1, "personId": "muhammad-ali", "box": [598, 2, 1024, 375], "hem": [662, 963], "frame": [577, -19, 1046, 396] },
+        { "slot": 2, "personId": "thurgood-marshall", "box": [95, 373, 519, 738], "hem": [156, 459], "frame": [74, 350, 540, 762] },
+        { "slot": 3, "personId": "nikki-giovanni", "box": [599, 375, 1026, 739], "hem": [661, 966], "frame": [578, 350, 1047, 765] },
+        { "slot": 4, "personId": "lorraine-hansberry", "box": [97, 739, 517, 1109], "hem": [156, 459], "frame": [74, 718, 540, 1130] },
+        { "slot": 5, "personId": "barbara-jordan", "box": [602, 740, 1023, 1108], "hem": [662, 964], "frame": [581, 719, 1044, 1129] }
+      ]
+    },
+    "breaking-barriers": {
+      "source": "design-kit/01_Black_History_Collection/05-Breaking-Barriers.png",
+      "layout": "2 columns x 3 rows above a full-width inside-collar strip",
+      "mockupSize": [600, 531],
+      "margin": 21,
+      "exclude": [
+        [0, 1100, 1122, 1402]
+      ],
+      "texture": [528, 24, 592, 1088],
+      "collar": [111, 1113, 1011, 1402],
+      "shirts": [
+        { "slot": 0, "personId": "jackie-robinson", "box": [97, 3, 509, 374], "hem": [162, 447], "frame": [70, -18, 537, 395] },
+        { "slot": 1, "personId": "arthur-ashe", "box": [600, 2, 1024, 375], "hem": [660, 964], "frame": [578, -19, 1047, 396] },
+        { "slot": 2, "personId": "tommie-smith", "box": [97, 374, 519, 739], "hem": [156, 457], "frame": [76, 351, 540, 762] },
+        { "slot": 3, "personId": "colin-kaepernick", "box": [599, 375, 1027, 739], "hem": [661, 965], "frame": [578, 349, 1048, 765] },
+        { "slot": 4, "personId": "bessie-coleman", "box": [99, 739, 518, 1108], "hem": [157, 459], "frame": [77, 718, 541, 1129] },
+        { "slot": 5, "personId": "mae-jemison", "box": [602, 740, 1022, 1108], "hem": [662, 964], "frame": [581, 719, 1044, 1129] }
+      ]
+    },
+    "art-and-resistance": {
+      "source": "design-kit/01_Black_History_Collection/06-Art-and-Resistance.png",
+      "layout": "2 columns x 3 rows above a full-width inside-collar strip",
+      "mockupSize": [600, 531],
+      "margin": 21,
+      "exclude": [
+        [0, 1100, 1122, 1402]
+      ],
+      "texture": [528, 24, 592, 1088],
+      "collar": [111, 1113, 1011, 1402],
+      "shirts": [
+        { "slot": 0, "personId": "james-weldon-johnson", "box": [97, 3, 508, 374], "hem": [158, 448], "frame": [69, -18, 536, 395] },
+        { "slot": 1, "personId": "langston-hughes", "box": [598, 2, 1024, 374], "hem": [663, 965], "frame": [577, -19, 1045, 395] },
+        { "slot": 2, "personId": "maya-angelou", "box": [97, 374, 519, 739], "hem": [160, 458], "frame": [76, 351, 540, 762] },
+        { "slot": 3, "personId": "gwendolyn-brooks", "box": [599, 375, 1024, 739], "hem": [662, 964], "frame": [578, 351, 1045, 764] },
+        { "slot": 4, "personId": "gordon-parks", "box": [98, 739, 517, 1107], "hem": [157, 459], "frame": [76, 718, 539, 1128] },
+        { "slot": 5, "personId": "paul-robeson", "box": [602, 740, 1022, 1109], "hem": [663, 965], "frame": [580, 719, 1044, 1130] }
+      ]
+    },
+    "justice-and-solidarity": {
+      "source": "design-kit/01_Black_History_Collection/07-Justice-and-Solidarity.png",
+      "layout": "2 columns x 3 rows above a full-width inside-collar strip",
+      "mockupSize": [600, 531],
+      "margin": 21,
+      "exclude": [
+        [0, 1100, 1122, 1402]
+      ],
+      "texture": [528, 24, 592, 1088],
+      "collar": [111, 1113, 1011, 1402],
+      "shirts": [
+        { "slot": 0, "personId": "medgar-evers", "box": [98, 3, 509, 373], "hem": [161, 449], "frame": [71, -18, 537, 394] },
+        { "slot": 1, "personId": "a-philip-randolph", "box": [598, 2, 1024, 374], "hem": [662, 964], "frame": [577, -19, 1045, 395] },
+        { "slot": 2, "personId": "ruby-bridges", "box": [96, 373, 516, 738], "hem": [158, 456], "frame": [75, 351, 537, 760] },
+        { "slot": 3, "personId": "pauli-murray", "box": [599, 374, 1026, 738], "hem": [662, 965], "frame": [578, 349, 1047, 764] },
+        { "slot": 4, "personId": "septima-clark", "box": [99, 739, 519, 1106], "hem": [158, 460], "frame": [78, 718, 540, 1127] },
+        { "slot": 5, "personId": "desmond-tutu", "box": [602, 740, 1024, 1106], "hem": [663, 966], "frame": [581, 718, 1045, 1129] }
+      ]
+    },
+    "freedom-and-education": {
+      "source": "design-kit/01_Black_History_Collection/08-Freedom-and-Education.png",
+      "layout": "2 columns x 3 rows above a full-width inside-collar strip",
+      "mockupSize": [600, 531],
+      "margin": 21,
+      "exclude": [
+        [0, 1100, 1122, 1402]
+      ],
+      "texture": [528, 24, 592, 1088],
+      "collar": [111, 1113, 1011, 1402],
+      "shirts": [
+        { "slot": 0, "personId": "harriet-tubman", "box": [97, 3, 509, 375], "hem": [162, 451], "frame": [69, -18, 537, 396] },
+        { "slot": 1, "personId": "mary-mcleod-bethune", "box": [598, 2, 1025, 373], "hem": [662, 965], "frame": [577, -20, 1046, 395] },
+        { "slot": 2, "personId": "mary-church-terrell", "box": [95, 375, 519, 738], "hem": [159, 457], "frame": [74, 351, 540, 763] },
+        { "slot": 3, "personId": "booker-t-washington", "box": [600, 374, 1026, 737], "hem": [662, 965], "frame": [579, 349, 1047, 763] },
+        { "slot": 4, "personId": "marcus-garvey", "box": [97, 738, 518, 1106], "hem": [158, 459], "frame": [76, 717, 539, 1127] },
+        { "slot": 5, "personId": "nelson-mandela", "box": [602, 739, 1023, 1107], "hem": [663, 964], "frame": [581, 718, 1044, 1128] }
+      ]
+    },
+    "omega-psi-phi-four-founders": {
+      "source": "design-kit/02_Divine_Nine_Founders/01-Omega-Psi-Phi-Four-Founders.png",
+      "layout": "2 columns x 2 rows above an inside-collar inset",
+      "mockupSize": [600, 531],
+      "margin": 29,
+      "exclude": [
+        [164, 1070, 1052, 1278]
+      ],
+      "texture": [505, 262, 705, 492],
+      "collar": [168, 1074, 1048, 1274],
+      "shirts": [
+        { "slot": 0, "personId": "edgar-amos-love", "box": [11, 5, 595, 515], "hem": [103, 498], "frame": [-18, -24, 624, 544] },
+        { "slot": 1, "personId": "oscar-james-cooper", "box": [619, 5, 1205, 517], "hem": [711, 1109], "frame": [590, -24, 1234, 546] },
+        { "slot": 2, "personId": "frank-coleman", "box": [11, 529, 600, 1050], "hem": [103, 502], "frame": [-20, 500, 632, 1077] },
+        { "slot": 3, "personId": "ernest-everett-just", "box": [618, 529, 1205, 1051], "hem": [711, 1110], "frame": [586, 500, 1237, 1076] }
+      ]
+    },
+    "alpha-kappa-and-delta": {
+      "source": "design-kit/02_Divine_Nine_Founders/02-Alpha-Kappa-and-Delta.png",
+      "layout": "2 columns x 2 rows above an inside-collar inset",
+      "mockupSize": [600, 545],
+      "margin": 28,
+      "exclude": [
+        [202, 1090, 1029, 1278]
+      ],
+      "texture": [520, 282, 700, 498],
+      "collar": [264, 1102, 970, 1278],
+      "shirts": [
+        { "slot": 0, "personId": "henry-arthur-callis", "box": [26, 14, 590, 524], "hem": [122, 492], "frame": [-2, -14, 618, 549] },
+        { "slot": 1, "personId": "ethel-hedgeman-lyle", "box": [638, 13, 1199, 518], "hem": [725, 1101], "frame": [610, -15, 1227, 545] },
+        { "slot": 2, "personId": "elder-watson-diggs", "box": [33, 540, 588, 1076], "hem": [119, 491], "frame": [-13, 512, 634, 1100] },
+        { "slot": 3, "personId": "bertha-pitts-campbell", "box": [632, 542, 1196, 1077], "hem": [726, 1106], "frame": [591, 514, 1237, 1101] }
+      ]
+    },
+    "sigma-zeta-and-iota": {
+      "source": "design-kit/02_Divine_Nine_Founders/03-Sigma-Zeta-and-Iota.png",
+      "layout": "2 columns x 2 rows above an inside-collar inset",
+      "mockupSize": [600, 549],
+      "margin": 29,
+      "exclude": [
+        [236, 1081, 938, 1312]
+      ],
+      "texture": [515, 282, 690, 498],
+      "collar": [262, 1106, 916, 1287],
+      "shirts": [
+        { "slot": 0, "personId": "a-langston-taylor", "box": [12, 3, 581, 534], "hem": [93, 485], "frame": [-21, -26, 615, 556] },
+        { "slot": 1, "personId": "arizona-cleaver-stemons", "box": [617, 6, 1188, 529], "hem": [697, 1096], "frame": [587, -23, 1218, 554] },
+        { "slot": 2, "personId": "mary-lou-allison-gardner-little", "box": [9, 545, 587, 1077], "hem": [90, 489], "frame": [-20, 514, 616, 1096] },
+        { "slot": 3, "personId": "lonnie-spruill-jr", "box": [612, 545, 1189, 1080], "hem": [694, 1095], "frame": [583, 516, 1218, 1097] }
+      ]
+    }
+  }
+}

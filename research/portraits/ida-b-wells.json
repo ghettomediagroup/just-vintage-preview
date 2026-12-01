@@ -1,0 +1,14 @@
+{
+  "personId": "ida-b-wells",
+  "status": "accepted",
+  "file": "assets-src/portraits/original/ida-b-wells.jpg",
+  "sourcePage": "https://commons.wikimedia.org/wiki/File:Mary_Garrity_-_Ida_B._Wells-Barnett_-_Google_Art_Project_-_restoration_crop.jpg",
+  "originalSource": "National Portrait Gallery (United States), via Google Arts and Culture item NAEMVZELXQV2iw",
+  "author": "Mary Garrity",
+  "date": "c. 1893",
+  "license": "Public domain",
+  "licenseEvidence": "Commons extmetadata LicenseShortName = Public domain, Copyrighted = False, AttributionRequired = false; file page license tag PD-Art (PD-US-expired)",
+  "credit": "National Portrait Gallery, Smithsonian Institution",
+  "notes": "Restored and cropped version on Wikimedia Commons (dirt and specks removed). Sepia, 2673x3818. Bust length, three-quarter view looking toward screen right, as on the approved mockup. Framing hint: the head spans about x 35 to 65 percent and y 10 to 47 percent of the frame. Original downloaded earlier by the portrait pipeline as a test sample; checked by portrait sourcing group 1: byte-identical to the Commons original (SHA-1 match) and the license confirmed.",
+  "rejectReason": null
+}

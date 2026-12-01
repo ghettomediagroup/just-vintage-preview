@@ -1,0 +1,14 @@
+{
+  "personId": "medgar-evers",
+  "status": "accepted",
+  "file": "assets-src/portraits/original/medgar-evers.jpg",
+  "sourcePage": "https://commons.wikimedia.org/wiki/File:Medgar_Evers_press_photo.jpg",
+  "originalSource": "Associated Press press photo, c. 1963 (Commons cites a Fresno Bee printing)",
+  "author": "Unknown; distributed by the Associated Press",
+  "date": "c. 1963",
+  "license": "Public domain",
+  "licenseEvidence": "Commons extmetadata LicenseShortName = Public domain, Copyrighted = False; file page tag PD-1978 (published in the United States without a copyright notice); the uploader notes no copyright markings on the photo or the newspaper.",
+  "credit": "Wikimedia Commons (public domain)",
+  "notes": "Studio head and shoulders, frontal, suit and tie, curtain backdrop; clear and sharp. Apple Vision lifts him cleanly (face box about 601 px). File on disk: the Commons 1280 px rendition (1280x1645) of the 1544x1984 original, fetched through the Commons imageinfo API at a standard thumbnail width because Wikimedia throttled original downloads (HTTP 429) during sourcing.",
+  "rejectReason": null
+}

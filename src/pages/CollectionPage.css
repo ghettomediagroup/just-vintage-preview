@@ -1,0 +1,323 @@
+/* Collection pages: Black History Collection and Divine Nine Founders. */
+.collection-intro {
+  border-bottom: 1px solid var(--color-line);
+}
+.collection-intro .lede {
+  max-width: 46rem;
+}
+.collection-intro__meta {
+  margin: var(--space-4) 0 0;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.collection-intro__actions {
+  margin-top: var(--space-5);
+}
+
+/* Jump links to sections further down the page */
+.jump-nav {
+  margin-top: var(--space-6);
+}
+.jump-nav__label {
+  margin: 0 0 var(--space-2);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-ink-muted);
+}
+.jump-nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.jump-nav__link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0.45rem 0.95rem;
+  border: 1.5px solid var(--color-line);
+  border-radius: 999px;
+  background: var(--color-paper);
+  font-family: var(--font-serif);
+  font-size: 0.98rem;
+  font-weight: 600;
+  color: var(--color-ink);
+  text-decoration: none;
+}
+.jump-nav__link:hover {
+  border-color: var(--color-ink);
+  color: var(--color-brick);
+}
+
+/* Founder shirt key */
+.sleeve-key {
+  display: grid;
+  gap: var(--space-2);
+  max-width: 46rem;
+  margin: var(--space-5) 0 0;
+  padding: 0;
+  list-style: none;
+}
+.sleeve-key li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.25rem 0.75rem;
+  padding: 0.6rem 0.9rem;
+  border-left: 3px solid var(--color-brick);
+  background: rgba(243, 235, 221, 0.7);
+}
+.sleeve-key__term {
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+.sleeve-key__value {
+  font-family: var(--font-serif);
+  font-size: 1.02rem;
+  color: var(--color-ink-muted);
+}
+/* The collar key is a small collar print: JUST VINTAGE over NOT FORGOTTEN, the size below. */
+.sleeve-key__value--collar {
+  color: var(--color-brick);
+}
+.sleeve-key__mark {
+  align-items: flex-start;
+  font-size: 0.95rem;
+}
+.sleeve-key__mark .wordmark__size {
+  font-size: 0.72em;
+}
+@media (min-width: 48em) {
+  .sleeve-key {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .sleeve-key li {
+    flex-direction: column;
+    gap: 0.2rem;
+  }
+}
+
+.person-grid--wide {
+  margin-top: var(--space-5);
+}
+
+/* ---------- Organizations ---------- */
+.orgs {
+  padding-block: clamp(2.5rem, 6vw, 4.5rem) 0;
+  border-top: 1px solid var(--color-line);
+  scroll-margin-top: var(--space-4);
+}
+
+.org-jump ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 14.5rem), 1fr));
+  gap: var(--space-2);
+  margin: 0 0 var(--space-7);
+  padding: 0;
+  list-style: none;
+}
+.org-jump__link {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  min-height: 52px;
+  padding: 0.4rem 0.75rem 0.4rem 0.4rem;
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-md);
+  background: var(--color-paper);
+  color: var(--color-ink);
+  text-decoration: none;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+.org-jump__link:hover {
+  border-color: rgba(37, 34, 32, 0.4);
+  box-shadow: var(--shadow-card);
+}
+.org-jump__link .org-mark {
+  min-width: 3.4rem;
+}
+.org-jump__text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.2;
+}
+.org-jump__name {
+  font-family: var(--font-serif);
+  font-weight: 700;
+}
+.org-jump__year {
+  font-size: 0.8rem;
+  color: var(--color-ink-muted);
+}
+
+/* One organization per row, at full width, so a long founder roster never leaves a hole beside a short one. */
+.org-list {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-5);
+}
+
+.org-block {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-areas:
+    'head'
+    'body'
+    'sources';
+  gap: var(--space-5);
+  padding: clamp(1rem, 3vw, 2rem);
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-lg);
+  background: rgba(243, 235, 221, 0.55);
+  scroll-margin-top: var(--space-4);
+}
+.org-block:target {
+  border-color: var(--color-brick);
+  box-shadow: 0 0 0 2px rgba(159, 48, 40, 0.25);
+}
+
+.org-block__head {
+  grid-area: head;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-4) var(--space-5);
+  min-width: 0;
+}
+.org-block__heading {
+  flex: 1 1 16rem;
+  min-width: 0;
+}
+.org-block__body {
+  grid-area: body;
+  min-width: 0;
+}
+.org-block__title {
+  margin: 0 0 var(--space-3);
+  font-size: clamp(1.5rem, 1.2rem + 1.2vw, 2rem);
+}
+
+.org-facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2) var(--space-5);
+  margin: 0;
+}
+.org-facts div {
+  min-width: 0;
+}
+.org-facts dt {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-ink-muted);
+}
+.org-facts dd {
+  margin: 0.1rem 0 0;
+  font-family: var(--font-serif);
+  font-size: 1.05rem;
+  font-weight: 600;
+}
+.org-facts__letters {
+  letter-spacing: 0.06em;
+}
+
+.org-block__subhead {
+  margin: var(--space-5) 0 var(--space-3);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+.org-block__body > .org-block__subhead:first-child {
+  margin-top: 0;
+}
+
+.org-block__empty {
+  margin: 0;
+  color: var(--color-ink-muted);
+}
+
+.org-block__sources {
+  grid-area: sources;
+  padding-top: var(--space-4);
+  border-top: 1px solid var(--color-line);
+  font-size: 0.88rem;
+}
+.org-block__sources-label {
+  margin: 0 0 var(--space-1);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-ink-muted);
+}
+.org-block__source-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 var(--space-4);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.org-block__source-list a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 32px;
+}
+
+/* Tablets and up: featured founders side by side, and the roster in as many columns as fit. */
+@media (min-width: 48em) {
+  .org-block__featured {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
+  }
+  .org-block__roster {
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 13rem), 1fr));
+  }
+}
+
+/*
+ * Wide screens: the organization's mark, facts and sources on the left, its founders on the
+ * right (a featured founder card across the top, then the roster in three columns). Narrower
+ * screens keep the facts above the founders, so the roster can use the full width.
+ */
+@media (min-width: 75em) {
+  .org-block {
+    grid-template-columns: minmax(14rem, 17.5rem) minmax(0, 1fr);
+    grid-template-rows: auto 1fr;
+    grid-template-areas:
+      'head body'
+      'sources body';
+    gap: var(--space-4) clamp(2rem, 4vw, 3.5rem);
+    align-items: start;
+  }
+  .org-block__head {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .org-block__heading {
+    flex: none;
+    width: 100%;
+  }
+  .org-block__source-list {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 29.99em) {
+  .org-block .org-mark--lg {
+    min-width: 5rem;
+    height: 4.25rem;
+    font-size: 1.55rem;
+  }
+}

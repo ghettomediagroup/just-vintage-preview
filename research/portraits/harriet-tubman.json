@@ -1,0 +1,14 @@
+{
+  "personId": "harriet-tubman",
+  "status": "accepted",
+  "file": "assets-src/portraits/original/harriet-tubman.jpg",
+  "sourcePage": "https://nmaahc.si.edu/object/nmaahc_2009.50.2",
+  "originalSource": "Smithsonian National Museum of African American History and Culture, object 2009.50.2 (image NMAAHC-2009_50_2_001)",
+  "author": "Tarby Studios, Auburn, New York",
+  "date": "ca. 1908, printed ca. 1920",
+  "license": "Public domain",
+  "licenseEvidence": "Smithsonian Open Access record: Restrictions and Rights = Public domain; media usage = CC0. High-resolution JPEG from https://ids.si.edu/ids/download?id=NMAAHC-2009_50_2_001.jpg.",
+  "credit": "Collection of the Smithsonian National Museum of African American History and Culture",
+  "notes": "Albumen print, which the museum says was enlarged from an older print: head and shoulders inside an oval vignette on a white mount, dark head scarf, white bow at the neck, direct gaze. File on disk: the museum high-resolution JPEG, 2442x3000. Apple Vision lifts the whole oval rather than the figure (subject box 1259x1681 at x=611, y=715; face box about 548 px), so the pipeline vignette option or a hand-made cutout will likely look better. The approved mockup uses the c. 1895 portrait in a patterned head wrap from The New England Magazine (Commons: Harriet Tubman c1895 edit.jpg, PD-US), which is only 636x954.",
+  "rejectReason": null
+}

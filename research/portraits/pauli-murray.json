@@ -1,0 +1,14 @@
+{
+  "personId": "pauli-murray",
+  "status": "rejected",
+  "file": null,
+  "sourcePage": null,
+  "originalSource": null,
+  "author": null,
+  "date": null,
+  "license": null,
+  "licenseEvidence": null,
+  "credit": null,
+  "notes": "Checked: the Commons lead image UNCPauliMurray.png is CC BY-SA 3.0; the FDR Library photos on Commons (Portrait of Dr. Pauli Murray.jpg, Pauli Murray approx. 1955.jpg) are CC BY 2.0; LOC 90714183 (c. 1940, NAACP records) carries Publication may be restricted; LOC 94500294 (1946, New York World-Telegram collection) says no information on creator or on reproduction rights; Pauli Murray FBI.png is a text page with no photo; the Harvard group photo crop is only 432x384.",
+  "rejectReason": "no public domain or CC0 photograph found"
+}

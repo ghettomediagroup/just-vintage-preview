@@ -1,0 +1,67 @@
+[
+  {
+    "id": "brick",
+    "name": "Brick Red",
+    "hex": "#8A2A22"
+  },
+  {
+    "id": "cream",
+    "name": "Vintage Cream",
+    "hex": "#EFE3CA"
+  },
+  {
+    "id": "gold-light",
+    "name": "Wheat Gold",
+    "hex": "#E4C381"
+  },
+  {
+    "id": "old-gold",
+    "name": "Old Gold",
+    "hex": "#D6A84C"
+  },
+  {
+    "id": "gold",
+    "name": "Gold",
+    "hex": "#E6B95E"
+  },
+  {
+    "id": "aka-green",
+    "name": "Deep Apple Green",
+    "hex": "#163C22"
+  },
+  {
+    "id": "aka-pink",
+    "name": "Salmon Pink",
+    "hex": "#E9A9A0"
+  },
+  {
+    "id": "crimson-ink",
+    "name": "Crimson",
+    "hex": "#8B1E28"
+  },
+  {
+    "id": "royal-blue-ink",
+    "name": "Royal Blue",
+    "hex": "#1D3B9A"
+  },
+  {
+    "id": "white",
+    "name": "Pure White",
+    "hex": "#F6F4EF"
+  },
+  {
+    "id": "royal-purple-ink",
+    "name": "Royal Purple",
+    "hex": "#4A2060"
+  },
+  {
+    "id": "iota-brown",
+    "name": "Charcoal Brown",
+    "hex": "#3E2C22"
+  },
+  {
+    "id": "ink-black",
+    "name": "Near Black",
+    "hex": "#252220"
+  }
+]

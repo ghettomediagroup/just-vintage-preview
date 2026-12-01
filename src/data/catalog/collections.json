@@ -1,0 +1,16 @@
+[
+  {
+    "id": "black-history",
+    "name": "Black History",
+    "title": "Black History Collection",
+    "description": "Documented words from Black writers, organizers, artists, athletes and leaders, printed with the people who spoke them.",
+    "path": "/collections/black-history"
+  },
+  {
+    "id": "divine-nine",
+    "name": "Divine Nine Founders",
+    "title": "Divine Nine Founders",
+    "description": "Honoring the founders of the nine historically Black fraternities and sororities of the National Pan-Hellenic Council, with the founding year and Greek letters on the sleeves.",
+    "path": "/collections/divine-nine"
+  }
+]

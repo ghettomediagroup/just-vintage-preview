@@ -1,0 +1,14 @@
+{
+  "personId": "mae-jemison",
+  "status": "rejected",
+  "file": null,
+  "sourcePage": null,
+  "originalSource": null,
+  "author": null,
+  "date": null,
+  "license": null,
+  "licenseEvidence": null,
+  "credit": null,
+  "notes": "Living person (born 1956, per Wikidata). A NASA public domain portrait exists (File:Mae Carol Jemison.jpg), but the brief excludes living people.",
+  "rejectReason": "living person"
+}

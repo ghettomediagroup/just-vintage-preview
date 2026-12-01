@@ -1,0 +1,14 @@
+{
+  "personId": "nikki-giovanni",
+  "status": "accepted",
+  "file": "assets-src/portraits/original/nikki-giovanni.jpg",
+  "sourcePage": "https://commons.wikimedia.org/wiki/File:Nikki_Giovanni_Mountain_Home.JPG",
+  "originalSource": "U.S. Air Force, Mountain Home Air Force Base, Idaho (photo 070124-F-3524M-001, first published at http://www.mountainhome.af.mil/shared/media/photodb/photos/070124-F-3524M-001.JPG)",
+  "author": "Airman 1st Class Stephany Miller, U.S. Air Force",
+  "date": "2008-01-24 (camera date; the year in the photo ID 070124 is a typo)",
+  "license": "Public domain",
+  "licenseEvidence": "Commons extmetadata LicenseShortName = Public domain; file page tag PD-USGov-Military-Air Force (work of a U.S. Air Force airman in the course of official duties).",
+  "credit": "U.S. Air Force",
+  "notes": "Speaking to airmen at Mountain Home Air Force Base during Black Heritage Month (Air Force caption). Smiling, looking toward screen left, short gray hair; the face is about 640px tall. Landscape and uncropped: she stands right of center with a chair and a bag at left. Framing hint: the head spans about x 62 to 82 percent and y 3 to 34 percent. She wears a cardigan over a sweatshirt with university lettering and a sportswear logo starting near 55 percent of the height, and holds a cup lower down: crop above the lettering. A tighter crop of this photo is on Commons as File:Nikki_Giovanni_Mountain_Home_(cropped).JPG. The approved mockup shows a younger Giovanni in the 1970s; no public domain photo from that period was found (Commons lead image CC BY 2.5, NASA images only show her on a video screen). She died in 2024, so the living-person rule does not apply. File on disk: the original Air Force file, 3311x2543 (camera date 2008-01-24 16:23), retrieved from the Internet Archive snapshot 20120925034509 of the Air Force URL because Wikimedia rate-limited original downloads; byte-identical to the Commons original (SHA-1 7d4f8bef9eea619e4d971d5c6c0e105dd2c3931c). Portrait QA first rejected this photo because ending the print above the lettering left a short, floating bust. The pipeline can now end the print at a line in the photo and zoom in so the bust still fills the frame: scripts/portrait-framing.json ends it just above the lettering (the letters start at about 55.4 percent of the height), at about 1.36x the standard size, so neither the lettering nor the logo prints.",
+  "rejectReason": null
+}

@@ -1,0 +1,552 @@
+{
+  "slice": "bh-3",
+  "people": [
+    {
+      "personId": "jackie-robinson",
+      "displayName": "Jackie Robinson",
+      "born": 1919,
+      "died": 1972,
+      "role": "Baseball player who integrated the major leagues",
+      "bio": "Jackie Robinson made his National League debut with the Brooklyn Dodgers on April 15, 1947, becoming the first African American player of the 20th century to take the field in the American or National League. He was named the inaugural Rookie of the Year that season and the National League’s Most Valuable Player in 1949. He was elected to the Baseball Hall of Fame in 1962.",
+      "bioSourceUrl": "https://baseballhall.org/hof/robinson-jackie",
+      "mockupQuote": {
+        "printedText": "A life is not important except in the impact it has on other lives.",
+        "status": "verified-exact",
+        "documentedText": "A life is not important except in the impact it has on other lives.",
+        "notes": "Matches the National Baseball Hall of Fame, which quotes the line as something Robinson “once said.” ESPN reports the words are his epitaph at Cypress Hills Cemetery in Brooklyn, and MLB.com reports they are embedded around the base of a bronze Robinson statue. No dated speech or text for the original was located."
+      },
+      "quotes": [
+        {
+          "id": "jackie-robinson-impact-on-other-lives",
+          "text": "A life is not important except in the impact it has on other lives.",
+          "type": "personal",
+          "sourceUrl": "https://baseballhall.org/hof/robinson-jackie",
+          "sourceTitle": "National Baseball Hall of Fame and Museum, Jackie Robinson (Class of 1962)",
+          "context": "Quoted by the National Baseball Hall of Fame as something Robinson once said. ESPN reports the same words are his epitaph at Cypress Hills Cemetery in Brooklyn.",
+          "onApprovedDesign": true,
+          "evidence": "“A life is not important except in the impact it has on other lives,” Jackie Robinson once said.",
+          "sourceKind": "museum"
+        },
+        {
+          "id": "jackie-robinson-enjoy-now-the-rights",
+          "text": "We want to enjoy now the rights that we feel we are entitled to as Americans.",
+          "type": "personal",
+          "sourceUrl": "https://www.archives.gov/files/historical-docs/doc-content/images/jackie-robinson-letter-to-eisenhower.pdf",
+          "sourceTitle": "Letter from Jackie Robinson to President Dwight D. Eisenhower, May 13, 1958 (National Archives, Dwight D. Eisenhower Library)",
+          "context": "Written the day after Robinson heard President Eisenhower tell the Summit Meeting of Negro Leaders that they must have patience: “17 million Negroes cannot do as you suggest and wait for the hearts of men to change. We want to enjoy now the rights that we feel we are entitled to as Americans.” The National Park Service also publishes a full transcript of the letter.",
+          "onApprovedDesign": false,
+          "evidence": "17 million Negroes cannot do as you suggest and wait for the hearts of men to change. We want to enjoy now the rights that we feel we are entitled to as Americans.",
+          "sourceKind": "primary"
+        }
+      ],
+      "featuredQuoteId": "jackie-robinson-impact-on-other-lives",
+      "noQuoteNote": null
+    },
+    {
+      "personId": "arthur-ashe",
+      "displayName": "Arthur Ashe",
+      "born": 1943,
+      "died": 1993,
+      "role": "Tennis champion and activist",
+      "bio": "Arthur Ashe became the first African American named to the U.S. Davis Cup team in 1963, won the first U.S. Open in 1968 and won the men’s singles championship at Wimbledon in 1975. He campaigned against apartheid in South Africa, and after announcing in April 1992 that he had AIDS, acquired through a blood transfusion, he became an advocate for people with the disease. He died of AIDS-related pneumonia in New York City on February 6, 1993.",
+      "bioSourceUrl": "https://www.lva.virginia.gov/collections/dvb/bio/ashe-arthur-robert",
+      "mockupQuote": {
+        "printedText": "Start where you are. Use what you have. Do what you can.",
+        "status": "unverified",
+        "documentedText": null,
+        "notes": "No speech, interview, book or dated report by Ashe containing this line was found. The only institutional page carrying it is the Arthur Ashe Learning Center archive at UCLA, which reprints a 2009 Black History Month quote calendar that gives no original sources; the same calendar credits Ashe with “From what we get, we can make a living; what we give, however, makes a life,” a close variant of which researcher Barry Popik found in a 1944 newspaper. Quote Investigator traces this family of sayings to Bill Widener as quoted by Theodore Roosevelt in 1913 (“Do what you can, with what you’ve got, where you are”) and to George Washington Carver, credited in 1942 with “Start where you are, with what you have, make something of it, never be satisfied” and in 1943 with the points “Start Where You Are” and “Use What You Have.” Not cataloged. Featured quote is Ashe’s documented line on true heroism from his Ohio Wesleyan University commencement address of May 12, 1991 (Quote Investigator, November 17, 2023, citing Bartlett’s Familiar Black Quotations, 2013, and the Delaware Gazette, February 8, 1993); the Christian Science Monitor of June 13, 1991 confirms he gave that address."
+      },
+      "quotes": [
+        {
+          "id": "arthur-ashe-true-heroism",
+          "text": "True heroism is remarkably sober, very undramatic. It is not the urge to surpass all others at whatever cost, but the urge to serve others at whatever cost.",
+          "type": "personal",
+          "sourceUrl": "https://arthurashe.ucla.edu/2014/07/10/remembering-arthur-ashe-on-his-birthday",
+          "sourceTitle": "Arthur Ashe Legacy at UCLA, “Remembering Arthur Ashe on His Birthday,” July 10, 2014",
+          "context": "From Ashe’s commencement address at Ohio Wesleyan University on May 12, 1991, as cited in Bartlett’s Familiar Black Quotations (2013). The Arthur Ashe Learning Center, founded by his widow, Jeanne Moutoussamy-Ashe, and now archived at UCLA, quotes it as well.",
+          "onApprovedDesign": false,
+          "evidence": "Ashe once said, “True heroism is remarkably sober, very undramatic. It is not the urge to surpass all others at whatever cost, but the urge to serve others at whatever cost.”",
+          "sourceKind": "foundation"
+        }
+      ],
+      "featuredQuoteId": "arthur-ashe-true-heroism",
+      "noQuoteNote": null
+    },
+    {
+      "personId": "tommie-smith",
+      "displayName": "Tommie Smith",
+      "born": 1944,
+      "died": null,
+      "role": "Olympic 200-meter champion and activist",
+      "bio": "Tommie Smith won the 200-meter dash at the 1968 Olympic Games in Mexico City in 19.83 seconds, the first time the distance was run in under 20 seconds. During the medal ceremony he and teammate John Carlos raised black-gloved fists while the national anthem played, to protest the mistreatment of African Americans. He attended San Jose State College, where he set world records as a sprinter.",
+      "bioSourceUrl": "https://www.britannica.com/biography/Tommie-Smith",
+      "mockupQuote": {
+        "printedText": "If I win I am an American, not a Black American.",
+        "status": "verified-exact",
+        "documentedText": "If I win I am an American, not a black American.",
+        "notes": "Same words as the BBC On This Day report of Smith’s press conference after the 200-meter final in October 1968. The BBC lowercases “black,” so the catalog uses the source’s capitalization. Some later retellings differ slightly, for example the New York Amsterdam News (2018): “If I win, I am American, not a Black American.”"
+      },
+      "quotes": [
+        {
+          "id": "tommie-smith-if-i-win",
+          "text": "If I win I am an American, not a black American.",
+          "type": "personal",
+          "sourceUrl": "http://news.bbc.co.uk/onthisday/hi/dates/stories/october/17/newsid_3535000/3535348.stm",
+          "sourceTitle": "BBC On This Day, 17 October 1968: “Black athletes make silent protest”",
+          "context": "Smith at the press conference after he won the 200-meter final at the 1968 Mexico City Olympics: “If I win I am an American, not a black American. But if I did something bad then they would say ‘a Negro’. We are black and we are proud of being black.”",
+          "onApprovedDesign": true,
+          "evidence": "At a press conference after the event Tommie Smith, who holds seven world records, said: \"If I win I am an American, not a black American. But if I did something bad then they would say 'a Negro'. We are black and we are proud of being black.",
+          "sourceKind": "news"
+        },
+        {
+          "id": "tommie-smith-proud-of-being-black",
+          "text": "We are black and we are proud of being black.",
+          "type": "personal",
+          "sourceUrl": "http://news.bbc.co.uk/onthisday/hi/dates/stories/october/17/newsid_3535000/3535348.stm",
+          "sourceTitle": "BBC On This Day, 17 October 1968: “Black athletes make silent protest”",
+          "context": "From the same press conference after the 200-meter final in Mexico City, October 1968. Smith added: “Black America will understand what we did tonight.”",
+          "onApprovedDesign": false,
+          "evidence": "But if I did something bad then they would say 'a Negro'. We are black and we are proud of being black. \"Black America will understand what we did tonight.\"",
+          "sourceKind": "news"
+        },
+        {
+          "id": "tommie-smith-cry-for-freedom",
+          "text": "It was a cry for freedom.",
+          "type": "personal",
+          "sourceUrl": "https://www.smithsonianmag.com/smithsonian-institution/what-you-dont-know-about-olympian-tommie-smiths-silent-gesture-180960056/",
+          "sourceTitle": "Smithsonian Magazine, “What You Don’t Know About Olympian Tommie Smith’s Silent Gesture,” August 9, 2016",
+          "context": "Smith describing his 1968 podium protest in 2016, as the National Museum of African American History and Culture acquired the tracksuit and shoes he wore: “I was proud of the country, but even the greatest things in the world need attention when they’re not as strong as they could be. It was a cry for freedom.”",
+          "onApprovedDesign": false,
+          "evidence": "I was proud of the country, but even the greatest things in the world need attention when they’re not as strong as they could be. It was a cry for freedom.",
+          "sourceKind": "publisher"
+        }
+      ],
+      "featuredQuoteId": "tommie-smith-if-i-win",
+      "noQuoteNote": null
+    },
+    {
+      "personId": "colin-kaepernick",
+      "displayName": "Colin Kaepernick",
+      "born": 1987,
+      "died": null,
+      "role": "Football quarterback and social activist",
+      "bio": "Colin Kaepernick played quarterback for the San Francisco 49ers from 2011 to 2016 and helped lead the team to the Super Bowl after the 2012 season. During the 2016 National Football League preseason he began protesting racial injustice and police brutality against African Americans, first by sitting and later by kneeling during the national anthem.",
+      "bioSourceUrl": "https://www.britannica.com/biography/Colin-Kaepernick",
+      "mockupQuote": {
+        "printedText": "I am not going to stand up to show pride in a flag for a country that oppresses black people and people of color.",
+        "status": "verified-exact",
+        "documentedText": "I am not going to stand up to show pride in a flag for a country that oppresses black people and people of color.",
+        "notes": "Matches NFL.com (Steve Wyche, August 27, 2016), which quotes Kaepernick’s interview with NFL Media after the 49ers’ preseason game against Green Bay on Friday, August 26, 2016. NPR and NBC Sports quote the same words."
+      },
+      "quotes": [
+        {
+          "id": "colin-kaepernick-not-going-to-stand",
+          "text": "I am not going to stand up to show pride in a flag for a country that oppresses black people and people of color.",
+          "type": "personal",
+          "sourceUrl": "https://www.nfl.com/news/colin-kaepernick-explains-why-he-sat-during-national-anthem-0ap3000000691077",
+          "sourceTitle": "NFL.com, “Colin Kaepernick explains why he sat during national anthem,” August 27, 2016",
+          "context": "Kaepernick to NFL Media after the 49ers’ preseason game against Green Bay at Levi’s Stadium in August 2016, explaining why he had not stood for the national anthem. He continued: “To me, this is bigger than football and it would be selfish on my part to look the other way.”",
+          "onApprovedDesign": true,
+          "evidence": "\"I am not going to stand up to show pride in a flag for a country that oppresses black people and people of color,\" Kaepernick told NFL Media in an exclusive interview after the game.",
+          "sourceKind": "news"
+        },
+        {
+          "id": "colin-kaepernick-stand-up-for-the-oppressed",
+          "text": "I have to stand up for people that are oppressed.",
+          "type": "personal",
+          "sourceUrl": "https://www.nfl.com/news/colin-kaepernick-explains-why-he-sat-during-national-anthem-0ap3000000691077",
+          "sourceTitle": "NFL.com, “Colin Kaepernick explains why he sat during national anthem,” August 27, 2016",
+          "context": "From the same August 2016 interview, after saying he had not told the 49ers of his plans in advance: “I am not looking for approval. I have to stand up for people that are oppressed.”",
+          "onApprovedDesign": false,
+          "evidence": "\"This is not something that I am going to run by anybody,\" he said. \"I am not looking for approval. I have to stand up for people that are oppressed.",
+          "sourceKind": "news"
+        },
+        {
+          "id": "colin-kaepernick-bigger-than-football",
+          "text": "To me, this is bigger than football and it would be selfish on my part to look the other way.",
+          "type": "personal",
+          "sourceUrl": "https://www.nfl.com/news/colin-kaepernick-explains-why-he-sat-during-national-anthem-0ap3000000691077",
+          "sourceTitle": "NFL.com, “Colin Kaepernick explains why he sat during national anthem,” August 27, 2016",
+          "context": "From the same August 2016 interview with NFL Media, right after his explanation for not standing during the anthem.",
+          "onApprovedDesign": false,
+          "evidence": "\"To me, this is bigger than football and it would be selfish on my part to look the other way. There are bodies in the street and people getting paid leave and getting away with murder.\"",
+          "sourceKind": "news"
+        }
+      ],
+      "featuredQuoteId": "colin-kaepernick-not-going-to-stand",
+      "noQuoteNote": null
+    },
+    {
+      "personId": "bessie-coleman",
+      "displayName": "Bessie Coleman",
+      "born": 1892,
+      "died": 1926,
+      "role": "Aviator and barnstorming pilot",
+      "bio": "Bessie Coleman received the first pilot’s license issued to an African American woman and to a Native American woman, awarded by the Fédération Aéronautique Internationale on June 15, 1921, after she trained in France because she could not find flight training in the United States. She became a barnstormer and popular speaker while working toward her goal of opening a flight school. She died on April 30, 1926, when she was thrown from her plane during a practice flight in Jacksonville, Florida.",
+      "bioSourceUrl": "https://airandspace.si.edu/stories/editorial/celebrating-centennial-bessie-coleman",
+      "mockupQuote": {
+        "printedText": "The air is the only place free from prejudices.",
+        "status": "verified-exact",
+        "documentedText": "The air is the only place free from prejudices.",
+        "notes": "Matches the owner’s Smithsonian source, the Smithsonian newsdesk release of May 20, 2011 for the traveling exhibition “Black Wings: American Dreams of Flight.” The live page shows a verification wall, so it was confirmed through the Wayback Machine copy of March 29, 2025. A Smithsonian Magazine article of January 21, 2022 gives the singular, “The air is the only place free from prejudice,” and says she told it to a reporter. No 1920s original was located, so the wording rests on Smithsonian sources."
+      },
+      "quotes": [
+        {
+          "id": "bessie-coleman-air-free-from-prejudices",
+          "text": "The air is the only place free from prejudices.",
+          "type": "personal",
+          "sourceUrl": "https://www.si.edu/newsdesk/releases/smithsonian-traveling-exhibition-tells-story-african-american-pioneers-flight",
+          "sourceTitle": "Smithsonian Newsdesk, “Smithsonian Traveling Exhibition Tells the Story of African American Pioneers of Flight,” May 20, 2011",
+          "context": "The Smithsonian set this line at the head of its announcement for “Black Wings: American Dreams of Flight,” a traveling exhibition developed with the National Air and Space Museum. Smithsonian Magazine renders it with “prejudice” and says Coleman told it to a reporter.",
+          "onApprovedDesign": true,
+          "evidence": "“The air is the only place free from prejudices.” ... Bessie Coleman May 20, 2011 News Release",
+          "sourceKind": "museum"
+        },
+        {
+          "id": "bessie-coleman-never-lived-until-flown",
+          "text": "Did you know you’ve never lived until you have flown?",
+          "type": "personal",
+          "sourceUrl": "https://airandspace.si.edu/stories/editorial/celebrating-centennial-bessie-coleman",
+          "sourceTitle": "National Air and Space Museum, “Bessie Coleman’s Daring Life as The First Licensed Black Woman Pilot,” June 15, 2021",
+          "context": "A question Coleman put to audiences at the talks she gave while barnstorming, according to the National Air and Space Museum, which notes that her talks often paid more than her flying.",
+          "onApprovedDesign": false,
+          "evidence": "She established herself as a real barnstormer and popular speaker whose talks often paid more than her flying. Coleman told audiences: “Did you know you’ve never lived until you have flown?”",
+          "sourceKind": "museum"
+        },
+        {
+          "id": "bessie-coleman-we-must-have-aviators",
+          "text": "We must have aviators if we are to keep up with the times.",
+          "type": "personal",
+          "sourceUrl": "https://airandspace.si.edu/stories/editorial/celebrating-centennial-bessie-coleman",
+          "sourceTitle": "National Air and Space Museum, “Bessie Coleman’s Daring Life as The First Licensed Black Woman Pilot,” June 15, 2021",
+          "context": "Quoted by the National Air and Space Museum as a conviction Coleman firmly held. The museum splits the sentence around its own words: “We must have aviators,” Coleman firmly believed, “if we are to keep up with the times.”",
+          "onApprovedDesign": false,
+          "evidence": "“We must have aviators,” Coleman firmly believed, “if we are to keep up with the times.”",
+          "sourceKind": "museum"
+        }
+      ],
+      "featuredQuoteId": "bessie-coleman-air-free-from-prejudices",
+      "noQuoteNote": null
+    },
+    {
+      "personId": "mae-jemison",
+      "displayName": "Mae Jemison",
+      "born": 1956,
+      "died": null,
+      "role": "Astronaut, physician and engineer",
+      "bio": "Mae Jemison, a physician with a degree in chemical engineering, served as a Peace Corps medical officer in Sierra Leone and Liberia before NASA accepted her into its astronaut program in 1987. On September 12, 1992, she flew aboard the space shuttle Endeavour on mission STS-47, becoming the first African American woman in space. She left NASA in 1993 and has worked as an educator, entrepreneur and author.",
+      "bioSourceUrl": "https://www.womenshistory.org/education-resources/biographies/mae-jemison",
+      "mockupQuote": {
+        "printedText": "Never be limited by other people’s limited imaginations.",
+        "status": "verified-exact",
+        "documentedText": "Never be limited by other people’s limited imaginations.",
+        "notes": "Space.com’s biography of Jemison (updated October 4, 2018) and the Schools’ Observatory at Liverpool John Moores University both quote this sentence from her talk at the Annual Biomedical Research Conference for Minority Students in November 2009; Space.com gives it as the first sentence of a longer passage condensed with ellipses. No transcript or recording of the 2009 talk was located, so the wording rests on these secondary sources. She has put the idea in other words elsewhere, for example “Sometimes people want to limit you because of their own limited imaginations” (National Air and Space Museum) and “I had to learn very early not to limit myself due to others’ limited imaginations” (University at Buffalo Reporter)."
+      },
+      "quotes": [
+        {
+          "id": "mae-jemison-limited-imaginations",
+          "text": "Never be limited by other people’s limited imaginations.",
+          "type": "personal",
+          "sourceUrl": "https://www.space.com/17169-mae-jemison-biography.html",
+          "sourceTitle": "Space.com, “Mae Jemison: Astronaut Biography” (updated October 4, 2018)",
+          "context": "From Jemison’s talk at the Annual Biomedical Research Conference for Minority Students, November 2009: “Never be limited by other people’s limited imaginations...If you adopt their attitudes, then the possibility won’t exist because you’ll have already shut it out ... You can hear other people’s wisdom, but you’ve got to re-evaluate the world for yourself.”",
+          "onApprovedDesign": true,
+          "evidence": "\"Never be limited by other people's limited imaginations...If you adopt their attitudes, then the possibility won't exist because you'll have already shut it out ... You can hear other people's wisdom, but you've got to re-evaluate the world for yourself.\" ... At the Annual Biomedical Research Conference for Minority Students, November 2009",
+          "sourceKind": "news"
+        },
+        {
+          "id": "mae-jemison-speck-of-stardust",
+          "text": "I felt like I had a right to be anywhere in this universe, that I belonged here as much as any speck of stardust, any comet, any planet.",
+          "type": "personal",
+          "sourceUrl": "https://edition.cnn.com/2005/US/01/07/cnn25.tan.jemison/",
+          "sourceTitle": "CNN, “Then & Now: Dr. Mae Jemison,” June 19, 2005",
+          "context": "Jemison recalling her 1992 flight aboard the space shuttle Endeavour: “Once I got into space, I was feeling very comfortable in the universe.”",
+          "onApprovedDesign": false,
+          "evidence": "\"Once I got into space, I was feeling very comfortable in the universe. I felt like I had a right to be anywhere in this universe, that I belonged here as much as any speck of stardust, any comet, any planet,\" she said.",
+          "sourceKind": "news"
+        }
+      ],
+      "featuredQuoteId": "mae-jemison-limited-imaginations",
+      "noQuoteNote": null
+    },
+    {
+      "personId": "james-weldon-johnson",
+      "displayName": "James Weldon Johnson",
+      "born": 1871,
+      "died": 1938,
+      "role": "Poet, lyricist, diplomat and civil rights leader",
+      "bio": "James Weldon Johnson was a poet, novelist, lawyer and diplomat who wrote “Lift Every Voice and Sing” in 1900 for a celebration of Abraham Lincoln’s birthday, and the song became known as the “Negro National Anthem.” He served as U.S. consul to Venezuela and Nicaragua, and in 1920 he became executive secretary of the NAACP, a post he held for a decade.",
+      "bioSourceUrl": "https://poets.org/poet/james-weldon-johnson",
+      "mockupQuote": {
+        "printedText": "Lift every voice and sing.",
+        "status": "verified-exact",
+        "documentedText": "Lift every voice and sing",
+        "notes": "The title and first line of the song. The Academy of American Poets (poets.org) and the Poetry Foundation (from James Weldon Johnson: Complete Poems, Penguin, 2000) both print the first line as “Lift every voice and sing”; some sheet music editions title it “Lift Ev’ry Voice and Sing.” The Library of Congress Music Division holds the 1900 choral score."
+      },
+      "quotes": [
+        {
+          "id": "james-weldon-johnson-lift-every-voice",
+          "text": "Lift every voice and sing.",
+          "type": "excerpt",
+          "sourceUrl": "https://poets.org/poem/lift-every-voice-and-sing",
+          "sourceTitle": "Academy of American Poets (poets.org), “Lift Every Voice and Sing” by James Weldon Johnson",
+          "context": "Title and first line of the song Johnson wrote in 1900 for a Lincoln’s birthday program in Jacksonville, Florida; his brother J. Rosamond Johnson set it to music (Library of Congress). It opens: “Lift every voice and sing, / Till earth and heaven ring, / Ring with the harmonies of Liberty;”",
+          "onApprovedDesign": true,
+          "evidence": "Lift every voice and sing, Till earth and heaven ring, Ring with the harmonies of Liberty;",
+          "sourceKind": "publisher"
+        },
+        {
+          "id": "james-weldon-johnson-march-on-till-victory",
+          "text": "Let us march on till victory is won.",
+          "type": "excerpt",
+          "sourceUrl": "https://poets.org/poem/lift-every-voice-and-sing",
+          "sourceTitle": "Academy of American Poets (poets.org), “Lift Every Voice and Sing” by James Weldon Johnson",
+          "context": "Closing line of the song’s first stanza: “Facing the rising sun of our new day begun, / Let us march on till victory is won.”",
+          "onApprovedDesign": false,
+          "evidence": "Facing the rising sun of our new day begun, Let us march on till victory is won.",
+          "sourceKind": "publisher"
+        },
+        {
+          "id": "james-weldon-johnson-faith-of-the-dark-past",
+          "text": "Sing a song full of the faith that the dark past has taught us",
+          "type": "excerpt",
+          "sourceUrl": "https://poets.org/poem/lift-every-voice-and-sing",
+          "sourceTitle": "Academy of American Poets (poets.org), “Lift Every Voice and Sing” by James Weldon Johnson",
+          "context": "From the song’s first stanza: “Sing a song full of the faith that the dark past has taught us, / Sing a song full of the hope that the present has brought us;”",
+          "onApprovedDesign": false,
+          "evidence": "Sing a song full of the faith that the dark past has taught us, Sing a song full of the hope that the present has brought us;",
+          "sourceKind": "publisher"
+        }
+      ],
+      "featuredQuoteId": "james-weldon-johnson-lift-every-voice",
+      "noQuoteNote": null
+    },
+    {
+      "personId": "langston-hughes",
+      "displayName": "Langston Hughes",
+      "born": 1901,
+      "died": 1967,
+      "role": "Poet, novelist and playwright",
+      "bio": "Langston Hughes was a poet, novelist and playwright whose first book of poetry, The Weary Blues, was published by Alfred A. Knopf in 1926. He is known for his portrayals of Black life in America from the 1920s to the 1960s, and his work was important in shaping the Harlem Renaissance. Research in 2018 revised his birth year from 1902 to 1901.",
+      "bioSourceUrl": "https://poets.org/poet/langston-hughes",
+      "mockupQuote": {
+        "printedText": "America never was America to me.",
+        "status": "verified-exact",
+        "documentedText": "America never was America to me,",
+        "notes": "A line from Hughes’s poem “Let America Be America Again,” as published by the Academy of American Poets from The Collected Poems of Langston Hughes (Knopf). It appears first in parentheses, “(America never was America to me.)”, and again without parentheses near the end of the poem, “America never was America to me,”. The live poets.org page blocked automated access, so the text was read from the Wayback Machine copy of December 27, 2025."
+      },
+      "quotes": [
+        {
+          "id": "langston-hughes-america-never-was-america",
+          "text": "America never was America to me.",
+          "type": "excerpt",
+          "sourceUrl": "https://poets.org/poem/let-america-be-america-again",
+          "sourceTitle": "Academy of American Poets (poets.org), “Let America Be America Again” by Langston Hughes",
+          "context": "From Hughes’s poem “Let America Be America Again.” The opening stanza, “Let America be America again. / Let it be the dream it used to be. / Let it be the pioneer on the plain / Seeking a home where he himself is free.”, is followed by “(America never was America to me.)” The line returns near the end of the poem: “O, yes, / I say it plain, / America never was America to me, / And yet I swear this oath”, followed by “America will be!”",
+          "onApprovedDesign": true,
+          "evidence": "Let America be America again. Let it be the dream it used to be. Let it be the pioneer on the plain Seeking a home where he himself is free. (America never was America to me.) ... O, yes, I say it plain, America never was America to me, And yet I swear this oath",
+          "sourceKind": "publisher"
+        },
+        {
+          "id": "langston-hughes-i-too-sing-america",
+          "text": "I, too, sing America.",
+          "type": "excerpt",
+          "sourceUrl": "https://poets.org/poem/i-too",
+          "sourceTitle": "Academy of American Poets (poets.org), “I, Too” by Langston Hughes",
+          "context": "First line of Hughes’s poem “I, Too,” which ends “I, too, am America.” (The Collected Poems of Langston Hughes, Knopf and Vintage Books).",
+          "onApprovedDesign": false,
+          "evidence": "I, too, sing America. ... I, too, am America.",
+          "sourceKind": "publisher"
+        },
+        {
+          "id": "langston-hughes-let-america-be-america-again",
+          "text": "Let America be America again.",
+          "type": "excerpt",
+          "sourceUrl": "https://poets.org/poem/let-america-be-america-again",
+          "sourceTitle": "Academy of American Poets (poets.org), “Let America Be America Again” by Langston Hughes",
+          "context": "Title and opening line of the poem: “Let America be America again. / Let it be the dream it used to be.”",
+          "onApprovedDesign": false,
+          "evidence": "Let America be America again. Let it be the dream it used to be.",
+          "sourceKind": "publisher"
+        }
+      ],
+      "featuredQuoteId": "langston-hughes-america-never-was-america",
+      "noQuoteNote": null
+    },
+    {
+      "personId": "maya-angelou",
+      "displayName": "Maya Angelou",
+      "born": 1928,
+      "died": 2014,
+      "role": "Poet, memoirist and civil rights activist",
+      "bio": "Maya Angelou was a poet, memoirist and civil rights activist whose autobiography I Know Why the Caged Bird Sings (1969) was nominated for the National Book Award. In 1993 she wrote and delivered the poem “On the Pulse of Morning” at President Bill Clinton’s inauguration, and in 2010 she received the Presidential Medal of Freedom.",
+      "bioSourceUrl": "https://poets.org/poet/maya-angelou",
+      "mockupQuote": {
+        "printedText": "Still I Rise.",
+        "status": "verified-exact",
+        "documentedText": "Still I Rise",
+        "notes": "The title of Angelou’s poem from And Still I Rise (Random House, 1978), as published by the Academy of American Poets. Inside the poem the refrain reads “I’ll rise” and “I rise.”"
+      },
+      "quotes": [
+        {
+          "id": "maya-angelou-still-i-rise",
+          "text": "Still I Rise.",
+          "type": "excerpt",
+          "sourceUrl": "https://poets.org/poem/still-i-rise",
+          "sourceTitle": "Academy of American Poets (poets.org), “Still I Rise” by Maya Angelou",
+          "context": "Title of Angelou’s poem from And Still I Rise (Random House, 1978). It opens “You may write me down in history / With your bitter, twisted lies, / You may trod me in the very dirt / But still, like dust, I’ll rise.” and ends “I rise / I rise / I rise.”",
+          "onApprovedDesign": true,
+          "evidence": "Still I Rise ... From And Still I Rise by Maya Angelou. Copyright © 1978 by Maya Angelou. Reprinted by permission of Random House, Inc.",
+          "sourceKind": "publisher"
+        },
+        {
+          "id": "maya-angelou-hope-of-the-slave",
+          "text": "I am the dream and the hope of the slave.",
+          "type": "excerpt",
+          "sourceUrl": "https://poets.org/poem/still-i-rise",
+          "sourceTitle": "Academy of American Poets (poets.org), “Still I Rise” by Maya Angelou",
+          "context": "From the final stanza of “Still I Rise”: “Bringing the gifts that my ancestors gave, / I am the dream and the hope of the slave.”",
+          "onApprovedDesign": false,
+          "evidence": "Bringing the gifts that my ancestors gave, I am the dream and the hope of the slave. I rise I rise I rise.",
+          "sourceKind": "publisher"
+        },
+        {
+          "id": "maya-angelou-still-like-dust",
+          "text": "But still, like dust, I’ll rise.",
+          "type": "excerpt",
+          "sourceUrl": "https://poets.org/poem/still-i-rise",
+          "sourceTitle": "Academy of American Poets (poets.org), “Still I Rise” by Maya Angelou",
+          "context": "Closing line of the first stanza of “Still I Rise”: “You may trod me in the very dirt / But still, like dust, I’ll rise.”",
+          "onApprovedDesign": false,
+          "evidence": "You may write me down in history With your bitter, twisted lies, You may trod me in the very dirt But still, like dust, I’ll rise.",
+          "sourceKind": "publisher"
+        }
+      ],
+      "featuredQuoteId": "maya-angelou-still-i-rise",
+      "noQuoteNote": null
+    },
+    {
+      "personId": "gwendolyn-brooks",
+      "displayName": "Gwendolyn Brooks",
+      "born": 1917,
+      "died": 2000,
+      "role": "Poet and Pulitzer Prize winner",
+      "bio": "Gwendolyn Brooks, born in Topeka and raised in Chicago, received the Pulitzer Prize for her poetry collection Annie Allen (1949) and wrote more than twenty books of poetry. She was named poet laureate of Illinois in 1968, and in 1985 she became the first Black woman appointed consultant in poetry to the Library of Congress, the post now called poet laureate.",
+      "bioSourceUrl": "https://poets.org/poet/gwendolyn-brooks",
+      "mockupQuote": {
+        "printedText": "we are each other’s harvest.",
+        "status": "verified-exact",
+        "documentedText": "we are each other’s harvest:",
+        "notes": "From Brooks’s poem “Paul Robeson” (copyright 1970), as published by the Academy of American Poets from The Essential Gwendolyn Brooks (Library of America, 2005). The poem breaks the line after “each other’s” and follows “harvest” with a colon; the words match."
+      },
+      "quotes": [
+        {
+          "id": "gwendolyn-brooks-each-others-harvest",
+          "text": "we are each other’s harvest.",
+          "type": "excerpt",
+          "sourceUrl": "https://poets.org/poem/paul-robeson",
+          "sourceTitle": "Academy of American Poets (poets.org), “Paul Robeson” by Gwendolyn Brooks",
+          "context": "From Brooks’s poem “Paul Robeson” (copyright 1970), which ends: “Warning, in music-words / devout and large, / that we are each other’s / harvest: / we are each other’s / business: / we are each other’s / magnitude and bond.”",
+          "onApprovedDesign": true,
+          "evidence": "Warning, in music-words devout and large, that we are each other’s harvest: we are each other’s business: we are each other’s magnitude and bond.",
+          "sourceKind": "publisher"
+        },
+        {
+          "id": "gwendolyn-brooks-magnitude-and-bond",
+          "text": "we are each other’s magnitude and bond.",
+          "type": "excerpt",
+          "sourceUrl": "https://poets.org/poem/paul-robeson",
+          "sourceTitle": "Academy of American Poets (poets.org), “Paul Robeson” by Gwendolyn Brooks",
+          "context": "The closing lines of Brooks’s poem “Paul Robeson”: “we are each other’s / magnitude and bond.”",
+          "onApprovedDesign": false,
+          "evidence": "Warning, in music-words devout and large, that we are each other’s harvest: we are each other’s business: we are each other’s magnitude and bond.",
+          "sourceKind": "publisher"
+        },
+        {
+          "id": "gwendolyn-brooks-cannot-always-be-night",
+          "text": "Even if you are not ready for day it cannot always be night.",
+          "type": "excerpt",
+          "sourceUrl": "https://poetrysociety.org/poetry-in-motion/speech-to-the-young-speech-to-the-progress-toward-among-them-nora-and-henry-iii",
+          "sourceTitle": "Poetry Society of America, Poetry in Motion: “Speech to the Young: Speech to the Progress-Toward” by Gwendolyn Brooks",
+          "context": "From Brooks’s poem “Speech to the Young: Speech to the Progress-Toward (Among them Nora and Henry III),” reprinted from Blacks (Third World Press, 1991): “Say to them, / say to the down-keepers, / the sun-slappers, / the self-soilers, / the harmony-hushers, / ‘Even if you are not ready for day / it cannot always be night.’ / You will be right.”",
+          "onApprovedDesign": false,
+          "evidence": "\"Even if you are not ready for day it cannot always be night.\" You will be right. For that is the hard home-run.",
+          "sourceKind": "publisher"
+        }
+      ],
+      "featuredQuoteId": "gwendolyn-brooks-each-others-harvest",
+      "noQuoteNote": null
+    },
+    {
+      "personId": "gordon-parks",
+      "displayName": "Gordon Parks",
+      "born": 1912,
+      "died": 2006,
+      "role": "Photographer, writer and filmmaker",
+      "bio": "Gordon Parks, born in Fort Scott, Kansas, in 1912, taught himself photography and worked for the Farm Security Administration before a 1948 photo essay on a Harlem gang leader led to a position as the first African American staff photographer for Life magazine. In 1969 he became the first African American to write and direct a major Hollywood studio feature film, The Learning Tree, and he followed it with Shaft in 1971.",
+      "bioSourceUrl": "https://www.gordonparksfoundation.org/gordon-parks/biography",
+      "mockupQuote": {
+        "printedText": "I chose my camera as a weapon.",
+        "status": "documented-different-wording",
+        "documentedText": "I saw that the camera could be a weapon against poverty, against racism, against all sorts of social wrongs.",
+        "notes": "No acceptable source was found for “I chose my camera as a weapon.” The Gordon Parks Foundation quotes Parks: “I saw that the camera could be a weapon against poverty, against racism, against all sorts of social wrongs.” The Library of Congress (2012) says he once called his camera a “weapon against poverty and racism,” and NPR (2022) notes that his autobiography is titled A Choice of Weapons. Longer wordings such as “I chose my camera as a weapon against all the things I dislike about America” circulate online without an original citation. The catalog uses the Foundation’s wording."
+      },
+      "quotes": [
+        {
+          "id": "gordon-parks-camera-could-be-a-weapon",
+          "text": "I saw that the camera could be a weapon against poverty, against racism, against all sorts of social wrongs.",
+          "type": "personal",
+          "sourceUrl": "https://www.gordonparksfoundation.org/gordon-parks/biography",
+          "sourceTitle": "The Gordon Parks Foundation, Biography of Gordon Parks",
+          "context": "Quoted by the Gordon Parks Foundation in its account of how Parks, after seeing Farm Security Administration photographs of migrant workers, bought a camera at a pawnshop and taught himself to use it. In a 1990 interview on NPR’s Fresh Air he said those photographers’ pictures let him know he “could use it, too, against poverty and discrimination and the intolerance I had suffered as a Black man in America.”",
+          "onApprovedDesign": true,
+          "evidence": "I saw that the camera could be a weapon against poverty, against racism, against all sorts of social wrongs. I knew at that point i had to have a camera.",
+          "sourceKind": "foundation"
+        }
+      ],
+      "featuredQuoteId": "gordon-parks-camera-could-be-a-weapon",
+      "noQuoteNote": null
+    },
+    {
+      "personId": "paul-robeson",
+      "displayName": "Paul Robeson",
+      "born": 1898,
+      "died": 1976,
+      "role": "Singer, actor and activist",
+      "bio": "Paul Robeson grew up in Princeton, New Jersey, graduated from Rutgers University as class valedictorian and attended Columbia University Law School before becoming a widely acclaimed actor and concert singer, known for his trademark “Ol’ Man River” and an Othello that became the longest-running Shakespeare play in Broadway history. His political activism drew the attention of Senator Joseph McCarthy, and in 1950 his passport was revoked; it was not reinstated for eight years.",
+      "bioSourceUrl": "https://www.pbs.org/wnet/americanmasters/paul-robeson-about-the-actor/66/",
+      "mockupQuote": {
+        "printedText": "The artist must elect to fight for Freedom or for Slavery.",
+        "status": "verified-exact",
+        "documentedText": "The artist must elect to fight for freedom or for slavery.",
+        "notes": "Same words as PBS American Masters (March 30, 2022), which prints “freedom” and “slavery” in lowercase; the catalog follows the source’s capitalization. The International Brigade Memorial Trust quotes the same sentence from a London rally in June 1937 in support of the Spanish Republic, followed by “I have made my choice.” No primary transcript of the 1937 speech was located."
+      },
+      "quotes": [
+        {
+          "id": "paul-robeson-artist-must-elect",
+          "text": "The artist must elect to fight for freedom or for slavery.",
+          "type": "personal",
+          "sourceUrl": "https://www.pbs.org/wnet/americanmasters/paul-robeson-quotes-on-art-and-protest/21208/",
+          "sourceTitle": "PBS American Masters, “Paul Robeson quotes on art and protest,” March 30, 2022",
+          "context": "From Robeson’s statement at a London rally for the Spanish Republic in June 1937, where he went on, “I have made my choice” (International Brigade Memorial Trust).",
+          "onApprovedDesign": true,
+          "evidence": "“The artist must elect to fight for freedom or for slavery.” ... Paul Robeson",
+          "sourceKind": "news"
+        },
+        {
+          "id": "paul-robeson-you-are-the-un-americans",
+          "text": "You are the un-Americans and you ought to be ashamed of yourselves.",
+          "type": "excerpt",
+          "sourceUrl": "https://archive.org/details/investigationofu0304unit",
+          "sourceTitle": "Investigation of the Unauthorized Use of United States Passports, Part 3: Hearings before the House Committee on Un-American Activities, June 12, 1956 (Government Printing Office), page 4509",
+          "context": "Robeson to the House Committee on Un-American Activities on June 12, 1956, when asked whether he praised the patriotism of his friend Ben Davis: “I say that he is as patriotic an American as there can be, and you gentlemen belong with the Alien and Sedition Acts, and you are the nonpatriots, and you are the un-Americans and you ought to be ashamed of yourselves.” The chairman adjourned the hearing moments later. Some reprints add a comma after “un-Americans.”",
+          "onApprovedDesign": false,
+          "evidence": "Mr. Robeson. I say that he is as patriotic an American as there can be, and you gentlemen belong with the Alien and Sedition Acts, and you are the nonpatriots, and you are the un-Americans and you ought to be ashamed of yourselves.",
+          "sourceKind": "primary"
+        }
+      ],
+      "featuredQuoteId": "paul-robeson-artist-must-elect",
+      "noQuoteNote": null
+    }
+  ]
+}

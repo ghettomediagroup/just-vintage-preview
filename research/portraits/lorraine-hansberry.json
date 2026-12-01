@@ -1,0 +1,14 @@
+{
+  "personId": "lorraine-hansberry",
+  "status": "rejected",
+  "file": null,
+  "sourcePage": "https://commons.wikimedia.org/wiki/File:%22The_Sign_in_Sidney_Brustein%27s_Window%22,_by_Lorraine_Hansberry_(cropped).tif",
+  "originalSource": "Book dust jacket, The Sign in Sidney Brustein's Window (Random House, 1965), scan on Commons",
+  "author": null,
+  "date": "1965",
+  "license": null,
+  "licenseEvidence": "Commons tags the dust jacket scans PD-US-no notice (US book dust jacket). They are public domain but unusable for the reason below.",
+  "credit": null,
+  "notes": "Candidates checked: the 1965 and 1969 dust jacket scans, where her face is about 250 to 350px and printed with a halftone screen; two small photos (281x402 and 381x502); and two Library of Congress head and shoulders prints, items 94506825 (1959) and 95504510 (1964), which are UPI and AP wire photos marked publication may be restricted. The 1969 jacket reproduces David Attie's 1959 chin-on-hand portrait that matches the approved mockup, but its public domain claim rests only on the jacket lacking a notice, so it was not used. A licensed photo would be needed.",
+  "rejectReason": "No public domain or CC0 photograph with a usable face size; the larger photos are restricted wire photos."
+}

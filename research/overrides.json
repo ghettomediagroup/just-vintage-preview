@@ -1,0 +1,90 @@
+{
+  "_about": "Manual corrections applied by scripts/build-catalog.mjs after the fact-checked research. Each entry records why. Checked by the lead on 2026-11-30 with a real browser where automated fetches were blocked.",
+  "quotes": {
+    "bessie-coleman-air-free-from-prejudices": {
+      "_why": "Fact-checkers were blocked by a bot wall. Confirmed in a browser on 2026-11-30: the Smithsonian release opens with this line credited to Bessie Coleman.",
+      "text": "The air is the only place free from prejudices.",
+      "type": "personal",
+      "personId": "bessie-coleman",
+      "sourceUrl": "https://www.si.edu/newsdesk/releases/smithsonian-traveling-exhibition-tells-story-african-american-pioneers-flight",
+      "sourceTitle": "Smithsonian Institution news release, May 20, 2011, on its traveling exhibition about African American pioneers of flight",
+      "context": "Quoted at the top of the Smithsonian's 2011 announcement of its traveling exhibition on African American pioneers of flight.",
+      "onApprovedDesign": true
+    },
+    "langston-hughes-america-never-was-america": {
+      "_why": "Fact-checkers were blocked. Confirmed in a browser on 2026-11-30 on the Poetry Foundation page for the poem, where the line appears in parentheses in the first stanza.",
+      "text": "America never was America to me.",
+      "type": "excerpt",
+      "personId": "langston-hughes",
+      "sourceUrl": "https://www.poetryfoundation.org/poems/147907/let-america-be-america-again",
+      "sourceTitle": "Langston Hughes, “Let America Be America Again,” Poetry Foundation",
+      "context": "A line from the first stanza of the poem, where Hughes sets it in parentheses: “(America never was America to me.)”",
+      "onApprovedDesign": true
+    },
+    "langston-hughes-let-america-be-america-again": {
+      "_why": "Fact-checkers were blocked. Confirmed in a browser on 2026-11-30 on the Poetry Foundation page (title and opening line).",
+      "text": "Let America be America again.",
+      "type": "excerpt",
+      "personId": "langston-hughes",
+      "sourceUrl": "https://www.poetryfoundation.org/poems/147907/let-america-be-america-again",
+      "sourceTitle": "Langston Hughes, “Let America Be America Again,” Poetry Foundation",
+      "context": "The opening line of the poem, which also gives the poem its title."
+    },
+    "zeta-phi-beta-ideals": {
+      "_why": "Zeta Phi Beta does not publish an official motto, so its founders had nothing printable. Its official home page names these ideals (checked in a browser on 2026-11-30). Offered only as a clearly labeled organization line.",
+      "text": "Scholarship, Service, Sisterhood, and Finer Womanhood",
+      "type": "organization-slogan",
+      "organizationId": "zeta-phi-beta",
+      "label": "Zeta Phi Beta ideals",
+      "sourceUrl": "https://zphib1920.org/",
+      "sourceTitle": "Zeta Phi Beta Sorority, Incorporated, official website",
+      "context": "Zeta Phi Beta describes itself as “an organization built on the ideals of Scholarship, Service, Sisterhood, and Finer Womanhood.”"
+    }
+  },
+  "mockupStatus": {
+    "bessie-coleman": {
+      "status": "verified-exact",
+      "documented": "The air is the only place free from prejudices.",
+      "notes": "Confirmed on the Smithsonian release cited in the brief (checked in a browser; automated checks were blocked)."
+    },
+    "langston-hughes": {
+      "status": "verified-exact",
+      "documented": "(America never was America to me.)",
+      "notes": "Confirmed on the Poetry Foundation page for “Let America Be America Again.” The poem sets the line in parentheses; the mockup prints it without them, which is fine for an excerpt."
+    }
+  },
+  "people": {
+    "bessie-coleman": {
+      "featuredQuoteId": "bessie-coleman-air-free-from-prejudices"
+    },
+    "langston-hughes": {
+      "featuredQuoteId": "langston-hughes-america-never-was-america"
+    },
+    "a-langston-taylor": {
+      "featuredQuoteId": "phi-beta-sigma-motto",
+      "mockupNote": "This concept mockup prints the Phi Beta Sigma motto as if it were his personal quote. Phi Beta Sigma credits Taylor with coining it, so your shirt prints it clearly labeled as the Phi Beta Sigma motto."
+    },
+    "henry-arthur-callis": {
+      "mockupNote": "The line on this concept mockup was written by fellow founder Charles Henry Chapman, so it is not offered as a Callis quote. Your shirt prints only the documented Callis quotes shown on this page."
+    },
+    "mary-lou-allison-gardner-little": {
+      "mockupNote": "This concept mockup labels the line “Sorority motto.” Your shirt labels it “Sigma Gamma Rho slogan,” the sorority's own term for it."
+    },
+    "arizona-cleaver-stemons": {
+      "featuredQuoteId": "zeta-phi-beta-ideals",
+      "noQuoteNote": null
+    },
+    "pearl-anna-neal": {
+      "noQuoteNote": null
+    },
+    "myrtle-tyler-faithful": {
+      "noQuoteNote": null
+    },
+    "viola-tyler-goings": {
+      "noQuoteNote": null
+    },
+    "fannie-pettie-watts": {
+      "noQuoteNote": null
+    }
+  }
+}

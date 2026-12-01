@@ -1,0 +1,574 @@
+{
+  "slice": "bh-2",
+  "people": [
+    {
+      "personId": "rosa-parks",
+      "displayName": "Rosa Parks",
+      "born": 1913,
+      "died": 2005,
+      "role": "Civil rights activist, Montgomery bus boycott",
+      "bio": "Rosa Parks was a civil rights activist who served as secretary of the Montgomery, Alabama, branch of the NAACP from 1943 until 1956. Her arrest on December 1, 1955, for refusing a bus driver’s order to give up her seat sparked the 381-day Montgomery bus boycott. She later worked for nearly twenty years in the Detroit office of Representative John Conyers Jr.",
+      "bioSourceUrl": "https://blog.oup.com/2010/12/rosa-parks/",
+      "mockupQuote": {
+        "printedText": "The only tired I was, was tired of giving in.",
+        "status": "verified-exact",
+        "documentedText": "The only tired I was, was tired of giving in.",
+        "notes": "Exact at the Oxford University Press blog, which quotes Rosa Parks: My Story (1992). In the memoir itself the sentence opens with “No,” (“No, the only tired I was, was tired of giving in.”), and the 1992 edition’s jacket quotes the line without it. All printed words match the memoir."
+      },
+      "quotes": [
+        {
+          "id": "rosa-parks-tired-of-giving-in",
+          "text": "The only tired I was, was tired of giving in.",
+          "type": "personal",
+          "sourceUrl": "https://blog.oup.com/2010/12/rosa-parks/",
+          "sourceTitle": "OUPblog (Oxford University Press), “The only tired I was, was tired of giving in.” (December 1, 2010), quoting Rosa Parks: My Story (1992)",
+          "context": "From her memoir Rosa Parks: My Story, written with Jim Haskins (Dial Books, 1992), explaining why she refused to give up her bus seat on December 1, 1955. The memoir passage reads: “I was not old, although some people have an image of me as being old then. I was forty-two. No, the only tired I was, was tired of giving in.” The full text of the 1992 edition is searchable at https://archive.org/details/rosaparksmystory00park_0.",
+          "onApprovedDesign": true,
+          "evidence": "“The only tired I was,” Parks wrote in Rosa Parks: My Story (1992), “was tired of giving in.”",
+          "sourceKind": "publisher"
+        },
+        {
+          "id": "rosa-parks-pushed-as-far",
+          "text": "The time had just come when I had been pushed as far as I could stand to be pushed, I suppose.",
+          "type": "personal",
+          "sourceUrl": "https://www.apr.org/2025-12-04/rosa-parks-and-the-70th-anniversary-of-the-montgomery-bus-boycott",
+          "sourceTitle": "Alabama Public Radio, “Rosa Parks and the 70th anniversary of the Montgomery Bus Boycott” (December 4, 2025)",
+          "context": "From an April 1956 interview with Pacifica radio station KPFA, recorded during the Montgomery bus boycott and held by the Pacifica Radio Archives. Democracy Now’s transcript of the same recording (October 25, 2005) has identical wording, and she continues: “They placed me under arrest. And I wasn’t afraid.”",
+          "onApprovedDesign": false,
+          "evidence": "“The time had just come when I had been pushed as far as I could stand to be pushed, I suppose.”",
+          "sourceKind": "news"
+        }
+      ],
+      "featuredQuoteId": "rosa-parks-tired-of-giving-in",
+      "noQuoteNote": null
+    },
+    {
+      "personId": "bayard-rustin",
+      "displayName": "Bayard Rustin",
+      "born": 1912,
+      "died": 1987,
+      "role": "Civil rights organizer and nonviolence strategist",
+      "bio": "Bayard Rustin was raised by his grandparents in West Chester, Pennsylvania, where his Quaker upbringing shaped his lifelong commitment to nonviolence. He co-founded the Congress of Racial Equality, advised Martin Luther King Jr. during the Montgomery bus boycott, and organized the 1963 March on Washington for Jobs and Freedom.",
+      "bioSourceUrl": "https://kinginstitute.stanford.edu/rustin-bayard",
+      "mockupQuote": {
+        "printedText": "We need, in every community, a group of angelic troublemakers.",
+        "status": "verified-minor-variance",
+        "documentedText": "We need in every community a group of angelic troublemakers who really will disrupt.",
+        "notes": "Rustin’s recorded words from a 1963 speech in New York City. The words match, but the transcript has no commas around “in every community,” and the sentence continues “who really will disrupt.” Cataloged as an excerpt with the transcript’s punctuation. A. Terrance Wiley’s Angelic Troublemakers (Bloomsbury Academic, 2014) quotes the same passage, citing the documentary Brother Outsider."
+      },
+      "quotes": [
+        {
+          "id": "bayard-rustin-angelic-troublemakers",
+          "text": "We need in every community a group of angelic troublemakers.",
+          "type": "excerpt",
+          "sourceUrl": "https://will.illinois.edu/transcript/tags/bayard-rustin-the-gay-black-civil-rights-activist",
+          "sourceTitle": "Illinois Public Media (WILL), Making Contact transcript, “Bayard Rustin: The Gay, Black Civil Rights Activist” (January 16, 2026)",
+          "context": "Archival recording of Rustin speaking in New York City in 1963, aired and transcribed by WILL. The full sentence is “We need in every community a group of angelic troublemakers who really will disrupt.” He continues: “Our power is in our ability to make things unworkable.” The printed line ends before “who really will disrupt.”",
+          "onApprovedDesign": true,
+          "evidence": "Bayard Rustin: We need in every community a group of angelic troublemakers who really will disrupt. Our power is in our ability to make things unworkable.",
+          "sourceKind": "news"
+        },
+        {
+          "id": "bayard-rustin-make-things-unworkable",
+          "text": "Our power is in our ability to make things unworkable.",
+          "type": "personal",
+          "sourceUrl": "https://will.illinois.edu/transcript/tags/bayard-rustin-the-gay-black-civil-rights-activist",
+          "sourceTitle": "Illinois Public Media (WILL), Making Contact transcript, “Bayard Rustin: The Gay, Black Civil Rights Activist” (January 16, 2026)",
+          "context": "Same 1963 New York City speech as the angelic troublemakers line, from the archival recording. He goes on: “The only weapon we have is our bodies, and we need to tuck them in places so things, wheels don’t turn.”",
+          "onApprovedDesign": false,
+          "evidence": "Our power is in our ability to make things unworkable. [applause] Not with any weapons because that is not our weapon.",
+          "sourceKind": "news"
+        },
+        {
+          "id": "bayard-rustin-never-crush-others",
+          "text": "The man who believes in nonviolence is prepared to be harmed, to be crushed. But he will never crush others.",
+          "type": "personal",
+          "sourceUrl": "https://will.illinois.edu/transcript/tags/bayard-rustin-the-gay-black-civil-rights-activist",
+          "sourceTitle": "Illinois Public Media (WILL), Making Contact transcript, “Bayard Rustin: The Gay, Black Civil Rights Activist” (January 16, 2026)",
+          "context": "Rustin’s own recorded voice as heard in the 2003 documentary Brother Outsider: The Life of Bayard Rustin (Nancy Kates and Bennett Singer), aired in this WILL program. It follows: “There are three ways to deal with injustice. One is to accept it slavishly. Or one can resist it with arms. Or one can use nonviolence.” The transcript does not give the recording date.",
+          "onApprovedDesign": false,
+          "evidence": "Bayard Rustin: There are three ways to deal with injustice. One is to accept it slavishly. Or one can resist it with arms. Or one can use nonviolence. The man who believes in nonviolence is prepared to be harmed, to be crushed. But he will never crush others.",
+          "sourceKind": "news"
+        }
+      ],
+      "featuredQuoteId": "bayard-rustin-angelic-troublemakers",
+      "noQuoteNote": null
+    },
+    {
+      "personId": "angela-davis",
+      "displayName": "Angela Davis",
+      "born": 1944,
+      "died": null,
+      "role": "Scholar, author and activist",
+      "bio": "Angela Davis was born in Birmingham, Alabama, and joined the philosophy department at UCLA as a professor in 1969. After guns she owned were used in a 1970 courtroom escape attempt, she spent 16 months in jail before her acquittal in 1972. She continued to teach and write and is widely recognized as a scholar of racial politics.",
+      "bioSourceUrl": "https://encyclopediaofalabama.org/article/h-1427/",
+      "mockupQuote": {
+        "printedText": "Freedom Is a Constant Struggle",
+        "status": "verified-exact",
+        "documentedText": "Freedom Is a Constant Struggle",
+        "notes": "Title of Davis’s 2016 book from Haymarket Books, cataloged as an excerpt (book title). The owner should know the phrase is older than the book: library song indexes found through Internet Archive full-text search list a 1960s civil rights freedom song titled “Freedom Is a Constant Struggle” (credited to Slavit in the Enoch Pratt Free Library song index), and Guy and Candie Carawan used the same title for an Oak Publications collection of freedom-movement songs. The shirt is accurate as Davis’s book title, not as a phrase she coined."
+      },
+      "quotes": [
+        {
+          "id": "angela-davis-freedom-constant-struggle",
+          "text": "Freedom Is a Constant Struggle",
+          "type": "excerpt",
+          "sourceUrl": "https://www.haymarketbooks.org/books/780-freedom-is-a-constant-struggle",
+          "sourceTitle": "Haymarket Books, Freedom Is a Constant Struggle: Ferguson, Palestine, and the Foundations of a Movement by Angela Y. Davis (2016)",
+          "context": "Title of Davis’s 2016 collection of essays, interviews and speeches, edited by Frank Barat with a preface by Cornel West (paperback published February 9, 2016). The full title is Freedom Is a Constant Struggle: Ferguson, Palestine, and the Foundations of a Movement. The publisher’s description ends by saying she “reminds us that ‘Freedom is a constant struggle.’”",
+          "onApprovedDesign": true,
+          "evidence": "Freedom Is a Constant Struggle Ferguson, Palestine, and the Foundations of a Movement by Angela Y. Davis Edited by Frank Barat Preface by Cornel West",
+          "sourceKind": "publisher"
+        },
+        {
+          "id": "angela-davis-walls-turned-sideways",
+          "text": "Walls turned sideways are bridges.",
+          "type": "personal",
+          "sourceUrl": "https://archive.org/details/angeladavisanaut0000davi_c3e7",
+          "sourceTitle": "Angela Davis: An Autobiography (Random House, 1974), epigraph to Part Six, “Bridges”",
+          "context": "The line stands alone, with no other attribution, as the epigraph opening Part Six, “Bridges,” of her 1974 autobiography. The New Beacon Book of Quotations by Women (1996) also credits it to Angela Davis, An Autobiography. Wording confirmed by Internet Archive full-text search of the 1974 Random House edition (a lending copy) and the 2008 International Publishers edition.",
+          "onApprovedDesign": false,
+          "evidence": "could not be satisfied either. Walls turned sideways are bridges PART Six Bridges E arly one Saturday",
+          "sourceKind": "primary"
+        },
+        {
+          "id": "angela-davis-radical-grasping-root",
+          "text": "Radical simply means “grasping things at the root.”",
+          "type": "excerpt",
+          "sourceUrl": "https://archive.org/details/womenculturepoli00davi_0",
+          "sourceTitle": "Angela Y. Davis, Women, Culture & Politics (Random House, 1989)",
+          "context": "From an address reprinted in Women, Culture & Politics (1989) and in Historic Speeches of African Americans (1993). The full sentence begins “After all,” and Davis sets the definition “grasping things at the root” in quotation marks in her text. Wording confirmed by Internet Archive full-text search of the 1989 Random House edition (a lending copy).",
+          "onApprovedDesign": false,
+          "evidence": "oppression. After all, radical simply means \"grasping things at the root.\" Our agenda for women's",
+          "sourceKind": "primary"
+        }
+      ],
+      "featuredQuoteId": "angela-davis-freedom-constant-struggle",
+      "noQuoteNote": null
+    },
+    {
+      "personId": "w-e-b-du-bois",
+      "displayName": "W. E. B. Du Bois",
+      "born": 1868,
+      "died": 1963,
+      "role": "Scholar, writer and civil rights activist",
+      "bio": "W. E. B. Du Bois was born in Great Barrington, Massachusetts, and became the first Black man to earn a PhD at Harvard. He published The Souls of Black Folk in 1903, helped found the Niagara Movement and the NAACP, and edited The Crisis magazine. He later emigrated to Ghana, where he died in 1963.",
+      "bioSourceUrl": "https://library.umass.edu/about-w-e-b-du-bois",
+      "mockupQuote": {
+        "printedText": "The problem of the twentieth century is the problem of the color line.",
+        "status": "verified-minor-variance",
+        "documentedText": "The problem of the twentieth century is the problem of the color-line,",
+        "notes": "The 1903 text hyphenates “color-line”; the mockup prints “color line.” The sentence continues after a dash (“the relation of the darker to the lighter races of men...”), so it is cataloged as an excerpt with the source spelling. The book’s Forethought has the same clause: “for the problem of the Twentieth Century is the problem of the color-line.”"
+      },
+      "quotes": [
+        {
+          "id": "w-e-b-du-bois-problem-of-the-color-line",
+          "text": "The problem of the twentieth century is the problem of the color-line.",
+          "type": "excerpt",
+          "sourceUrl": "https://docsouth.unc.edu/church/duboissouls/dubois.html",
+          "sourceTitle": "The Souls of Black Folk (A. C. McClurg & Co., 1903), chapter II, “Of the Dawn of Freedom,” via Documenting the American South, University of North Carolina at Chapel Hill",
+          "context": "Opening sentence of chapter II, “Of the Dawn of Freedom.” It continues: “the relation of the darker to the lighter races of men in Asia and Africa, in America and the islands of the sea.” The Forethought to the book contains the same clause: “for the problem of the Twentieth Century is the problem of the color-line.”",
+          "onApprovedDesign": true,
+          "evidence": "THE problem of the twentieth century is the problem of the color-line,",
+          "sourceKind": "primary"
+        },
+        {
+          "id": "w-e-b-du-bois-sit-with-shakespeare",
+          "text": "I sit with Shakespeare and he winces not.",
+          "type": "personal",
+          "sourceUrl": "https://docsouth.unc.edu/church/duboissouls/dubois.html",
+          "sourceTitle": "The Souls of Black Folk (A. C. McClurg & Co., 1903), chapter VI, “Of the Training of Black Men,” via Documenting the American South, University of North Carolina at Chapel Hill",
+          "context": "From chapter VI, “Of the Training of Black Men,” on the freedom of the mind. The passage continues: “Across the color line I move arm in arm with Balzac and Dumas, where smiling men and welcoming women glide in gilded halls.”",
+          "onApprovedDesign": false,
+          "evidence": "I sit with Shakespeare and he winces not. Across the color line I move arm in arm with Balzac and Dumas, where smiling men and welcoming women glide in gilded halls.",
+          "sourceKind": "primary"
+        },
+        {
+          "id": "w-e-b-du-bois-cost-of-liberty",
+          "text": "The cost of liberty is less than the price of repression.",
+          "type": "excerpt",
+          "sourceUrl": "https://archive.org/details/johnbrown00dubo",
+          "sourceTitle": "W. E. B. Du Bois, John Brown (George W. Jacobs & Company, 1909), Library of Congress copy digitized by the Internet Archive",
+          "context": "Du Bois asks whether John Brown left a legacy to the twentieth century and answers: “He has and it is this great word: the cost of liberty is less than the price of repression.” The phrase recurs later in the book: “This, then, is the truth: the cost of liberty is less than the price of repression, even though that cost be blood.”",
+          "onApprovedDesign": false,
+          "evidence": "He has and it is this great word : the cost of liberty is less than the price of repression. The price of repressing the world's darker races",
+          "sourceKind": "primary"
+        }
+      ],
+      "featuredQuoteId": "w-e-b-du-bois-problem-of-the-color-line",
+      "noQuoteNote": null
+    },
+    {
+      "personId": "nina-simone",
+      "displayName": "Nina Simone",
+      "born": 1933,
+      "died": 2003,
+      "role": "Singer, pianist and songwriter",
+      "bio": "Nina Simone was born Eunice Kathleen Waymon in Tryon, North Carolina, and studied classical piano before building a career as a singer, pianist and songwriter. In the 1960s she wrote and recorded civil rights songs, including her original “Mississippi Goddam,” which was banned throughout the South. She died at her home in France in 2003.",
+      "bioSourceUrl": "https://www.ninasimone.com/biography/",
+      "mockupQuote": {
+        "printedText": "An artist’s duty, as far as I’m concerned, is to reflect the times.",
+        "status": "verified-exact",
+        "documentedText": "An artist’s duty, as far as I’m concerned, is to reflect the times.",
+        "notes": "Exact at the National Endowment for the Arts. Biography.com places the remark in a 1969 appearance on the public television newsmagazine Black Journal, and Bartlett’s Familiar Black Quotations credits it to a video interview."
+      },
+      "quotes": [
+        {
+          "id": "nina-simone-artists-duty",
+          "text": "An artist’s duty, as far as I’m concerned, is to reflect the times.",
+          "type": "personal",
+          "sourceUrl": "https://www.arts.gov/stories/blog/2019/tuesdaymotivation-nina-simone",
+          "sourceTitle": "National Endowment for the Arts blog, “#TuesdayMotivation: Nina Simone” (June 11, 2019)",
+          "context": "From a television interview. Biography.com reports she said it in 1969 on the newsmagazine Black Journal and continued: “That to me is my duty. And at this crucial time in our lives when everything is so desperate, when every day is a matter of survival, I don’t think you can help but be involved.”",
+          "onApprovedDesign": true,
+          "evidence": "\"An artist's duty, as far as I'm concerned, is to reflect the times.\"",
+          "sourceKind": "government"
+        },
+        {
+          "id": "nina-simone-freedom-no-fear",
+          "text": "I’ll tell you what freedom is to me: no fear.",
+          "type": "personal",
+          "sourceUrl": "https://www.ninasimone.com/biography/",
+          "sourceTitle": "Official Nina Simone website (her estate), Biography",
+          "context": "From a 1969 documentary interview filmed at her home in New York, answering the question “What does freedom mean to you?” (NPR, June 26, 2012). NPR’s transcription of the clip continues: “If I could have that half my life, no fear.”",
+          "onApprovedDesign": false,
+          "evidence": "I'll tell you what freedom is to me: no fear.",
+          "sourceKind": "foundation"
+        }
+      ],
+      "featuredQuoteId": "nina-simone-artists-duty",
+      "noQuoteNote": null
+    },
+    {
+      "personId": "sojourner-truth",
+      "displayName": "Sojourner Truth",
+      "born": 1797,
+      "died": 1883,
+      "role": "Abolitionist and women’s rights advocate",
+      "bio": "Sojourner Truth was born into slavery as Isabella Baumfree and left slavery in 1827. She became an itinerant preacher, took the name Sojourner Truth in 1843, and joined the antislavery and woman’s rights movements, speaking at the 1851 Women’s Rights Convention in Akron, Ohio. She died in Battle Creek, Michigan, in 1883.",
+      "bioSourceUrl": "https://www.nps.gov/wori/learn/historyculture/sojourner-truth.htm",
+      "mockupQuote": {
+        "printedText": "I am a woman’s rights.",
+        "status": "verified-exact",
+        "documentedText": "I am a woman’s rights.",
+        "notes": "Exact in Marius Robinson’s report of the 1851 Akron speech (Anti-Slavery Bugle, June 21, 1851), as reproduced by the National Park Service. Not taken from Frances Gage’s 1863 version, which is the source of “Ain’t I a Woman.”"
+      },
+      "quotes": [
+        {
+          "id": "sojourner-truth-womans-rights",
+          "text": "I am a woman’s rights.",
+          "type": "personal",
+          "sourceUrl": "https://www.nps.gov/articles/000/aint-i-a-woman-lesson-plan.htm",
+          "sourceTitle": "National Park Service lesson plan reproducing Marius Robinson’s report in the Anti-Slavery Bugle, June 21, 1851",
+          "context": "Speech at the Woman’s Rights Convention in Akron, Ohio, May 29, 1851, as reported by Marius Robinson, a secretary of the convention and editor of the Anti-Slavery Bugle (New-Lisbon, Ohio). The Library of Congress notes that “Ain’t I a Woman” does not appear in Robinson’s report and that “the closest line from Robinson would be ‘I am a woman’s rights.’”",
+          "onApprovedDesign": true,
+          "evidence": "In the June 21, 1851 issue of the newspaper, he printed this version of Sojourner Truth's speech: May I say a few words? I want to say a few words about this matter. I am a woman's rights. I have as much muscle as any man, and can do as much work as any man.",
+          "sourceKind": "government"
+        },
+        {
+          "id": "sojourner-truth-as-much-muscle",
+          "text": "I have as much muscle as any man, and can do as much work as any man.",
+          "type": "personal",
+          "sourceUrl": "https://www.nps.gov/articles/000/aint-i-a-woman-lesson-plan.htm",
+          "sourceTitle": "National Park Service lesson plan reproducing Marius Robinson’s report in the Anti-Slavery Bugle, June 21, 1851",
+          "context": "Same 1851 Akron speech, immediately after “I am a woman’s rights.” She continues: “I have plowed and reaped and husked and chopped and mowed, and can any man do more than that?”",
+          "onApprovedDesign": false,
+          "evidence": "I am a woman's rights. I have as much muscle as any man, and can do as much work as any man. I have plowed and reaped and husked and chopped and mowed, and can any man do more than that?",
+          "sourceKind": "government"
+        },
+        {
+          "id": "sojourner-truth-cant-read-can-hear",
+          "text": "I can’t read, but I can hear.",
+          "type": "personal",
+          "sourceUrl": "https://www.nps.gov/articles/000/aint-i-a-woman-lesson-plan.htm",
+          "sourceTitle": "National Park Service lesson plan reproducing Marius Robinson’s report in the Anti-Slavery Bugle, June 21, 1851",
+          "context": "Same 1851 Akron speech, as reported by Marius Robinson. She continues: “I have heard the Bible and have learned that Eve caused man to sin. Well, if woman upset the world, do give her a chance to set it right side up again.”",
+          "onApprovedDesign": false,
+          "evidence": "I can't read, but I can hear. I have heard the Bible and have learned that Eve caused man to sin.",
+          "sourceKind": "government"
+        }
+      ],
+      "featuredQuoteId": "sojourner-truth-womans-rights",
+      "noQuoteNote": null
+    },
+    {
+      "personId": "mamie-till-mobley",
+      "displayName": "Mamie Till-Mobley",
+      "born": 1921,
+      "died": 2003,
+      "role": "Mother of Emmett Till, activist and educator",
+      "bio": "Mamie Till-Mobley was born in Webb, Mississippi, and raised in Argo-Summit, Illinois. After her son, Emmett Till, was lynched in Mississippi in 1955, she insisted on an open-casket funeral in Chicago and testified at the murder trial. She spent decades speaking out for justice and taught elementary school in Chicago for more than 20 years.",
+      "bioSourceUrl": "https://www.nps.gov/people/mamie-till-mobley.htm",
+      "mockupQuote": {
+        "printedText": "Let the people see what I’ve seen.",
+        "status": "verified-exact",
+        "documentedText": "Let the people see what I’ve seen.",
+        "notes": "Starter record confirmed: exact at the owner’s National Park Service source, which credits PBS American Experience. In that PBS interview the full sentence is “No, Mr. Rayner, let the people see what I’ve seen.” The owner’s quote ID is kept."
+      },
+      "quotes": [
+        {
+          "id": "mamie-till-mobley-let-the-people-see",
+          "text": "Let the people see what I’ve seen.",
+          "type": "personal",
+          "sourceUrl": "https://home.nps.gov/till/learn/historyculture/index.htm",
+          "sourceTitle": "National Park Service, Emmett Till and Mamie Till-Mobley National Monument, History & Culture",
+          "context": "Her answer when asked whether her son’s body should be touched up before the September 1955 viewing and funeral in Chicago, as she recounted in PBS American Experience, The Murder of Emmett Till: “Mr. Rayner asked me, he said ‘Do you want me to touch the body up?’ I said, ‘No, Mr. Rayner, let the people see what I’ve seen.’ I was just willing to bear it all.” She insisted on an open-casket funeral.",
+          "onApprovedDesign": true,
+          "evidence": "All Eyes on Chicago “Let the people see what I’ve seen.”",
+          "sourceKind": "government"
+        },
+        {
+          "id": "mamie-till-mobley-business-of-us-all",
+          "text": "The murder of my son has shown me that what happens to any of us, anywhere in the world, had better be the business of us all.",
+          "type": "personal",
+          "sourceUrl": "https://www.nps.gov/people/mamie-till-mobley.htm",
+          "sourceTitle": "National Park Service, Mamie Till-Mobley",
+          "context": "Said at an NAACP rally in Cleveland, Ohio, on September 18, 1955, weeks after her son’s murder, according to the National Park Service. At 126 characters it is longer than the 110-character guideline.",
+          "onApprovedDesign": false,
+          "evidence": "“The murder of my son has shown me that what happens to any of us, anywhere in the world, had better be the business of us all.” ... Mamie Till-Mobley, mother of Emmett Till, at a NAACP rally in Cleveland, Ohio, September 18, 1955",
+          "sourceKind": "government"
+        },
+        {
+          "id": "mamie-till-mobley-men-stood-up",
+          "text": "When people saw what had happened to my son, men stood up who had never stood up before.",
+          "type": "personal",
+          "sourceUrl": "https://www.pbs.org/wgbh/americanexperience/films/till/",
+          "sourceTitle": "PBS American Experience, The Murder of Emmett Till, film transcript",
+          "context": "From her interview in the PBS American Experience documentary. She continues: “People became vocal who had never vocalized before. Emmett’s death was the opening of the Civil Rights movement.”",
+          "onApprovedDesign": false,
+          "evidence": "Mamie Till: When people saw what had happened to my son, men stood up who had never stood up before. People became vocal who had never vocalized before.",
+          "sourceKind": "news"
+        }
+      ],
+      "featuredQuoteId": "mamie-till-mobley-let-the-people-see",
+      "noQuoteNote": null
+    },
+    {
+      "personId": "muhammad-ali",
+      "displayName": "Muhammad Ali",
+      "born": 1942,
+      "died": 2016,
+      "role": "Heavyweight boxing champion and activist",
+      "bio": "Muhammad Ali was born Cassius Marcellus Clay Jr. in Louisville, Kentucky, and won a gold medal at the 1960 Rome Olympics before becoming world heavyweight champion. His conscientious objection to the Vietnam War cost him his title and three years of his boxing career, and he went on to reclaim the heavyweight title two more times.",
+      "bioSourceUrl": "https://alicenter.org/meet-ali/",
+      "mockupQuote": {
+        "printedText": "I ain’t got no quarrel with them Viet Cong.",
+        "status": "documented-different-wording",
+        "documentedText": "I got no quarrel with them Vietcong.",
+        "notes": "No acceptable source records the exact mockup wording from February 17, 1966, when Ali learned of his 1-A draft reclassification. Robert Lipsyte of The New York Times, who was at Ali’s house that day, gives it as “I got no quarrel with them Vietcong” (his book Assignment: Sports, and his May 1967 New York Times Magazine profile as quoted by Slate in June 2016). Slate reports the Associated Press version as “I don’t have no personal quarrel with those Vietcongs,” and 1966 newspapers also printed “I’ve got nothing against them Viet Congs” and “I ain’t got no quarrel with them Viet Congs.” The catalog uses Lipsyte’s eyewitness wording. Owner decision needed before printing this design."
+      },
+      "quotes": [
+        {
+          "id": "muhammad-ali-no-quarrel-vietcong",
+          "text": "I got no quarrel with them Vietcong.",
+          "type": "personal",
+          "sourceUrl": "https://archive.org/details/assignmentsports0000lips",
+          "sourceTitle": "Robert Lipsyte, Assignment: Sports (Harper & Row; first published 1970, this edition 1984)",
+          "context": "Eyewitness account by New York Times reporter Robert Lipsyte of Ali’s answer to reporters in Miami on February 17, 1966, after his draft reclassification, when asked about the Vietcong. Lipsyte used the same wording in his May 1967 New York Times Magazine profile, as quoted by Slate (June 2016). Other 1966 reports worded the remark differently. Wording confirmed by Internet Archive full-text search of the 1970 and 1984 editions (lending copies).",
+          "onApprovedDesign": true,
+          "evidence": "Vietcong?” Ali shrugged again. “I got no quarrel with them Viet¬ cong.”",
+          "sourceKind": "primary"
+        },
+        {
+          "id": "muhammad-ali-dont-have-to-be",
+          "text": "I don’t have to be what you want me to be.",
+          "type": "excerpt",
+          "sourceUrl": "https://alicenter.org/meet-ali/in-his-own-words",
+          "sourceTitle": "Muhammad Ali Center, In His Own Words",
+          "context": "The Ali Center gives the full statement as “I know where I’m going and I know the truth, and I don’t have to be what you want me to be. I’m free to be what I want.” CBS News reports he said it after his 1964 fight with Sonny Liston, with “who” in place of “what” in both sentences. The printed portion uses wording common to both versions.",
+          "onApprovedDesign": false,
+          "evidence": "\"I know where I'm going and I know the truth, and I don't have to be what you want me to be. I'm free to be what I want.\"",
+          "sourceKind": "foundation"
+        }
+      ],
+      "featuredQuoteId": "muhammad-ali-no-quarrel-vietcong",
+      "noQuoteNote": null
+    },
+    {
+      "personId": "thurgood-marshall",
+      "displayName": "Thurgood Marshall",
+      "born": 1908,
+      "died": 1993,
+      "role": "Civil rights lawyer and Supreme Court justice",
+      "bio": "Thurgood Marshall was born in Baltimore and founded the NAACP Legal Defense Fund in 1940, serving as its first Director-Counsel. He argued Brown v. Board of Education before the Supreme Court, and in 1967 he became the first Black justice of the U.S. Supreme Court, serving until 1991.",
+      "bioSourceUrl": "https://www.naacpldf.org/about-us/history/thurgood-marshall/",
+      "mockupQuote": {
+        "printedText": "Where you see wrong or inequality or injustice, speak out.",
+        "status": "verified-minor-variance",
+        "documentedText": "where you see wrong or inequality or injustice speak out, because this is your country.",
+        "notes": "From his commencement address at the University of Virginia, May 21, 1978, as printed in his collected speeches. The printed speech has no comma after “injustice,” and the line sits in the middle of a longer sentence (“Do not wait for others to move out” and “move out yourself” come before it; “because this is your country” follows). Cataloged as an excerpt with the source punctuation; the full sentence is in context."
+      },
+      "quotes": [
+        {
+          "id": "thurgood-marshall-speak-out",
+          "text": "Where you see wrong or inequality or injustice speak out.",
+          "type": "excerpt",
+          "sourceUrl": "https://archive.org/details/supremejusticesp0000mars",
+          "sourceTitle": "Supreme Justice: Speeches and Writings: Thurgood Marshall (University of Pennsylvania Press, 2003): commencement address, University of Virginia, May 21, 1978",
+          "context": "Closing of his commencement address at the University of Virginia, May 21, 1978. The full sentence reads “Do not wait for others to move out,” then, set off by dashes, “move out yourself,” then “where you see wrong or inequality or injustice speak out, because this is your country.” The next sentence begins “This is your democracy,” followed by “make it,” “protect it,” “pass it on.” The same text appears in Thurgood Marshall: His Speeches, Writings, Arguments, Opinions, and Reminiscences (Lawrence Hill Books, 2001) and “I am honored to be here today”: Commencement Speeches by Notable Personalities (Oceana, 1985). Wording confirmed by Internet Archive full-text search (lending copies).",
+          "onApprovedDesign": true,
+          "evidence": "where you see wrong or inequality or injustice speak out, because this is your",
+          "sourceKind": "primary"
+        },
+        {
+          "id": "thurgood-marshall-humanity-highest-tribute",
+          "text": "In recognizing the humanity of our fellow beings, we pay ourselves the highest tribute.",
+          "type": "personal",
+          "sourceUrl": "https://www.law.cornell.edu/supremecourt/text/408/238",
+          "sourceTitle": "Furman v. Georgia, 408 U.S. 238 (1972), Marshall, J., concurring (Legal Information Institute, Cornell Law School)",
+          "context": "From the conclusion of Marshall’s concurring opinion in Furman v. Georgia (1972), which opens that passage: “In striking down capital punishment, this Court does not malign our system of government. On the contrary, it pays homage to it.”",
+          "onApprovedDesign": false,
+          "evidence": "Only in a free society could right triumph in difficult times, and could civilization record its magnificent advancement. In recognizing the humanity of our fellow beings, we pay ourselves the highest tribute.",
+          "sourceKind": "primary"
+        }
+      ],
+      "featuredQuoteId": "thurgood-marshall-speak-out",
+      "noQuoteNote": null
+    },
+    {
+      "personId": "nikki-giovanni",
+      "displayName": "Nikki Giovanni",
+      "born": 1943,
+      "died": 2024,
+      "role": "Poet, writer and educator",
+      "bio": "Nikki Giovanni was a poet, essayist and educator associated with the Black Arts Movement of the late 1960s, whose first poetry collection, Black Feeling, Black Talk, appeared in 1968. She published more than 30 books, including children’s books, and taught at Virginia Tech as a Distinguished Professor from 1987 until her retirement in 2022.",
+      "bioSourceUrl": "https://legacyprojectchicago.org/person/nikki-giovanni",
+      "mockupQuote": {
+        "printedText": "If now isn’t a good time for the truth I don’t see when we’ll get to it.",
+        "status": "verified-exact",
+        "documentedText": "If now isn’t a good time for the truth I don’t see when we’ll get to it.",
+        "notes": "Starter record confirmed: exact at the owner’s source (Legacy Project Chicago), and traced to the original publication, Giovanni’s 1971 book Gemini, where the sentence appears verbatim (no comma after “truth”). The catalog cites the original book; the owner’s quote ID is kept."
+      },
+      "quotes": [
+        {
+          "id": "nikki-giovanni-good-time-for-the-truth",
+          "text": "If now isn’t a good time for the truth I don’t see when we’ll get to it.",
+          "type": "personal",
+          "sourceUrl": "https://archive.org/details/geminiextendedau0000giov_m2z1",
+          "sourceTitle": "Nikki Giovanni, Gemini: An Extended Autobiographical Statement on My First Twenty-Five Years of Being a Black Poet (Bobbs-Merrill, 1971; Viking Compass edition, 1973)",
+          "context": "From her 1971 book Gemini: “And we cannot afford that. I don’t think we can. I think we can do better. If now isn’t a good time for the truth I don’t see when we’ll get to it. Because I don’t want my son...” Also reprinted in The Prosaic Soul of Nikki Giovanni (2003). Legacy Project Chicago, the source supplied with the starter record, quotes the same wording. Confirmed by Internet Archive full-text search of the 1971 Bobbs-Merrill and 1973 Viking editions (lending copies).",
+          "onApprovedDesign": true,
+          "evidence": "think we can do better. If now isn’t a good time for the truth I don’t see when we'll get to it. Because",
+          "sourceKind": "primary"
+        },
+        {
+          "id": "nikki-giovanni-black-love-black-wealth",
+          "text": "Black love is Black wealth",
+          "type": "excerpt",
+          "sourceUrl": "https://www.poetryfoundation.org/poems/48219/nikki-rosa",
+          "sourceTitle": "Poetry Foundation, “Nikki-Rosa” by Nikki Giovanni, from Black Feeling, Black Talk, Black Judgement (1968, 1970)",
+          "context": "Line from her poem “Nikki-Rosa,” near its end: “and I really hope no white person ever has cause / to write about me / because they never understand / Black love is Black wealth and they’ll / probably talk about my hard childhood / and never understand that / all the while I was quite happy.”",
+          "onApprovedDesign": false,
+          "evidence": "because they never understand Black love is Black wealth and they’ll probably talk about my hard childhood",
+          "sourceKind": "publisher"
+        }
+      ],
+      "featuredQuoteId": "nikki-giovanni-good-time-for-the-truth",
+      "noQuoteNote": null
+    },
+    {
+      "personId": "lorraine-hansberry",
+      "displayName": "Lorraine Hansberry",
+      "born": 1930,
+      "died": 1965,
+      "role": "Playwright and activist",
+      "bio": "Lorraine Hansberry was born on the South Side of Chicago, where her parents’ challenge to restrictive housing covenants led to the Supreme Court case Hansberry v. Lee (1940). Her play A Raisin in the Sun (1959) made her the first African American woman to have a show produced on Broadway and won the New York Drama Critics’ Circle award for best play. She died of cancer in 1965 at age 34.",
+      "bioSourceUrl": "https://www.womenshistory.org/education-resources/biographies/lorraine-hansberry",
+      "mockupQuote": {
+        "printedText": "The thing that makes you exceptional, if you are at all, is inevitably that which must also make you lonely.",
+        "status": "verified-exact",
+        "documentedText": "The thing that makes you exceptional, if you are at all, is inevitably that which must also make you lonely.",
+        "notes": "Exact at the Lorraine Hansberry Literary Trust, which dates it to her journal, May 1, 1962. It was published in To Be Young, Gifted and Black (1969)."
+      },
+      "quotes": [
+        {
+          "id": "lorraine-hansberry-exceptional-lonely",
+          "text": "The thing that makes you exceptional, if you are at all, is inevitably that which must also make you lonely.",
+          "type": "personal",
+          "sourceUrl": "https://www.lhlt.org/things-make-one-exceptional",
+          "sourceTitle": "Lorraine Hansberry Literary Trust, “The Things That Make One Exceptional”",
+          "context": "From her journal, May 1, 1962, according to the Lorraine Hansberry Literary Trust. Published in To Be Young, Gifted and Black: Lorraine Hansberry in Her Own Words, adapted by Robert Nemiroff (Prentice-Hall, 1969).",
+          "onApprovedDesign": true,
+          "evidence": "The thing that makes you exceptional, if you are at all, is inevitably that which must also make you lonely. Lorraine Hansberry wrote this in her journal on May 1, 1962.",
+          "sourceKind": "foundation"
+        },
+        {
+          "id": "lorraine-hansberry-i-am-a-writer",
+          "text": "I am a writer. I am going to write.",
+          "type": "personal",
+          "sourceUrl": "https://www.lhlt.org/node/686",
+          "sourceTitle": "Lorraine Hansberry Literary Trust, In Her Own Words",
+          "context": "From a letter to Robert Nemiroff, December 26, 1952, published in To Be Young, Gifted and Black: Lorraine Hansberry in Her Own Words (Prentice-Hall, 1969), p. 87, according to the Trust.",
+          "onApprovedDesign": false,
+          "evidence": "I am a writer. I am going to write. Attribution: Lorraine Hansberry writing to Robert Nemiroff, December 26, 1952. In To Be Young Gifted and Black: Lorraine Hansberry in Her Own Words.",
+          "sourceKind": "foundation"
+        },
+        {
+          "id": "lorraine-hansberry-art-is-social",
+          "text": "All art is ultimately social",
+          "type": "excerpt",
+          "sourceUrl": "https://www.lhlt.org/node/803",
+          "sourceTitle": "Lorraine Hansberry Literary Trust, In Her Own Words: “The Negro Writer and His Roots: Toward a New Romanticism” (1959)",
+          "context": "From her talk “The Negro Writer and His Roots: Toward a New Romanticism,” presented to the American Society of African Culture on March 1, 1959, and published in The Black Scholar (March/April 1981). The sentence continues: “that which agitates and that which prepares the mind for slumber.”",
+          "onApprovedDesign": false,
+          "evidence": "…All art is ultimately social; that which agitates and that which prepares the mind for slumber. The writer is deceived who thinks that he has some other choice.",
+          "sourceKind": "foundation"
+        }
+      ],
+      "featuredQuoteId": "lorraine-hansberry-exceptional-lonely",
+      "noQuoteNote": null
+    },
+    {
+      "personId": "barbara-jordan",
+      "displayName": "Barbara Jordan",
+      "born": 1936,
+      "died": 1996,
+      "role": "U.S. Representative from Texas, 1973 to 1979",
+      "bio": "Barbara Jordan, a lawyer from Houston, became the first Black woman elected to the Texas state legislature in 1966 and represented Texas in the U.S. House from 1973 to 1979. Her opening remarks as the House Judiciary Committee considered articles of impeachment against President Nixon in 1974 drew a large national television audience. In 1976 she became the first woman and the first African American keynote speaker at a Democratic National Convention.",
+      "bioSourceUrl": "https://history.house.gov/People/Listing/J/JORDAN,-Barbara-Charline-(J000266)/",
+      "mockupQuote": {
+        "printedText": "My faith in the Constitution is whole; it is complete; it is total.",
+        "status": "verified-exact",
+        "documentedText": "My faith in the Constitution is whole; it is complete; it is total.",
+        "notes": "Exact, semicolons included, at the Miller Center (University of Virginia). The House History office prints the same words with commas. Sources disagree on the date: the Miller Center says July 24, 1974, and the UMass Amherst Gifts of Speech archive says July 25, 1974."
+      },
+      "quotes": [
+        {
+          "id": "barbara-jordan-faith-in-the-constitution",
+          "text": "My faith in the Constitution is whole; it is complete; it is total.",
+          "type": "personal",
+          "sourceUrl": "https://millercenter.org/the-presidency/impeachment/my-faith-constitution-whole-it-complete-it-total",
+          "sourceTitle": "Miller Center, University of Virginia, “My faith in the Constitution is whole; it is complete; it is total.” (Barbara Jordan’s statement to the House Judiciary Committee, July 1974)",
+          "context": "Statement to the House Judiciary Committee as it considered articles of impeachment against President Richard Nixon, July 1974 (the Miller Center gives July 24; other sources give July 25). She continued: “And I am not going to sit here and be an idle spectator to the diminution, the subversion, the destruction, of the Constitution.”",
+          "onApprovedDesign": true,
+          "evidence": "Today I am an inquisitor. An hyperbole would not be fictional and would not overstate the solemnness that I feel right now. My faith in the Constitution is whole; it is complete; it is total.",
+          "sourceKind": "university"
+        },
+        {
+          "id": "barbara-jordan-national-community",
+          "text": "We are a people in search of a national community",
+          "type": "excerpt",
+          "sourceUrl": "https://history.house.gov/People/Listing/J/JORDAN,-Barbara-Charline-(J000266)/",
+          "sourceTitle": "U.S. House of Representatives, History, Art & Archives, “JORDAN, Barbara Charline”",
+          "context": "From her keynote address to the 1976 Democratic National Convention, where she was the first woman and the first African American keynote speaker. The sentence continues: “attempting to fulfill our national purpose, to create and sustain a society in which all of us are equal.”",
+          "onApprovedDesign": false,
+          "evidence": "“We are a people in search of a national community,” she told the delegates, “attempting to fulfill our national purpose, to create and sustain a society in which all of us are equal.",
+          "sourceKind": "government"
+        },
+        {
+          "id": "barbara-jordan-one-of-435",
+          "text": "I’ll only be one of 435. But the 434 will know I’m there.",
+          "type": "personal",
+          "sourceUrl": "https://history.house.gov/People/Listing/J/JORDAN,-Barbara-Charline-(J000266)/",
+          "sourceTitle": "U.S. House of Representatives, History, Art & Archives, “JORDAN, Barbara Charline”",
+          "context": "Told supporters at a rally during her 1972 campaign for Congress, according to the House History office. It follows: “I’m not going to Washington and turn things upside down in a day.”",
+          "onApprovedDesign": false,
+          "evidence": "“I’m not going to Washington and turn things upside down in a day,” she told supporters at a rally. “I’ll only be one of 435. But the 434 will know I’m there.”",
+          "sourceKind": "government"
+        }
+      ],
+      "featuredQuoteId": "barbara-jordan-faith-in-the-constitution",
+      "noQuoteNote": null
+    }
+  ]
+}

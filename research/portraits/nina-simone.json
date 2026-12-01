@@ -1,0 +1,14 @@
+{
+  "personId": "nina-simone",
+  "status": "accepted",
+  "file": "assets-src/portraits/original/nina-simone.jpg",
+  "sourcePage": "https://commons.wikimedia.org/wiki/File:Nina_Simone_1965_-_restoration1.jpg",
+  "originalSource": "Nationaal Archief (National Archives of the Netherlands), Anefo photo collection, catalog reference 2.24.01.03, inventory file 918-5601 (https://www.nationaalarchief.nl/onderzoeken/fotocollectie/aad229e2-d0b4-102d-bcf8-003048976d84)",
+  "author": "Ron Kroon (Anefo); restoration by Bammesk",
+  "date": "1965-12-14",
+  "license": "CC0",
+  "licenseEvidence": "Commons extmetadata LicenseShortName = CC0; file page tag cc-zero. The Nationaal Archief record lists the copyright holder as Nationaal Archief, CC0.",
+  "credit": "Nationaal Archief (National Archives of the Netherlands), Anefo collection",
+  "notes": "Portrait made when she was to appear on television at Christmas (archive caption). Head and shoulders, looking up toward screen right, drop earrings: close to the approved mockup pose. Busy background (brick wall and a poster) that the subject lift has to remove. The Commons lead image is CC BY 4.0. File on disk: the Commons original, 1932x2420, SHA-1 verified against Commons. Fetched from the Internet Archive copy of the Commons file (snapshot 20260712135359) because Wikimedia rate-limited original downloads during sourcing.",
+  "rejectReason": null
+}

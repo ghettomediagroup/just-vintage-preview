@@ -1,0 +1,14 @@
+{
+  "personId": "booker-t-washington",
+  "status": "accepted",
+  "file": "assets-src/portraits/original/booker-t-washington.jpg",
+  "sourcePage": "https://www.loc.gov/item/2016857180/",
+  "originalSource": "Library of Congress, Prints and Photographs Division, Harris & Ewing Collection, LC-DIG-hec-16114 (https://www.loc.gov/item/2016857180/)",
+  "author": "Harris & Ewing",
+  "date": "between 1905 and 1915",
+  "license": "Public domain",
+  "licenseEvidence": "LOC rights advisory on record 2016857180: No known restrictions on publication (Harris & Ewing Photographs, gift of Harris & Ewing, Inc., 1955). The Commons retouched crop of this photograph (File:Booker_T_Washington_retouched_flattened-crop.jpg) carries LicenseShortName = Public domain, Copyrighted = False.",
+  "credit": "Library of Congress, Prints and Photographs Division",
+  "notes": "Seated three-quarter length in a studio chair, frontal gaze, bow tie and dark coat, painted backdrop. Apple Vision lifts him with the chair (face box about 670 px); the chair, his hands and the folded paper on his knee fall below the head and shoulders frame. Date: LOC gives the studio active span (1905 to 1945); Washington died in 1915. File on disk: the full LOC master TIFF of the glass negative (https://tile.loc.gov/storage-services/master/pnp/hec/16100/16114u.tif, 4074x5068, 8-bit grayscale, SHA-1 0b60a38503baf317bcea85c56116fc9f8cd236e7), saved as a grayscale JPEG at quality 95 and full size with no other change. Portrait QA replaced the earlier file, the Commons retouched crop (1920 px rendition), because that crop ends just below the bow tie, so at the collection face size the print had almost no shoulders.",
+  "rejectReason": null
+}

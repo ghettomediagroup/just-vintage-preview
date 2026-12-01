@@ -1,0 +1,289 @@
+/* Site header: brand, primary navigation, call to action, saved designs, mobile menu. */
+.site-header {
+  position: relative;
+  z-index: 20;
+  background: var(--color-oatmeal);
+  border-bottom: 1px solid var(--color-line);
+}
+
+.site-header__bar {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  min-height: 64px;
+  padding-block: var(--space-2);
+}
+
+.site-brand {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  margin-right: auto;
+  padding: var(--space-1) 0;
+  color: var(--color-ink);
+  text-decoration: none;
+  border-radius: var(--radius-sm);
+}
+.site-brand:hover .site-brand__mark {
+  color: var(--color-brick);
+}
+.site-brand__mark {
+  transition: color 0.15s ease;
+}
+
+/* Desktop navigation (shown from 68em) */
+.site-nav--desktop {
+  display: none;
+}
+
+.site-nav__list {
+  display: flex;
+  align-items: center;
+  gap: clamp(0.75rem, 1.6vw, 1.75rem);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.site-nav__link {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding-inline: 2px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--color-ink);
+  text-decoration: none;
+  white-space: nowrap;
+}
+.site-nav__link::after {
+  content: '';
+  position: absolute;
+  left: 2px;
+  right: 2px;
+  bottom: 8px;
+  height: 2px;
+  background: currentColor;
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.18s ease;
+}
+.site-nav__link:hover {
+  color: var(--color-brick);
+}
+.site-nav__link:hover::after,
+.site-nav__link.is-active::after {
+  transform: scaleX(1);
+}
+.site-nav__link.is-active {
+  color: var(--color-brick);
+}
+
+.site-header__actions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.site-header__cta {
+  display: none;
+  white-space: nowrap;
+}
+/* On the customizer itself the button marks the current page. */
+.site-header__cta.active {
+  box-shadow: inset 0 0 0 2px rgba(255, 255, 255, 0.55);
+}
+
+/* Saved designs link with live count */
+.site-saved {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  min-height: 44px;
+  min-width: 44px;
+  padding: 0 0.6rem;
+  border-radius: 999px;
+  color: var(--color-ink);
+  font-size: 0.92rem;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.site-saved:hover,
+.site-saved.active {
+  color: var(--color-brick);
+}
+.site-saved__icon {
+  flex: none;
+}
+
+.count-badge {
+  display: inline-grid;
+  place-items: center;
+  min-width: 1.45rem;
+  height: 1.45rem;
+  padding: 0 0.35rem;
+  border-radius: 999px;
+  background: var(--color-ink);
+  color: var(--color-oatmeal);
+  font-size: 0.75rem;
+  font-weight: 700;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+.count-badge--empty {
+  background: transparent;
+  color: var(--color-ink-muted);
+  box-shadow: inset 0 0 0 1.5px var(--color-line);
+}
+
+/* Menu toggle (phones and tablets) */
+.site-menu-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  min-height: 44px;
+  min-width: 44px;
+  padding: 0 0.75rem;
+  border: 1.5px solid var(--color-ink);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--color-ink);
+  font: 600 0.92rem/1 var(--font-sans);
+  cursor: pointer;
+}
+@media (hover: hover) {
+  .site-menu-toggle:hover {
+    background: var(--color-ink);
+    color: var(--color-oatmeal);
+  }
+}
+.site-menu-toggle[aria-expanded='true'] {
+  background: var(--color-ink);
+  color: var(--color-oatmeal);
+}
+
+/* Mobile menu panel: pushes the page down rather than covering it. */
+.site-menu {
+  border-top: 1px solid var(--color-line);
+  background: var(--color-paper);
+}
+.site-menu[hidden] {
+  display: none;
+}
+.site-menu__inner {
+  padding-block: var(--space-3) var(--space-5);
+}
+.site-menu__list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.site-menu__link {
+  display: flex;
+  align-items: center;
+  min-height: 52px;
+  border-bottom: 1px solid var(--color-line);
+  font-family: var(--font-serif);
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--color-ink);
+  text-decoration: none;
+}
+.site-menu__link:hover,
+.site-menu__link.active {
+  color: var(--color-brick);
+}
+.site-menu__link.active::before {
+  content: '';
+  width: 6px;
+  height: 6px;
+  margin-right: 0.6rem;
+  border-radius: 50%;
+  background: var(--color-brick);
+}
+.site-menu__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  margin-top: var(--space-5);
+}
+.site-menu__cta {
+  flex: 1 1 12rem;
+}
+.site-menu__saved {
+  flex: 1 1 8rem;
+}
+
+/* Phones: the bookmark icon and count carry the saved link; its text stays for screen readers. */
+@media (max-width: 24.99em) {
+  .site-brand .wordmark {
+    font-size: 0.9rem;
+  }
+  .site-header__bar {
+    gap: var(--space-2);
+  }
+  .site-header__actions .site-saved__label {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+  }
+  .site-header__actions .site-saved {
+    padding: 0 0.4rem;
+  }
+}
+
+/* Very small phones: the menu toggle becomes an icon button too. */
+@media (max-width: 22.49em) {
+  .site-brand .wordmark {
+    font-size: 0.8rem;
+  }
+  .site-menu-toggle__label {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+  }
+  .site-menu-toggle {
+    padding: 0;
+    width: 44px;
+  }
+}
+
+@media (min-width: 40em) {
+  .site-header__cta {
+    display: inline-flex;
+  }
+  .site-header__bar {
+    min-height: 72px;
+  }
+}
+
+@media (min-width: 68em) {
+  .site-header__bar {
+    gap: clamp(1rem, 2vw, 2.25rem);
+  }
+  .site-brand {
+    margin-right: 0;
+  }
+  .site-nav--desktop {
+    display: block;
+    margin-right: auto;
+  }
+  .site-menu-toggle,
+  .site-menu {
+    display: none;
+  }
+  .site-menu[hidden] {
+    display: none;
+  }
+}

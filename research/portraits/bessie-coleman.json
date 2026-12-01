@@ -1,0 +1,14 @@
+{
+  "personId": "bessie-coleman",
+  "status": "accepted",
+  "file": "assets-src/portraits/original/bessie-coleman.jpg",
+  "sourcePage": "https://commons.wikimedia.org/wiki/File:Bessie_Coleman,_First_African_American_Pilot_-_GPN-2004-00027.jpg",
+  "originalSource": "National Air and Space Museum, Smithsonian Institution (photo 80-12873), via NASA Great Images in NASA, GPN-2004-00027",
+  "author": "Unknown (credited to the National Air and Space Museum)",
+  "date": "1921",
+  "license": "Public domain",
+  "licenseEvidence": "Commons extmetadata LicenseShortName = Public domain, Copyrighted = False; file page tag PD-US, citing the NASA GRIN statement that photographs are not protected by copyright unless noted, with no notice on the image page. Dated 1921 on Commons.",
+  "credit": "National Air and Space Museum, Smithsonian Institution",
+  "notes": "Bust portrait in a leather flying helmet with goggles pushed up and a fur collar, gaze toward screen right: the same pose as the approved mockup. Small but sharp grayscale scan; face box about 323 px. File on disk: the Commons original, 607x850, SHA-1 verified against Commons. Higher resolution alternate: File:Bessie Coleman in 1923.jpg (2374x3101, tag PD-1923, smiling in an aviator cap), whose only cited source is a Getty Images (Corbis) print, with no publication evidence on the file page. A sepia copy of the helmet portrait (509x643) is on Flickr Commons from the San Diego Air and Space Museum Archives with no known copyright restrictions.",
+  "rejectReason": null
+}

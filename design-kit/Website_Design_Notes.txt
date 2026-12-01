@@ -1,0 +1,21 @@
+JUST VINTAGE, NOT FORGOTTEN
+Website design brief
+
+BRAND
+A vintage streetwear collection built around Black history, powerful words, and the people who spoke them. The apparel uses washed cotton colors, grainy halftone portraits, and bold serif type. The approved brand mark is printed in two lines inside the back collar, above the size.
+
+HOME PAGE CONCEPT
+Lead with the Heritage Six collage, the brand name, and a short invitation to explore the collections. Suggested headline: "Their words still speak." Suggested navigation: Home, Black History Collection, Divine Nine Founders, About. On mobile, put collection cards in a single column so the artwork and labels are easy to read.
+
+VISUAL DIRECTION
+Use warm oatmeal (#E7DAC5) as the page background, near-black (#252220) for text, and brick red (#9F3028) for highlights. Use a bold vintage serif for display text and a simple sans serif for navigation and product details. Let the garment colors and portraits carry the collection pages.
+
+COLLECTION AND PRODUCT PAGES
+Black History Collection can use the eight approved collages as gallery images. Divine Nine Founders can lead with the purple-and-gold Omega Psi Phi set, then show the other two collages. Use one hero or founder per product page. Put that person's name, the quote or clearly labeled organizational slogan, and historical context in readable page text alongside the images. For the D9 shirts, show the year on the wearer's right sleeve, the Greek letters on the wearer's left sleeve, and the inside-collar print in a detail view. The Sigma Gamma Rho mockup uses the sorority slogan rather than a personal quote.
+
+IMAGE FOLDERS
+01_Black_History_Collection holds the approved Black history collages.
+02_Divine_Nine_Founders holds the three founder collages.
+03_Design_Exploration holds earlier mockup variations and the original Baldwin reference.
+
+The PNGs are concept mockups for planning and website design. Individual product photography and print artwork would be separate assets.

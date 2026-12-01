@@ -1,0 +1,14 @@
+{
+  "personId": "muhammad-ali",
+  "status": "rejected",
+  "file": "assets-src/portraits/original/muhammad-ali.jpg",
+  "sourcePage": "https://commons.wikimedia.org/wiki/File:Muhammad_Ali_NYWTS.jpg",
+  "originalSource": "Library of Congress, Prints and Photographs Division, New York World-Telegram and the Sun Newspaper Photograph Collection (LC-DIG-ds-13998; https://www.loc.gov/item/96500238/)",
+  "author": "Ira Rosenberg (World Journal Tribune staff photographer)",
+  "date": "1967",
+  "license": "Public domain",
+  "licenseEvidence": "Commons extmetadata LicenseShortName = Public domain; file page tag PD-NYWT&S. Library of Congress rights advisory on record 96500238: No known copyright restriction (the record says NYWT&S staff photo).",
+  "credit": "Library of Congress, Prints and Photographs Division",
+  "notes": "Bust portrait, head turned toward screen right with a serious look, plain white background: close to the approved mockup pose. The top of the head is near the top edge. File on disk: the Commons original, 2932x3669, SHA-1 verified against Commons. Fetched from the Internet Archive copy of the Commons file (snapshot 20261002112956) because Wikimedia rate-limited original downloads during sourcing.",
+  "rejectReason": "Portrait QA: the only public domain photo (LOC 96500238, the same framing as this file) is a tight bust that ends at the neck, where his white shirt merges with the white backdrop. Framed at the collection face size it prints as a floating head with no shoulders that stops at about half the portrait height, and enlarging it to fill the frame makes the face far larger than every other portrait. The other LOC photos of Ali are marked Publication may be restricted or carry no rights information. The preview falls back to the type-only layout with the approved mockup as the style reference."
+}

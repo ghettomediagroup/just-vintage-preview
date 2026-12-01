@@ -1,0 +1,174 @@
+[
+  {
+    "id": "sand",
+    "name": "Sand",
+    "hex": "#D2BA9F",
+    "collections": [
+      "black-history",
+      "divine-nine"
+    ],
+    "inkPreference": [
+      "brick",
+      "ink-black"
+    ]
+  },
+  {
+    "id": "washed-black",
+    "name": "Washed Black",
+    "hex": "#2A2A2C",
+    "collections": [
+      "black-history",
+      "divine-nine"
+    ],
+    "inkPreference": [
+      "cream"
+    ]
+  },
+  {
+    "id": "wine",
+    "name": "Wine",
+    "hex": "#5C2B2E",
+    "collections": [
+      "black-history",
+      "divine-nine"
+    ],
+    "inkPreference": [
+      "cream"
+    ]
+  },
+  {
+    "id": "navy",
+    "name": "Vintage Navy",
+    "hex": "#2B3140",
+    "collections": [
+      "black-history",
+      "divine-nine"
+    ],
+    "inkPreference": [
+      "cream"
+    ]
+  },
+  {
+    "id": "olive",
+    "name": "Olive",
+    "hex": "#4E4838",
+    "collections": [
+      "black-history",
+      "divine-nine"
+    ],
+    "inkPreference": [
+      "gold-light",
+      "cream"
+    ]
+  },
+  {
+    "id": "spruce",
+    "name": "Spruce",
+    "hex": "#27393B",
+    "collections": [
+      "black-history",
+      "divine-nine"
+    ],
+    "inkPreference": [
+      "cream"
+    ]
+  },
+  {
+    "id": "chocolate",
+    "name": "Chocolate",
+    "hex": "#46332A",
+    "collections": [
+      "black-history",
+      "divine-nine"
+    ],
+    "inkPreference": [
+      "cream",
+      "gold"
+    ]
+  },
+  {
+    "id": "plum",
+    "name": "Plum",
+    "hex": "#523D46",
+    "collections": [
+      "black-history",
+      "divine-nine"
+    ],
+    "inkPreference": [
+      "cream"
+    ]
+  },
+  {
+    "id": "royal-purple",
+    "name": "Royal Purple",
+    "hex": "#3A1846",
+    "collections": [
+      "divine-nine"
+    ],
+    "inkPreference": [
+      "old-gold",
+      "cream"
+    ]
+  },
+  {
+    "id": "salmon-pink",
+    "name": "Salmon Pink",
+    "hex": "#D79C8E",
+    "collections": [
+      "divine-nine"
+    ],
+    "inkPreference": [
+      "ink-black",
+      "aka-green"
+    ]
+  },
+  {
+    "id": "cardinal",
+    "name": "Cardinal Red",
+    "hex": "#9A2F37",
+    "collections": [
+      "divine-nine"
+    ],
+    "inkPreference": [
+      "cream"
+    ]
+  },
+  {
+    "id": "crimson",
+    "name": "Crimson",
+    "hex": "#7A2630",
+    "collections": [
+      "divine-nine"
+    ],
+    "inkPreference": [
+      "cream"
+    ]
+  },
+  {
+    "id": "royal-blue",
+    "name": "Royal Blue",
+    "hex": "#17318C",
+    "collections": [
+      "divine-nine"
+    ],
+    "inkPreference": [
+      "white",
+      "gold"
+    ],
+    "portraitInkPreference": [
+      "white"
+    ]
+  },
+  {
+    "id": "bone",
+    "name": "Bone White",
+    "hex": "#E6E2DD",
+    "collections": [
+      "divine-nine"
+    ],
+    "inkPreference": [
+      "ink-black",
+      "royal-blue-ink"
+    ]
+  }
+]

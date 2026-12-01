@@ -1,0 +1,14 @@
+{
+  "personId": "ernest-everett-just",
+  "status": "accepted",
+  "file": "assets-src/portraits/original/ernest-everett-just.jpg",
+  "sourcePage": "https://commons.wikimedia.org/wiki/File:Ernest_Everett_Just,_Professor_of_Physiology,_Howard_University.jpg",
+  "originalSource": "The Crisis, vol. 9, no. 5, March 1915, p. 248 (scan: https://archive.org/details/crisis910dubo)",
+  "author": "Addison N. Scurlock",
+  "date": "c. 1915",
+  "license": "Public domain",
+  "licenseEvidence": "Commons extmetadata LicenseShortName = Public domain, Copyrighted = False; file page tag PD-US-expired (published in The Crisis in 1915).",
+  "credit": "Wikimedia Commons (public domain)",
+  "notes": "Seated at a laboratory bench, chin on hand, three-quarter view looking down toward screen right, apparatus and wires in front. Scanned from a magazine halftone, so the print screen texture shows at full size; a light blur before the pipeline screening would avoid moire. Apple Vision lifts him together with the apparatus (face box about 289 px, just under the pipeline 300 px guideline; the head and shoulders region is about 870 px tall). The best public domain option found: the other Commons photos are 355x570 and 212x288. The approved mockup shows him in profile in a suit. File on disk: the Commons 1920 px rendition (1920x2839) of the 1975x2920 original, fetched through the Commons imageinfo API at a standard thumbnail width because Wikimedia throttled original downloads (HTTP 429) during sourcing.",
+  "rejectReason": null
+}

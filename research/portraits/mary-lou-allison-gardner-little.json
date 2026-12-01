@@ -1,0 +1,15 @@
+{
+  "personId": "mary-lou-allison-gardner-little",
+  "status": "accepted",
+  "file": "assets-src/portraits/original/mary-lou-allison-gardner-little.png",
+  "sourcePage": "https://commons.wikimedia.org/wiki/File:MaryLouAllisonGardnerLittle1915.png",
+  "originalSource": "Shortridge High School, Annual (1915 yearbook), page 91, digitized by Digital Indy (https://www.digitalindy.org/digital/collection/shs/id/2344)",
+  "author": "No photographer credited",
+  "date": "1915 (published)",
+  "license": "Public domain",
+  "licenseEvidence": "Commons extmetadata LicenseShortName = Public domain, Copyrighted = False, UsageTerms = Public domain, checked 2026-11-30; file page license tag PD-US-expired (published in the United States in 1915, before 1931). The library's larger page scan carries an All rights reserved statement, so only the Commons file is used.",
+  "credit": "Shortridge High School Annual, 1915",
+  "notes": "Yearbook portrait of her as a student, head and shoulders, frontal, hair parted in the center, sailor collar; the approved mockup on the Sigma Zeta and Iota collage shows her older. She is the brief's Sigma Gamma Rho slogan example. File on disk: the Commons original, 364x588 PNG (opaque alpha), SHA-1 64f82bc691271e2d76a0723392a9bd5250fa7aef (verified against the Commons imageinfo sha1). Reproduced from a printed halftone; the face is about 200 px wide, and the pipeline screen replaces the old print texture.",
+  "lowResolutionReason": "The only public domain photo of this founder, on an approved collage and the brief's slogan example. Accepted at 364x588 after proofing: the halftone screen hides the softness of the enlargement.",
+  "rejectReason": null
+}

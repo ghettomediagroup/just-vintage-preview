@@ -1,0 +1,440 @@
+{
+  "slice": "d9-quotes",
+  "people": [
+    {
+      "personId": "edgar-amos-love",
+      "displayName": "Edgar Amos Love",
+      "born": 1891,
+      "died": 1974,
+      "role": "Methodist bishop; one of the four founders of Omega Psi Phi",
+      "bio": "Edgar Amos Love was one of the three Howard University students who, with faculty adviser Ernest E. Just, founded Omega Psi Phi on November 17, 1911. Born in Harrisonburg, Virginia, he earned degrees from Howard University and Boston University, served as a U.S. Army chaplain in World War I, and became a bishop of the Methodist Church.",
+      "bioSourceUrl": "https://oppf.org/about-omega/",
+      "mockupQuote": {
+        "printedText": "I want Omega to be a shining light among all the fraternities among us.",
+        "status": "verified-exact",
+        "documentedText": "I want Omega to be a shining light among all the fraternities among us.",
+        "notes": "Confirmed word for word at the owner’s source, Omega Psi Phi’s International Strategic Plan 2025-2030 (October 25, 2024), which quotes Love’s own speech at the fraternity’s 50th anniversary celebration in November 1961 at the White House Inn, Washington, D.C. The words are attributed to Love as the speaker, not to the plan’s authors."
+      },
+      "quotes": [
+        {
+          "id": "edgar-amos-love-shining-light",
+          "text": "I want Omega to be a shining light among all the fraternities among us.",
+          "type": "personal",
+          "sourceUrl": "https://stoppf7dorgmedia.blob.core.windows.net/media/documents/56f5e04783ba02c9bf21965aa09334eb.pdf",
+          "sourceTitle": "Omega Psi Phi Fraternity, Inc., International Strategic Plan 2025-2030 (October 25, 2024), quoting Love’s speech of November 1961",
+          "context": "From Love’s speech at the White House Inn, Washington, D.C., at the 50th anniversary celebration of the founding of Omega Psi Phi, November 1961, as quoted in the fraternity’s strategic plan: “Let me also say just a word regarding my hopes for the future. I want Omega to be a shining light among all the fraternities among us.”",
+          "onApprovedDesign": true,
+          "evidence": "of the church. Let me also say just a word regarding my hopes for the future. I want Omega to be a shining light among all the fraternities among us.",
+          "sourceKind": "organization"
+        },
+        {
+          "id": "edgar-amos-love-sterling-worth",
+          "text": "First and foremost, a Que must be a man of sterling worth, with unsullied character.",
+          "type": "personal",
+          "sourceUrl": "https://assimediafinal.s3.amazonaws.com/site3793/reseller3323/company37748/user82771/1538514078_TheOracleSpring2009.pdf",
+          "sourceTitle": "Bishop Edgar A. Love, letter to William C. Jason Jr., November 7, 1962, reproduced in The Oracle (Omega Psi Phi), Spring 2009, p. 15",
+          "context": "Love explaining why the order of the Four Cardinal Principles matters, in a signed letter on Methodist Church (Baltimore Area) letterhead: “In considering members in Omega, the first consideration is for MANHOOD. This, of course, in itself is character. First and foremost, a Que must be a man of sterling worth, with unsullied character.” The Oracle reproduces the letter as a scanned image with no text layer, so the evidence was transcribed from the scan.",
+          "onApprovedDesign": false,
+          "evidence": "In considering members in Omega, the first consideration is for MANHOOD. This, of course, in itself is character. First and foremost, a Que must be a man of sterling worth, with unsullied character.",
+          "sourceKind": "primary"
+        },
+        {
+          "id": "edgar-amos-love-lose-the-ideals",
+          "text": "I don’t want Omega to lose the ideals established by the Founders and carried on through more than 50 years to date.",
+          "type": "personal",
+          "sourceUrl": "https://stoppf7dorgmedia.blob.core.windows.net/media/documents/56f5e04783ba02c9bf21965aa09334eb.pdf",
+          "sourceTitle": "Omega Psi Phi Fraternity, Inc., International Strategic Plan 2025-2030 (October 25, 2024), quoting Love’s speech of November 1961",
+          "context": "The closing words of the same November 1961 speech at the 50th anniversary celebration, as quoted in the fraternity’s strategic plan. At 116 characters it is slightly longer than the 110-character guideline.",
+          "onApprovedDesign": false,
+          "evidence": "The idea is to lift us, as we look towards them and try to make them real in our community. I don’t want Omega to lose the ideals established by the Founders and carried on through more than 50 years to date.”",
+          "sourceKind": "organization"
+        }
+      ],
+      "featuredQuoteId": "edgar-amos-love-shining-light",
+      "noQuoteNote": null
+    },
+    {
+      "personId": "oscar-james-cooper",
+      "displayName": "Oscar James Cooper",
+      "born": 1885,
+      "died": 1972,
+      "role": "Physician; one of the four founders of Omega Psi Phi",
+      "bio": "Oscar James Cooper was one of the three Howard University students who, with faculty adviser Ernest E. Just, founded Omega Psi Phi on November 17, 1911. Born in Washington, D.C., he earned a bachelor of science degree in 1913 and a doctor of medicine degree in 1917 from Howard University, then practiced medicine in Philadelphia for 50 years.",
+      "bioSourceUrl": "https://oppf.org/about-omega/",
+      "mockupQuote": {
+        "printedText": "We felt that Manhood was primarily the quality to be first sought",
+        "status": "verified-exact",
+        "documentedText": "We felt that Manhood was primarily the quality to be first sought",
+        "notes": "Confirmed at the owner’s source. The words open a longer sentence in Dr. Oscar J. Cooper’s signed letter of November 4, 1962, reproduced as a scanned facsimile on page 14 of The Oracle, Spring 2009 (“From the Omega Archives: Correspondence from the Founders”), and they are his own words, not the magazine’s. The PDF page is an image with no text layer, so the evidence was transcribed from the scan; in the original the o of “sought” is typed over another letter, and “existance” is the letter’s own spelling. Cataloged as an excerpt, as in the owner’s starter record."
+      },
+      "quotes": [
+        {
+          "id": "oscar-james-cooper-manhood-first-sought",
+          "text": "We felt that Manhood was primarily the quality to be first sought",
+          "type": "excerpt",
+          "sourceUrl": "https://assimediafinal.s3.amazonaws.com/site3793/reseller3323/company37748/user82771/1538514078_TheOracleSpring2009.pdf",
+          "sourceTitle": "Dr. Oscar J. Cooper, letter to Brother Jason, November 4, 1962, reproduced in The Oracle (Omega Psi Phi), Spring 2009, p. 14",
+          "context": "Cooper explaining how the founders chose and ordered the Four Cardinal Principles. Full sentence: “We felt that Manhood was primarily the quality to be first sought as a basis for all other qualifications without which the other principles would have no foundation for their existance.” (spelling as in the typed original). Evidence transcribed from the scanned letter.",
+          "onApprovedDesign": true,
+          "evidence": "We felt that Manhood was primarily the quality to be first sought as a basis for all other qualifications without which the other principles would have no foundation for their existance.",
+          "sourceKind": "primary"
+        }
+      ],
+      "featuredQuoteId": "oscar-james-cooper-manhood-first-sought",
+      "noQuoteNote": null
+    },
+    {
+      "personId": "frank-coleman",
+      "displayName": "Frank Coleman",
+      "born": 1889,
+      "died": 1967,
+      "role": "Physicist; one of the four founders of Omega Psi Phi",
+      "bio": "Frank Coleman was one of the three Howard University students who, with faculty adviser Ernest E. Just, founded Omega Psi Phi on November 17, 1911. Born in Washington, D.C., he graduated from Howard in 1913, earned a master of science degree at the University of Chicago, and served as a U.S. Army officer in World War I. He became professor and head of the Physics Department at Howard University.",
+      "bioSourceUrl": "https://oppf.org/about-omega/",
+      "mockupQuote": {
+        "printedText": "The light we saw shined from beyond time itself.",
+        "status": "verified-exact",
+        "documentedText": "The light we saw shined from beyond time itself.",
+        "notes": "Confirmed word for word at the owner’s source, Judson L. Jeffries’s introduction to Leading Figures in the History of Omega Psi Phi Fraternity, Inc., Volume 1 (University Press of Florida, published February 4, 2025). Jeffries introduces the passage with “Said Frank Coleman:”, so the words are attributed to Coleman, not to Jeffries. Jeffries cites the original in endnote 10, which is not included in the publisher’s excerpt, so the date and venue of Coleman’s original statement were not seen."
+      },
+      "quotes": [
+        {
+          "id": "frank-coleman-light-we-saw",
+          "text": "The light we saw shined from beyond time itself.",
+          "type": "personal",
+          "sourceUrl": "https://d2r6h7ytneza1l.cloudfront.net/title/756ce43c-b104-4078-a7c5-553727dc6f95/20241202T154230Z_Jeffries-Vol1-Excerpt.pdf",
+          "sourceTitle": "Judson L. Jeffries, “Introduction: Setting the Tone for Greatness,” in Leading Figures in the History of Omega Psi Phi Fraternity, Inc., Volume 1 (University Press of Florida, 2025), p. 3 (publisher’s excerpt)",
+          "context": "Coleman on the founding of Omega Psi Phi, as quoted by Jeffries: “I with Oscar Cooper and Edgar Love envisioned a land down in the valley that was purple and gold. The light we saw shined from beyond time itself. We took our light to Dr. Ernest Everett Just who assisted us in giving our foster mother life. The four of us combined gave all our love, peace, and happiness to Omega.” Jeffries cites the original source in endnote 10, which is not in the excerpt.",
+          "onApprovedDesign": true,
+          "evidence": "Said Frank Coleman: “I with Oscar Cooper and Edgar Love envisioned a land down in the valley that was purple and gold. The light we saw shined from beyond time itself. We took our light to Dr. Ernest Everett Just who assisted",
+          "sourceKind": "publisher"
+        },
+        {
+          "id": "frank-coleman-purple-and-gold",
+          "text": "I with Oscar Cooper and Edgar Love envisioned a land down in the valley that was purple and gold.",
+          "type": "personal",
+          "sourceUrl": "https://d2r6h7ytneza1l.cloudfront.net/title/756ce43c-b104-4078-a7c5-553727dc6f95/20241202T154230Z_Jeffries-Vol1-Excerpt.pdf",
+          "sourceTitle": "Judson L. Jeffries, “Introduction: Setting the Tone for Greatness,” in Leading Figures in the History of Omega Psi Phi Fraternity, Inc., Volume 1 (University Press of Florida, 2025), p. 3 (publisher’s excerpt)",
+          "context": "The first sentence of the same founding passage quoted by Jeffries. Purple and gold are the colors of Omega Psi Phi.",
+          "onApprovedDesign": false,
+          "evidence": "Said Frank Coleman: “I with Oscar Cooper and Edgar Love envisioned a land down in the valley that was purple and gold.",
+          "sourceKind": "publisher"
+        },
+        {
+          "id": "frank-coleman-four-of-us-combined",
+          "text": "The four of us combined gave all our love, peace, and happiness to Omega.",
+          "type": "personal",
+          "sourceUrl": "https://d2r6h7ytneza1l.cloudfront.net/title/756ce43c-b104-4078-a7c5-553727dc6f95/20241202T154230Z_Jeffries-Vol1-Excerpt.pdf",
+          "sourceTitle": "Judson L. Jeffries, “Introduction: Setting the Tone for Greatness,” in Leading Figures in the History of Omega Psi Phi Fraternity, Inc., Volume 1 (University Press of Florida, 2025), p. 3 (publisher’s excerpt)",
+          "context": "The closing sentence of the same founding passage quoted by Jeffries, after Coleman describes bringing the idea to Ernest Everett Just.",
+          "onApprovedDesign": false,
+          "evidence": "We took our light to Dr. Ernest Everett Just who assisted us in giving our foster mother life. The four of us combined gave all our love, peace, and happiness to Omega.”10",
+          "sourceKind": "publisher"
+        }
+      ],
+      "featuredQuoteId": "frank-coleman-light-we-saw",
+      "noQuoteNote": null
+    },
+    {
+      "personId": "ernest-everett-just",
+      "displayName": "Ernest Everett Just",
+      "born": 1883,
+      "died": 1941,
+      "role": "Biologist; one of the four founders of Omega Psi Phi",
+      "bio": "Ernest Everett Just was the Howard University biology professor and faculty adviser in whose office Omega Psi Phi was founded on November 17, 1911. Born in Charleston, South Carolina, he graduated from Dartmouth College, received the NAACP’s Spingarn Medal in 1915, and earned a doctorate from the University of Chicago in 1916. In 1996 he became the 19th honoree in the U.S. Postal Service’s Black Heritage stamp series.",
+      "bioSourceUrl": "https://oppf.org/about-omega/",
+      "mockupQuote": {
+        "printedText": "Life is the harmonious organization of events, the resultant of a communion of structures and reactions.",
+        "status": "verified-exact",
+        "documentedText": "life is the harmonious organization of events, the resultant of a communion of structures and reactions.",
+        "notes": "Confirmed. The owner’s source, the Buffalo Museum of Science Black History Month exhibit (2021), prints it as “[L]ife is the harmonious organization...”, which signals a quotation from mid-sentence. The original is Just’s book The Biology of the Cell Surface (1939), Introduction, page 7, checked against the scanned page: “Below this he can not go, for life is the harmonious organization of events, the resultant of a communion of structures and reactions.” Same words; only the capital L differs. Because the printed line is a clause from that longer sentence, it is cataloged as an excerpt (the owner’s starter record called it a personal quote), with the source changed to the book itself."
+      },
+      "quotes": [
+        {
+          "id": "ernest-everett-just-harmonious-organization",
+          "text": "Life is the harmonious organization of events, the resultant of a communion of structures and reactions.",
+          "type": "excerpt",
+          "sourceUrl": "https://archive.org/details/biologyofcellsur00just/page/7/mode/1up",
+          "sourceTitle": "Ernest Everett Just, The Biology of the Cell Surface (Philadelphia: P. Blakiston’s Son & Co., 1939), Introduction, p. 7",
+          "context": "Full sentence: “Below this he can not go, for life is the harmonious organization of events, the resultant of a communion of structures and reactions.” Just is describing the level of organization below which an investigator of the living state cannot analyze life. The Buffalo Museum of Science exhibit cited in the owner’s brief quotes the same words as “[L]ife is...”. The scan was digitized by the MBLWHOI Library for the Biodiversity Heritage Library.",
+          "onApprovedDesign": true,
+          "evidence": "Below this he can not go, for life is the harmonious organization of events, the resultant of a communion of structures and reactions.",
+          "sourceKind": "primary"
+        },
+        {
+          "id": "ernest-everett-just-cooperation-with-them",
+          "text": "Life is not only a struggle against the surroundings from which life came; it is also a co-operation with them.",
+          "type": "personal",
+          "sourceUrl": "https://archive.org/details/biologyofcellsur00just/page/367/mode/1up",
+          "sourceTitle": "Ernest Everett Just, The Biology of the Cell Surface (Philadelphia: P. Blakiston’s Son & Co., 1939), Conclusion, p. 367",
+          "context": "From the book’s conclusion, where Just goes on to suggest that Kropotkin’s theory of mutual aid and co-operation may explain evolution better than the popular idea of a struggle for existence. Checked against the scanned page; the hyphen in “co-operation” is in the original. At 111 characters it is slightly longer than the 110-character guideline.",
+          "onApprovedDesign": false,
+          "evidence": "Life is not only a struggle against the surroundings from which life came; it is also a co-operation with them. The Kropotkin theory of mutual aid and co-operation may be a better explanation of the cause of evolution",
+          "sourceKind": "primary"
+        },
+        {
+          "id": "ernest-everett-just-retains-its-unity",
+          "text": "The universe, however much we fragment it, abstract it, ever retains its unity.",
+          "type": "personal",
+          "sourceUrl": "https://archive.org/details/biologyofcellsur00just/page/368/mode/1up",
+          "sourceTitle": "Ernest Everett Just, The Biology of the Cell Surface (Philadelphia: P. Blakiston’s Son & Co., 1939), Conclusion, p. 368",
+          "context": "From the closing pages of the book, where Just argues that whether we study atoms, stars or living matter, we must always reckon with inter-relations. Checked against the scanned page.",
+          "onApprovedDesign": false,
+          "evidence": "Whether we study atoms or stars or that form of matter, known as living, always must we reckon with inter-relations. The universe, however much we fragment it, abstract it, ever retains its unity.",
+          "sourceKind": "primary"
+        }
+      ],
+      "featuredQuoteId": "ernest-everett-just-harmonious-organization",
+      "noQuoteNote": null
+    },
+    {
+      "personId": "henry-arthur-callis",
+      "displayName": "Henry Arthur Callis",
+      "born": 1887,
+      "died": 1974,
+      "role": "Physician; one of the seven founders of Alpha Phi Alpha",
+      "bio": "Henry Arthur Callis, born in Rochester, New York, was one of the founders of Alpha Phi Alpha at Cornell University and is often called the philosopher of the founders. A physician, he taught medicine at Howard University and contributed to medical journals. In December 1914 he was elected the fraternity’s seventh General President.",
+      "bioSourceUrl": "https://www.alphaeast.com/jewel-henry-arthur-callis/",
+      "mockupQuote": {
+        "printedText": "this experiment in brotherly cooperation and comradeship",
+        "status": "misattributed",
+        "documentedText": "this experiment in brotherly cooperation and comradeship",
+        "notes": "Misattributed. These words come from a 1931 statement by Charles Henry Chapman, another of Alpha Phi Alpha’s seven founders, not Callis. The Eastern Region of Alpha Phi Alpha quotes Chapman: “I want you to understand that there never was or has been or will be, in the minds of the founders, including myself, the thought of any reward or any notice coming to us for this experiment in brotherly cooperation and comradeship, which we initiated...” (https://www.alphaeast.com/alphahistory/jewel-charles-henry-chapman/). A second Alpha Phi Alpha site (alphaforlife.org, “Quotes by the Beloved Jewels”) gives the same attribution, and no source ties the words to Callis. Not cataloged for Callis. Featured instead: his documented line “Out of our need, our Fraternity brought social purpose and social action.” The Callis artwork should be corrected before production."
+      },
+      "quotes": [
+        {
+          "id": "henry-arthur-callis-social-purpose",
+          "text": "Out of our need, our Fraternity brought social purpose and social action.",
+          "type": "personal",
+          "sourceUrl": "https://news.cornell.edu/stories/2009/12/videos-prominent-african-americans-bound-library",
+          "sourceTitle": "Cornell Chronicle (Cornell University), “Videos of prominent African-Americans bound for library,” by George Lowery, December 7, 2009",
+          "context": "Cornell quotes Callis’s written words: “Society offered us narrowly circumscribed opportunity and no security. Out of our need, our Fraternity brought social purpose and social action.” The article does not give the original date or document. Brown University’s alumni news and the Atlanta Journal-Constitution quote the same passage.",
+          "onApprovedDesign": false,
+          "evidence": "\"Society offered us narrowly circumscribed opportunity and no security. Out of our need, our Fraternity brought social purpose and social action,\" wrote physician Henry Arthur Callis, Class of 1909, a founding member of the first chapter of Alpha Phi Alpha fraternity.",
+          "sourceKind": "university"
+        },
+        {
+          "id": "henry-arthur-callis-freedom-responsibility",
+          "text": "Freedom for one’s self cannot be divorced from responsibility for one’s fellow.",
+          "type": "personal",
+          "sourceUrl": "https://www.alphaeast.com/jewel-henry-arthur-callis/",
+          "sourceTitle": "Eastern Region of Alpha Phi Alpha Fraternity, “Jewel Henry Arthur Callis,” quoting his message at the fraternity’s 50th anniversary, Buffalo, New York, August 1956",
+          "context": "From the message Callis gave at Alpha Phi Alpha’s 50th anniversary celebration in Buffalo, New York, in August 1956, as quoted by the fraternity’s Eastern Region: “Eternal vigilance remains still the price of liberty. Freedom for one’s self cannot be divorced from responsibility for one’s fellow. Nor is freedom divisible.” The page draws on Charles H. Wesley’s biography Henry Arthur Callis: Life and Legacy.",
+          "onApprovedDesign": false,
+          "evidence": "Eternal vigilance remains still the price of liberty. Freedom for one’s self cannot be divorced from responsibility for one’s fellow. Nor is freedom divisible.",
+          "sourceKind": "organization"
+        }
+      ],
+      "featuredQuoteId": "henry-arthur-callis-social-purpose",
+      "noQuoteNote": null
+    },
+    {
+      "personId": "ethel-hedgeman-lyle",
+      "displayName": "Ethel Hedgeman Lyle",
+      "born": 1887,
+      "died": 1950,
+      "role": "Educator and a founder of Alpha Kappa Alpha",
+      "bio": "Born in St. Louis, Missouri, Ethel Hedgeman Lyle led eight of her Howard University classmates in forming Alpha Kappa Alpha in 1908, the first Greek-letter organization established for college-trained African American women. After earning her degree in 1910, she taught in Centralia, Illinois, and then in Philadelphia, where she founded the Mother’s Club of Philadelphia and was a charter member of the West Philadelphia chapter of the League of Women Voters.",
+      "bioSourceUrl": "https://excellence.aka1908.com/ehlstamp/narrative",
+      "mockupQuote": {
+        "printedText": "It is a force bigger than we are; stronger than we are",
+        "status": "verified-minor-variance",
+        "documentedText": "It is a force bigger than we are, stronger than we are",
+        "notes": "Same words, different punctuation. The mockup has a semicolon after “bigger than we are”; the documented text has a comma, and the sentence continues “, and it compels us to climb to the heights where it dwells.” Source: Lyle’s statement on the spirit of AKA as published by Alpha Kappa Alpha chapters (Lambda Theta Chapter at Clemson University, which credits “The Guiding Light”, the late Soror Ethel Hedgeman Lyle, and Gamma Phi Omega Chapter at https://www.akagpo1944.org). Wikipedia traces it to AKA’s official history, Earnestine Green McNealey, Pearls of Service (2006), p. 39 (book not seen). The date and occasion of the original statement were not found. Cataloged as an excerpt with the documented comma; the artwork should use a comma. Also note: Alpha Kappa Alpha’s own site spells her name Ethel Hedgemon Lyle."
+      },
+      "quotes": [
+        {
+          "id": "ethel-hedgeman-lyle-force-bigger",
+          "text": "It is a force bigger than we are, stronger than we are",
+          "type": "excerpt",
+          "sourceUrl": "https://aka.people.clemson.edu/",
+          "sourceTitle": "Lambda Theta Chapter of Alpha Kappa Alpha Sorority, Incorporated (Clemson University), chapter home page",
+          "context": "From Lyle’s statement about the spirit of Alpha Kappa Alpha “hovering over us and our little deeds and acts”, making members do their best. Full sentence: “It is a force bigger than we are, stronger than we are, and it compels us to climb to the heights where it dwells.” The same statement appears on the Gamma Phi Omega Chapter site, and Wikipedia cites AKA’s official history (McNealey, Pearls of Service, 2006, p. 39).",
+          "onApprovedDesign": true,
+          "evidence": "It is a force bigger than we are, stronger than we are, and it compels us to climb to the heights where it dwells.\" -- \"The Guiding Light\", the late Soror Ethel Hedgeman Lyle",
+          "sourceKind": "organization"
+        }
+      ],
+      "featuredQuoteId": "ethel-hedgeman-lyle-force-bigger",
+      "noQuoteNote": null
+    },
+    {
+      "personId": "elder-watson-diggs",
+      "displayName": "Elder Watson Diggs",
+      "born": 1883,
+      "died": 1947,
+      "role": "Cofounder and first Grand Polemarch of Kappa Alpha Psi",
+      "bio": "Born in Hopkinsville, Kentucky, Elder Watson Diggs and nine other men founded Kappa Alpha Nu, later renamed Kappa Alpha Psi, at Indiana University on January 5, 1911, and he served as its Grand Polemarch for its first six years. In 1916 he became the first African American graduate of the Indiana University School of Education. He served as a lieutenant with the 368th Infantry in World War I and was later an Indianapolis school principal for 26 years.",
+      "bioSourceUrl": "https://kchr.ky.gov/Hall-of-Fame/Pages/Elder-Watson-Diggs.aspx",
+      "mockupQuote": {
+        "printedText": "what a vitalizing influence it has exerted upon all of its members",
+        "status": "unverified",
+        "documentedText": null,
+        "notes": "Unverified. No acceptable source was found for this wording, attributed to Diggs or to anyone else, after searching Kappa Alpha Psi, Indiana University and Kentucky sources, the Indiana Historical Bureau marker file, Kappa Alpha Psi Journal pages, newspaper archives and book search. It may come from a Kappa Alpha Psi publication (for example William L. Crump’s The Story of Kappa Alpha Psi), but that could not be checked. Not cataloged. Featured instead: “A Kappa man must be good, upright, moral, and manly.” (Indiana University). The Diggs artwork should be changed before production unless the owner can supply the original source."
+      },
+      "quotes": [
+        {
+          "id": "elder-watson-diggs-kappa-man-upright",
+          "text": "A Kappa man must be good, upright, moral, and manly.",
+          "type": "personal",
+          "sourceUrl": "https://www.myiu.org/news-stories/father-kappa.html",
+          "sourceTitle": "Indiana University Alumni Association, IU Stories, “Elder Watson Diggs: ‘The Dreamer’,” by Emily Miles, April 19, 2024",
+          "context": "Indiana University’s profile of Diggs, the first Black graduate of the IU School of Education, says he “once said” this “when describing the men of his fraternity.” The article does not name the original speech or document.",
+          "onApprovedDesign": false,
+          "evidence": "“A Kappa man must be good, upright, moral, and manly,” Diggs, also known to members as “the Dreamer,” once said when describing the men of his fraternity.",
+          "sourceKind": "university"
+        }
+      ],
+      "featuredQuoteId": "elder-watson-diggs-kappa-man-upright",
+      "noQuoteNote": null
+    },
+    {
+      "personId": "bertha-pitts-campbell",
+      "displayName": "Bertha Pitts Campbell",
+      "born": 1889,
+      "died": 1990,
+      "role": "One of the 22 founders of Delta Sigma Theta",
+      "bio": "Bertha Pitts Campbell was one of the 22 Howard University students who founded Delta Sigma Theta in 1913, the year she also marched in the suffrage parade in Washington, D.C. After moving to Seattle in 1923, she helped form the Alpha Omicron chapter of Delta Sigma Theta and, in 1942, the Christian Friends for Racial Equality. At age 92 she led 10,000 Delta Sigma Theta members in a march down Pennsylvania Avenue commemorating the 1913 parade.",
+      "bioSourceUrl": "https://www.historylink.org/File/28",
+      "mockupQuote": {
+        "printedText": "I helped found Delta Sigma Theta in 1913.",
+        "status": "verified-exact",
+        "documentedText": "I helped found Delta Sigma Theta in 1913.",
+        "notes": "Confirmed word for word in her own oral history, filed with a photograph of her (Seattle, about 1975) in the Black Heritage Society of Washington State collection at the University of Washington Libraries. The photograph is stamped “Oral History Program, Washington State Archives, Olympia, Washington.”"
+      },
+      "quotes": [
+        {
+          "id": "bertha-pitts-campbell-helped-found",
+          "text": "I helped found Delta Sigma Theta in 1913.",
+          "type": "personal",
+          "sourceUrl": "https://digitalcollections.lib.washington.edu/digital/collection/imlsblackhs/id/175/",
+          "sourceTitle": "University of Washington Libraries Digital Collections, Black Heritage Society of Washington State, “Bertha Pitts Campbell, Seattle, ca. 1975,” with the oral history document filed with the image",
+          "context": "From the opening of her oral history: “I was born in Winfield, Kansas in 1889 and reared in Colorado where I went to school. When I graduated high school in 1909 I went to Howard University. I helped found Delta Sigma Theta in 1913. There were twenty-two of us and there are now eight living founders.”",
+          "onApprovedDesign": true,
+          "evidence": "When I graduated high school in 1909 I went to Howard University. I helped found Delta Sigma Theta in 1913. There were twenty-two of us and there are now eight living founders.",
+          "sourceKind": "archive"
+        }
+      ],
+      "featuredQuoteId": "bertha-pitts-campbell-helped-found",
+      "noQuoteNote": null
+    },
+    {
+      "personId": "a-langston-taylor",
+      "displayName": "A. Langston Taylor",
+      "born": 1890,
+      "died": 1953,
+      "role": "Principal founder of Phi Beta Sigma",
+      "bio": "Born in Memphis, Tennessee, Abram Langston Taylor is honored by Phi Beta Sigma as its founder, and he studied at Howard University and Frelinghuysen University in Washington, D.C. He coined the fraternity’s motto and gave twelve consecutive years of service as a national officer, serving as National President, National Treasurer, National Secretary and Field Secretary. He retired from federal service as an employee of the Smithsonian.",
+      "bioSourceUrl": "https://phibetasigma1914.org/our-founders/",
+      "mockupQuote": {
+        "printedText": "Culture for Service, Service for Humanity",
+        "status": "misattributed",
+        "documentedText": "Culture for Service, Service for Humanity",
+        "notes": "Marked misattributed because this is Phi Beta Sigma’s official motto, not a personal quote, and the catalog never presents an organization slogan as one person’s words. It is cataloged separately as an organization slogan by the roster research. Important nuance for the owner: Phi Beta Sigma’s own site says “Founder Taylor coined the Fraternity’s motto: ‘Culture for Service, Service for Humanity.’” So the person is not wrong; the problem is presenting the motto as his quote. The design could keep this line if it is clearly labeled as the Phi Beta Sigma motto, as on the Sigma Gamma Rho design. The official wording matches the mockup (the Memphis marker gives “Culture for Service and Service For Humanity”). Featured instead: Taylor’s own recollection quoted on the Memphis historical marker, which is the only documented personal quote found."
+      },
+      "quotes": [
+        {
+          "id": "a-langston-taylor-phi-beta-sigma-making",
+          "text": "His talk gave me an idea, and from that day, Phi Beta Sigma was in the making.",
+          "type": "personal",
+          "sourceUrl": "https://www.hmdb.org/m.asp?m=63343",
+          "sourceTitle": "Phi Beta Sigma / Abram Langston Taylor historical marker, Robert Church Park, Beale Street, Memphis, Tennessee, as transcribed and photographed by the Historical Marker Database",
+          "context": "Taylor recalling the summer day in 1910 when a young Howard graduate described Greek-letter fraternities to him at a Beale Avenue grocery in Memphis. The marker introduces it with “In his own words, Taylor related:” and gives the full passage: “One dull summer day in 1910, I paused for a while at Bumpus Beale Avenue Grocery to pick up the latest news from the Squash Center...In conversation with a young man recently graduated from Howard...he dwelt at length on the activities of Greek Letter fraternities there. His talk gave me an idea, and from that day, Phi Beta Sigma was in the making...” The marker does not name the document the words come from. HMdb blocks scripted access, so the transcription was read from the Wayback Machine copy of October 2020; the HMdb page includes photographs of the marker.",
+          "onApprovedDesign": false,
+          "evidence": "In his own words, Taylor related: “One dull summer day in 1910, I paused for a while at Bumpus Beale Avenue Grocery to pick up the latest news from the Squash Center...In conversation with a young man recently graduated from Howard...he dwelt at length on the activities of Greek Letter fraternities there. His talk gave me an idea, and from that day, Phi Beta Sigma was in the making...”",
+          "sourceKind": "marker"
+        }
+      ],
+      "featuredQuoteId": "a-langston-taylor-phi-beta-sigma-making",
+      "noQuoteNote": null
+    },
+    {
+      "personId": "arizona-cleaver-stemons",
+      "displayName": "Arizona Cleaver Stemons",
+      "born": 1898,
+      "died": 1980,
+      "role": "Founder and first national president of Zeta Phi Beta",
+      "bio": "Arizona Cleaver Stemons was one of the five founders of Zeta Phi Beta, known as the Five Pearls, at Howard University. She was the first president of the sorority’s Alpha Chapter and its first national president. She completed graduate and postgraduate studies in social work and chartered numerous undergraduate and graduate chapters across the United States.",
+      "bioSourceUrl": "https://zphib1920.org/about/founders-first-initiates/",
+      "mockupQuote": {
+        "printedText": "Let’s establish a new sisterhood",
+        "status": "unverified",
+        "documentedText": null,
+        "notes": "Unverified. The words appear inside a longer recollection widely repeated online (“Being the one to say: ‘Let’s establish a new sisterhood,’ then to see it grow from five girls to the present status, indeed gives me quite a thrill. Yet, I am humble and grateful that so many have been and still are willing to go the Zeta way.”), but only on sources that are not acceptable: a user-submitted Women’s Activism NYC story citing an Angelfire chapter page, a merchandise site, Prezi and study flashcards. Zeta Phi Beta’s official founders pages (current, and archived copies from 2008 and 2009), the Smithsonian transcription of a 1986 Delegate magazine profile, and Library of Congress newspapers did not contain it. Not cataloged, and no documented personal quote was found for her. Wikipedia quotes a 1952 speech by her from The Huntsville Mirror (April 26, 1952, p. 3), but that newspaper page could not be checked. The Stemons artwork should be changed before production unless the owner can supply the original source, such as a Zeta Phi Beta publication."
+      },
+      "quotes": [],
+      "featuredQuoteId": null,
+      "noQuoteNote": "We have not yet confirmed a documented personal quote from Arizona Cleaver Stemons. Any Zeta Phi Beta motto offered here is labeled as an organization slogan, not her words."
+    },
+    {
+      "personId": "mary-lou-allison-gardner-little",
+      "displayName": "Mary Lou Allison Gardner Little",
+      "born": 1896,
+      "died": 1992,
+      "role": "Primary founder of Sigma Gamma Rho",
+      "bio": "Mary Lou Allison Gardner Little is recognized by Sigma Gamma Rho as its primary founder. An Indianapolis teacher, she wrote the sorority’s pledge in 1925 and served as its first Grand Basileus, or national president, from 1925 to 1926. She later taught in the Los Angeles Unified School District for 35 years, retiring in 1967.",
+      "bioSourceUrl": "https://press.palni.org/omeka-s/s/SigmaGammaRhoSorority/page/Founders",
+      "mockupQuote": {
+        "printedText": "Greater Service, Greater Progress",
+        "status": "verified-exact",
+        "documentedText": "Greater Service, Greater Progress",
+        "notes": "The printed line is Sigma Gamma Rho’s official slogan (sgrho1922.org: “Sigma Gamma Rho’s commitment to service is expressed in its slogan, ‘Greater Service, Greater Progress.’”), and the mockup presents it as the sorority’s line, not as her words. It is cataloged separately as an organization slogan by the roster research, so it is not repeated here as a personal quote. No documented personal quote by Little was found (Butler University’s Sigma Gamma Rho centennial exhibit, Sigma Gamma Rho’s site, newspaper and web searches). She wrote the sorority’s pledge in 1925, but the pledge is an official sorority text, not a personal quote. Label check for the owner: the mockup prints “SORORITY MOTTO”, while the sorority calls the line its slogan and the brief asks for the label “Sigma Gamma Rho slogan”. featuredQuoteId is left null so the catalog build features the labeled slogan for her design."
+      },
+      "quotes": [],
+      "featuredQuoteId": null,
+      "noQuoteNote": "We have not found a documented personal quote from Mary Lou Allison Gardner Little. Her design uses the Sigma Gamma Rho slogan, which is labeled as an organization slogan, not her words."
+    },
+    {
+      "personId": "lonnie-spruill-jr",
+      "displayName": "Lonnie Spruill Jr.",
+      "born": null,
+      "died": null,
+      "role": "One of the 12 founders of Iota Phi Theta",
+      "bio": "Lonnie Spruill Jr. is one of the 12 founders of Iota Phi Theta Fraternity, Inc., which was established at Morgan State in Baltimore on September 19, 1963. In 2024 the AFRO reported that he was the last living founder of Iota Phi Theta and of any Divine Nine organization.",
+      "bioSourceUrl": "https://www.afro.com/baltimore-news/iota-phi-theta-fraternity-founder-lonnie-spruill-9d2e208d",
+      "mockupQuote": {
+        "printedText": "With The Civil Rights Movement, we had something that the organizations could identify with.",
+        "status": "verified-exact",
+        "documentedText": "With The Civil Rights Movement, we had something that the organizations could identify with.",
+        "notes": "Confirmed word for word, including the capital T in “The”, in the AFRO’s interview with Spruill published April 23, 2024 (by Amber D. Dodd, Special to the AFRO)."
+      },
+      "quotes": [
+        {
+          "id": "lonnie-spruill-jr-civil-rights-movement",
+          "text": "With The Civil Rights Movement, we had something that the organizations could identify with.",
+          "type": "personal",
+          "sourceUrl": "https://www.afro.com/baltimore-news/iota-phi-theta-fraternity-founder-lonnie-spruill-9d2e208d",
+          "sourceTitle": "AFRO American Newspapers, “An AFRO spotlight on Black excellence: Meet Lonnie Spruill Jr., the last living founder Iota Phi Theta Fraternity, Inc.,” by Amber D. Dodd, April 23, 2024",
+          "context": "Spruill, in a 2024 interview with the AFRO, on how Iota Phi Theta’s 1963 founding at Morgan State was tied to the push for civil and human rights. Iota was founded 22 days after the March on Washington.",
+          "onApprovedDesign": true,
+          "evidence": "“With The Civil Rights Movement, we had something that the organizations could identify with,” he said.",
+          "sourceKind": "news"
+        },
+        {
+          "id": "lonnie-spruill-jr-struggling-for-now",
+          "text": "What we struggled for back then, we’re struggling for now.",
+          "type": "personal",
+          "sourceUrl": "https://www.afro.com/baltimore-news/iota-phi-theta-fraternity-founder-lonnie-spruill-9d2e208d",
+          "sourceTitle": "AFRO American Newspapers, “An AFRO spotlight on Black excellence: Meet Lonnie Spruill Jr., the last living founder Iota Phi Theta Fraternity, Inc.,” by Amber D. Dodd, April 23, 2024",
+          "context": "Spruill on civil rights today, in the same 2024 AFRO interview, after saying that rights his generation fought to win are being revoked.",
+          "onApprovedDesign": false,
+          "evidence": "“What we struggled for back then, we're struggling for now,” Spruill said.",
+          "sourceKind": "news"
+        },
+        {
+          "id": "lonnie-spruill-jr-believing-in-something",
+          "text": "Thank you for believing in something we created.",
+          "type": "personal",
+          "sourceUrl": "https://www.afro.com/baltimore-news/iota-phi-theta-fraternity-founder-lonnie-spruill-9d2e208d",
+          "sourceTitle": "AFRO American Newspapers, “An AFRO spotlight on Black excellence: Meet Lonnie Spruill Jr., the last living founder Iota Phi Theta Fraternity, Inc.,” by Amber D. Dodd, April 23, 2024",
+          "context": "Spruill’s answer, in the same 2024 AFRO interview, when asked what message he wants to leave every Iota, present and future.",
+          "onApprovedDesign": false,
+          "evidence": "“Thank you for believing in something we created,” Spruill said, as a tear slips his eye.",
+          "sourceKind": "news"
+        }
+      ],
+      "featuredQuoteId": "lonnie-spruill-jr-civil-rights-movement",
+      "noQuoteNote": null
+    }
+  ]
+}

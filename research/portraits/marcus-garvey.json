@@ -1,0 +1,14 @@
+{
+  "personId": "marcus-garvey",
+  "status": "accepted",
+  "file": "assets-src/portraits/original/marcus-garvey.jpg",
+  "sourcePage": "https://commons.wikimedia.org/wiki/File:Marcus_Garvey,_%22Provisional_President_of_Africa%22,_by_the_Keystone_View_Company.jpg",
+  "originalSource": "Library of Congress, Prints and Photographs Division, New York World-Telegram and the Sun Newspaper Photograph Collection, LC-DIG-ds-17264 (https://www.loc.gov/item/94509041/)",
+  "author": "Keystone View Company",
+  "date": "1920",
+  "license": "Public domain",
+  "licenseEvidence": "LOC record 94509041: Copyright by Keystone View Company; date stamped on verso Sep 8 1920; rights: No copyright renewal per Photoduplication Service 1993. Commons tag PD-US-1923.",
+  "credit": "Library of Congress, Prints and Photographs Division",
+  "notes": "Half length, seated at a desk, facing slightly toward screen right, suit, tie and badge; restored version on Commons. Apple Vision lifts him cleanly (face box about 1296 px). File on disk: the Commons 3840 px rendition (3840x5022) of the 4888x6392 restoration, fetched through the Commons imageinfo API at a standard thumbnail width because Wikimedia throttled original downloads (HTTP 429) during sourcing.",
+  "rejectReason": null
+}

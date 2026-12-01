@@ -1,0 +1,14 @@
+{
+  "personId": "james-weldon-johnson",
+  "status": "accepted",
+  "file": "assets-src/portraits/original/james-weldon-johnson.tif",
+  "sourcePage": "https://www.loc.gov/item/2004663098/",
+  "originalSource": "Library of Congress, Prints and Photographs Division, Carl Van Vechten Collection, LC-USZ62-42498 (digital ID cph.3a42816; Van Vechten number XVI B 5)",
+  "author": "Carl Van Vechten",
+  "date": "1932-12-03",
+  "license": "Public domain",
+  "licenseEvidence": "Commons template PD-Van Vechten, citing the Library of Congress: no known copyright restrictions; the restrictions on the collection expired in 1986 and the Library believes the images are in the public domain. The Library of Congress also released this portrait on Flickr Commons with No known copyright restrictions (Commons file (Portrait of James Weldon Johnson) (LOC) - Flickr - The Library of Congress.jpg). Gift of the Carl Van Vechten Estate, 1966.",
+  "credit": "Library of Congress, Prints and Photographs Division",
+  "notes": "Head and upper body, frontal, suit and tie, plain dark background: close to the approved mockup. File on disk: the LOC master TIFF (1068x1536, grayscale) from https://tile.loc.gov/storage-services/master/pnp/cph/3a40000/3a42000/3a42800/3a42816u.tif, larger than the Flickr copy (712x1024). Face box about 376 px. Note for the owner: the Van Vechten estate asks that his photographs not be cropped or colorized and that he be credited; that is a request, not a copyright restriction, and the halftone crop does not follow it. CC0 alternate without that request: National Portrait Gallery NPG.79.114, Doris Ulmann, c. 1925, gelatin silver print, 3016x4000 (soft focus, seated at a desk, looking down).",
+  "rejectReason": null
+}

@@ -1,0 +1,14 @@
+{
+  "personId": "thurgood-marshall",
+  "status": "accepted",
+  "file": "assets-src/portraits/original/thurgood-marshall.jpg",
+  "sourcePage": "https://commons.wikimedia.org/wiki/File:Thurgoodmarshall1967_(close_up_cropped).jpg",
+  "originalSource": "U.S. National Archives and Records Administration, NARA ID 2803441 (https://catalog.archives.gov/id/2803441)",
+  "author": "Yoichi R. Okamoto (White House photographer)",
+  "date": "1967-06-13",
+  "license": "Public domain",
+  "licenseEvidence": "Commons extmetadata LicenseShortName = Public domain; file page tag PD-USGov (work of a U.S. federal government employee in the course of official duties).",
+  "credit": "U.S. National Archives and Records Administration",
+  "notes": "Color, head and shoulders, glasses and mustache, suit and tie, light background, looking slightly toward screen left: close to the approved mockup. Close-up crop on Commons. Chosen over the Commons lead image (1976 portrait in robes, 1184x1488). File on disk: the Commons original, 1978x2642, SHA-1 verified against Commons. Fetched from the Internet Archive copy of the Commons file (snapshot 20260324190700) because Wikimedia rate-limited original downloads during sourcing.",
+  "rejectReason": null
+}

@@ -1,0 +1,110 @@
+{
+  "bayard-rustin": {
+    "note": "Full LOC frame: remove the man beside him at the left and end the print above his out of focus hand in the foreground.",
+    "erase": [
+      [-0.01, 0.15, 0.2, 0.15, 0.255, 0.4, 0.255, 0.56, 0.24, 0.6, 0.21, 0.62, 0.12, 0.675, 0.05, 0.715, -0.01, 0.745]
+    ],
+    "endAt": 0.78
+  },
+  "ella-baker": {
+    "note": "A light, soft photo: keep modeling in the bright face on dark garments and give the dark ink more to print.",
+    "contrast": 0.55,
+    "tone": { "light": { "white": 1, "gamma": 1 }, "dark": { "white": 1, "gamma": 0.65 } }
+  },
+  "ernest-everett-just": {
+    "note": "End the print above the laboratory apparatus and wires in front of him, and paint over the two upright rods that rise above them.",
+    "endAt": 0.52,
+    "fill": [
+      [0.388, 0.478, 0.404, 0.478, 0.404, 0.58, 0.388, 0.58],
+      [0.673, 0.474, 0.693, 0.474, 0.693, 0.58, 0.673, 0.58]
+    ]
+  },
+  "fannie-lou-hamer": {
+    "note": "Three-quarter view toward screen right put the face well right of center.",
+    "offsetX": -44
+  },
+  "fred-hampton": {
+    "note": "Remove a second person's face at the left edge, the microphone below and a pole at the top left. His raised hand stays.",
+    "erase": [
+      [0.22, -0.01, 0.335, -0.01, 0.325, 0.08, 0.305, 0.22, 0.22, 0.22],
+      [-0.01, 0.52, 0.1, 0.52, 0.155, 0.585, 0.155, 0.68, -0.01, 0.68],
+      [-0.01, 0.66, 0.2, 0.66, 0.27, 0.7, 0.29, 0.78, 0.27, 0.92, 0.2, 1.01, -0.01, 1.01]
+    ]
+  },
+  "gordon-parks": {
+    "note": "Remove his hand and pencil at the lower right edge; nudge the face toward the center.",
+    "offsetX": -24,
+    "erase": [
+      [0.62, 0.86, 0.74, 0.81, 0.93, 0.82, 0.96, 0.92, 0.93, 1.01, 0.62, 1.01]
+    ]
+  },
+  "gwendolyn-brooks": {
+    "note": "End the print above the typewriter.",
+    "endAt": 0.66
+  },
+  "harriet-tubman": {
+    "note": "The print is an oval vignette: keep only her figure (not the dark backdrop right of her shoulder) and end the print before the bottom of the oval.",
+    "keep": [
+      [0.335, 0.32, 0.36, 0.27, 0.42, 0.24, 0.5, 0.24, 0.565, 0.255, 0.605, 0.29, 0.625, 0.33, 0.628, 0.39, 0.605, 0.43, 0.598, 0.47, 0.625, 0.505, 0.66, 0.545, 0.69, 0.59, 0.715, 0.64, 0.73, 0.7, 0.74, 0.76, 0.72, 0.95, 0.24, 0.95, 0.245, 0.64, 0.27, 0.575, 0.31, 0.535, 0.36, 0.5, 0.345, 0.45, 0.33, 0.4]
+    ],
+    "endAt": 0.74
+  },
+  "jackie-robinson": {
+    "note": "End the print above the team script lettering on the jersey.",
+    "endAt": 0.505
+  },
+  "james-baldwin": {
+    "note": "A dark face beside a bright white shirt: lift the face midtones in both masks, lay a light tint under the figure in the dark mask so the white shirt and shoulders print on light garments, and end the print above the shadows under his sleeves and his forearms.",
+    "endAt": 0.575,
+    "contrast": 1,
+    "tone": { "light": { "black": 0.04, "white": 1, "gamma": 0.6 }, "dark": { "black": 0, "white": 1, "gamma": 1.7, "tint": 0.16 } }
+  },
+  "john-lewis": {
+    "note": "Contact sheet frame: keep only Lewis (not the man beside him or the microphone at the left), round off the top of his hair where the film frame cuts it, and size and center the profile head like the others.",
+    "keep": [
+      [0.48, 0.215, 0.5, 0.19, 0.53, 0.176, 0.57, 0.168, 0.62, 0.165, 0.67, 0.167, 0.71, 0.174, 0.745, 0.19, 0.77, 0.215, 0.8, 0.25, 1.01, 0.25, 1.01, 1.01, 0.32, 1.01, 0.33, 0.86, 0.36, 0.76, 0.4, 0.67, 0.43, 0.61, 0.445, 0.575, 0.43, 0.54, 0.41, 0.5, 0.4, 0.45, 0.405, 0.4, 0.41, 0.36, 0.42, 0.3, 0.43, 0.27, 0.445, 0.24]
+    ],
+    "scale": 0.82,
+    "offsetX": -40
+  },
+  "martin-luther-king-jr": {
+    "note": "Full LOC frame: end the print above his hands and the lectern, as on the approved mockup, and give the dark suit more light ink so the shoulders print on dark garments.",
+    "erase": [
+      [-0.01, 0.645, 0.13, 0.65, 0.2, 0.625, 0.27, 0.605, 0.33, 0.625, 0.4, 0.635, 0.47, 0.64, 0.53, 0.65, 0.6, 0.675, 0.66, 0.695, 0.75, 0.71, 0.9, 0.705, 1.01, 0.705, 1.01, 1.01, -0.01, 1.01]
+    ],
+    "endAt": 0.6,
+    "tone": { "light": { "black": 0, "gamma": 0.62 } }
+  },
+  "maya-angelou": {
+    "note": "Three-quarter view toward screen left put the face left of center.",
+    "offsetX": 24
+  },
+  "nelson-mandela": {
+    "note": "Remove a neighbor's sleeve and the bright gap beside his arm at the left edge of the group photo crop.",
+    "erase": [
+      [-0.01, 0.53, 0.07, 0.53, 0.125, 0.585, 0.115, 0.615, 0.08, 0.66, 0.075, 1.01, -0.01, 1.01]
+    ],
+    "offsetX": 24
+  },
+  "nikki-giovanni": {
+    "note": "End the print just above the university lettering on her sweatshirt, and keep modeling in the bright face and gray hair on dark garments.",
+    "endAt": 0.545,
+    "tone": { "light": { "white": 1, "gamma": 0.8 } }
+  },
+  "nina-simone": {
+    "note": "Remove a large plant leaf behind her shoulder and a white chair rail at the right.",
+    "erase": [
+      [0.74, 0.38, 1.01, 0.38, 1.01, 1.01, 0.805, 1.01, 0.795, 0.86, 0.8, 0.76, 0.815, 0.7, 0.815, 0.64, 0.8, 0.6, 0.77, 0.575, 0.74, 0.565]
+    ]
+  },
+  "shirley-chisholm": {
+    "note": "Vision's face box was tight on this photo, so the head printed larger than the others.",
+    "scale": 0.88
+  },
+  "sojourner-truth": {
+    "note": "Remove the carved chair finial beside her shoulder.",
+    "erase": [
+      [-0.01, 0.25, 0.31, 0.25, 0.325, 0.3, 0.338, 0.33, 0.315, 0.349, 0.289, 0.361, 0.274, 0.369, 0.263, 0.377, 0.252, 0.383, 0.241, 0.39, 0.23, 0.396, 0.205, 0.41, -0.01, 0.43]
+    ]
+  }
+}

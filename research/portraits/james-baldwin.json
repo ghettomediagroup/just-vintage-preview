@@ -1,0 +1,14 @@
+{
+  "personId": "james-baldwin",
+  "status": "accepted",
+  "file": "assets-src/portraits/original/james-baldwin.jpg",
+  "sourcePage": "https://commons.wikimedia.org/wiki/File:Jamesbaldwin.jpg",
+  "originalSource": "Library of Congress, Prints and Photographs Division, Carl Van Vechten Collection, LOT 12735 no. 84 (LC-DIG-van-5a51683; https://www.loc.gov/item/2004662552/)",
+  "author": "Carl Van Vechten",
+  "date": "1955-09-13",
+  "license": "Public domain",
+  "licenseEvidence": "Commons extmetadata LicenseShortName = Public domain; file page tag PD-Van Vechten: the restrictions on the Van Vechten collection expired in 1986 and the Library of Congress believes the images are in the public domain (category Library of Congress-no known copyright restrictions).",
+  "credit": "Library of Congress, Prints and Photographs Division, Carl Van Vechten Collection",
+  "notes": "Seated, half length, frontal, eyes on the camera, white polo shirt, soft drapery background; the direct gaze is the closest public domain match to the approved mockup. Framing hint: the head spans about x 29 to 56 percent and y 11 to 37 percent; the scan shows a dark print border on the right and bottom edges. Owner note: the Van Vechten estate asks that his photographs not be colorized or cropped and that he is credited. That is a request, not a license condition, but a halftone shirt print crops and recolors the photo. CC0 fallback with no such request: https://commons.wikimedia.org/wiki/File:Schrijver_James_Baldwin_presenteert_nieuw_boek_op_persconferentie_in_Americainho,_Bestanddeelnr_927-5828.jpg (Anefo, 1974), weaker because a microphone sits beside his chin. No other public domain Baldwin photo qualified: the Commons lead image is CC BY-SA 3.0 and the Library of Congress 1963 March on Washington frames are restricted. File on disk: the Commons original, 3712x5376, SHA-1 verified against Commons.",
+  "rejectReason": null
+}

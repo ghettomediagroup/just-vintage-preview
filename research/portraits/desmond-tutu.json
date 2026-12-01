@@ -1,0 +1,14 @@
+{
+  "personId": "desmond-tutu",
+  "status": "accepted",
+  "file": "assets-src/portraits/original/desmond-tutu.jpg",
+  "sourcePage": "https://commons.wikimedia.org/wiki/File:Aankomst_SG_Zuid-Afrikaanse_raad_van_Kerken,_Desmond_Tutu_op_Schiphol,_na_uitnodiging_Nederlandse_raad_van_Kerken,_Desmond_Tutu,_Bestanddeelnr_931-3829.jpg",
+  "originalSource": "Nationaal Archief (Netherlands), Fotocollectie Anefo, item 931-3829 (https://hdl.handle.net/10648/acf7742a-d0b4-102d-bcf8-003048976d84)",
+  "author": "Hans van Dijk, Anefo",
+  "date": "1981-03-19",
+  "license": "CC0",
+  "licenseEvidence": "Commons extmetadata LicenseShortName = CC0; file page tag CC-zero with the Anefo and Nationaal Archief source templates.",
+  "credit": "Nationaal Archief, Fotocollectie Anefo",
+  "notes": "Anefo caption: arrival at Schiphol of the general secretary of the South African Council of Churches, 19 March 1981. Close head and shoulders, broad smile, large glasses, clerical collar, pinstriped suit, plain gray background: a strong match for the approved mockup. Apple Vision lifts him cleanly (face box about 740 px). File on disk: the Commons 1920 px rendition (1920x2941) of the 2400x3676 original, fetched through the Commons imageinfo API at a standard thumbnail width because Wikimedia throttled original downloads (HTTP 429) during sourcing. Set aside: the Wikipedia lead image Archbishop-Tutu-medium.jpg, tagged PD-author on the strength of an email from his assistant rather than the photographer.",
+  "rejectReason": null
+}

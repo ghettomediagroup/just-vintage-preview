@@ -1,0 +1,79 @@
+.site {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  min-height: 100dvh;
+}
+
+.site-main {
+  flex: 1 0 auto;
+  /* Never let wide content push the page sideways on small phones. */
+  min-width: 0;
+  overflow-x: clip;
+}
+
+/* Programmatic focus target after navigation; it is not an interactive control. */
+.site-main:focus {
+  outline: none;
+}
+
+/* Page code loading on a first visit: keeps the footer in place, and the message waits before it shows. */
+.page-loading {
+  display: grid;
+  place-items: center;
+  min-height: 60vh;
+  min-height: 60svh;
+}
+.page-loading__text {
+  font-family: var(--font-serif);
+  font-size: 1.1rem;
+  font-style: italic;
+  color: var(--color-ink-muted);
+  opacity: 0;
+  animation: page-loading-in 0.3s ease 0.4s forwards;
+}
+@keyframes page-loading-in {
+  to {
+    opacity: 1;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .page-loading__text {
+    animation: none;
+    opacity: 1;
+  }
+}
+
+/* A thin bar under the header while the next page's code loads after a click (shown after a short pause). */
+.route-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 50;
+  width: 100%;
+  height: 3px;
+  background: var(--color-brick);
+  transform: scaleX(0);
+  transform-origin: left;
+  opacity: 0;
+  pointer-events: none;
+}
+.route-progress[data-active='true'] {
+  opacity: 1;
+  animation: route-progress-grow 8s cubic-bezier(0.1, 0.7, 0.3, 1) 0.15s forwards;
+}
+@keyframes route-progress-grow {
+  from {
+    transform: scaleX(0.08);
+  }
+  to {
+    transform: scaleX(0.92);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .route-progress[data-active='true'] {
+    animation: none;
+    transform: scaleX(1);
+    opacity: 0.6;
+  }
+}

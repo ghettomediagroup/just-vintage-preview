@@ -1,0 +1,14 @@
+{
+  "personId": "w-e-b-du-bois",
+  "status": "accepted",
+  "file": "assets-src/portraits/original/w-e-b-du-bois.jpg",
+  "sourcePage": "https://commons.wikimedia.org/wiki/File:W.E.B._Du_Bois_by_James_E._Purdy,_1907_(3x4).jpg",
+  "originalSource": "National Portrait Gallery, Smithsonian Institution (NPG.80.25; https://npg.si.edu/object/npg_NPG.80.25)",
+  "author": "James E. Purdy; restoration by Adam Cuerden",
+  "date": "1907",
+  "license": "Public domain",
+  "licenseEvidence": "Commons extmetadata LicenseShortName = Public domain; file page tag PD-US-expired (published before 1931). The National Portrait Gallery released the digital image under CC0, per the Commons description.",
+  "credit": "National Portrait Gallery, Smithsonian Institution",
+  "notes": "Gelatin silver print. Head and shoulders, three-quarter view, wing collar, plain light background; Commons featured restoration cropped to 3:4. The approved mockup shows the same look facing the other way. File on disk: the Commons original, 2808x3744, SHA-1 verified against Commons. Fetched from the Internet Archive copy of the Commons file (snapshot 20261008072842) because Wikimedia rate-limited original downloads during sourcing.",
+  "rejectReason": null
+}

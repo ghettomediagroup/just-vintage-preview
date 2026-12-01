@@ -1,0 +1,14 @@
+{
+  "personId": "tommie-smith",
+  "status": "rejected",
+  "file": null,
+  "sourcePage": null,
+  "originalSource": null,
+  "author": null,
+  "date": null,
+  "license": null,
+  "licenseEvidence": null,
+  "credit": null,
+  "notes": "Living person (born 1944, per Wikidata). Not researched further: the brief excludes living people. The Commons lead image is CC BY-SA 2.0 in any case.",
+  "rejectReason": "living person"
+}

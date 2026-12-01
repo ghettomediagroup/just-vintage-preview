@@ -1,0 +1,264 @@
+[
+  {
+    "id": "heritage-six",
+    "collection": "black-history",
+    "title": "Heritage Six",
+    "description": "The six designs that started the line: Baldwin, Douglass, Wells, Chisholm, King and Hamer.",
+    "image": {
+      "src": "/collections/heritage-six-800.webp",
+      "srcSet": "/collections/heritage-six-480.webp 480w, /collections/heritage-six-800.webp 800w, /collections/heritage-six-full.webp 1122w",
+      "width": 1122,
+      "height": 1402
+    },
+    "original": "design-kit/01_Black_History_Collection/01-Heritage-Six.png",
+    "personIds": [
+      "james-baldwin",
+      "frederick-douglass",
+      "ida-b-wells",
+      "shirley-chisholm",
+      "martin-luther-king-jr",
+      "fannie-lou-hamer"
+    ],
+    "alt": "Approved T-shirt mockups featuring James Baldwin, Frederick Douglass, Ida B. Wells, Shirley Chisholm, Martin Luther King Jr., and Fannie Lou Hamer, with a close-up of the inside collar print reading Just Vintage, Not Forgotten.",
+    "collarImage": "/collar/heritage-six.webp"
+  },
+  {
+    "id": "justice-and-activism",
+    "collection": "black-history",
+    "title": "Justice and Activism",
+    "description": "Organizers and thinkers who refused to wait for justice.",
+    "image": {
+      "src": "/collections/justice-and-activism-800.webp",
+      "srcSet": "/collections/justice-and-activism-480.webp 480w, /collections/justice-and-activism-800.webp 800w, /collections/justice-and-activism-full.webp 1122w",
+      "width": 1122,
+      "height": 1402
+    },
+    "original": "design-kit/01_Black_History_Collection/02-Justice-and-Activism.png",
+    "personIds": [
+      "malcolm-x",
+      "ella-baker",
+      "john-lewis",
+      "toni-morrison",
+      "audre-lorde",
+      "fred-hampton"
+    ],
+    "alt": "Approved T-shirt mockups featuring Malcolm X, Ella Baker, John Lewis, Toni Morrison, Audre Lorde, and Fred Hampton, with a close-up of the inside collar print reading Just Vintage, Not Forgotten.",
+    "collarImage": "/collar/justice-and-activism.webp"
+  },
+  {
+    "id": "arts-and-liberation",
+    "collection": "black-history",
+    "title": "Arts and Liberation",
+    "description": "Writers, singers and scholars who made freedom their subject.",
+    "image": {
+      "src": "/collections/arts-and-liberation-800.webp",
+      "srcSet": "/collections/arts-and-liberation-480.webp 480w, /collections/arts-and-liberation-800.webp 800w, /collections/arts-and-liberation-full.webp 1122w",
+      "width": 1122,
+      "height": 1402
+    },
+    "original": "design-kit/01_Black_History_Collection/03-Arts-and-Liberation.png",
+    "personIds": [
+      "rosa-parks",
+      "bayard-rustin",
+      "angela-davis",
+      "w-e-b-du-bois",
+      "nina-simone",
+      "sojourner-truth"
+    ],
+    "alt": "Approved T-shirt mockups featuring Rosa Parks, Bayard Rustin, Angela Davis, W. E. B. Du Bois, Nina Simone, and Sojourner Truth, with a close-up of the inside collar print reading Just Vintage, Not Forgotten.",
+    "collarImage": "/collar/arts-and-liberation.webp"
+  },
+  {
+    "id": "speaking-out",
+    "collection": "black-history",
+    "title": "Speaking Out",
+    "description": "People who told the truth out loud, at real cost.",
+    "image": {
+      "src": "/collections/speaking-out-800.webp",
+      "srcSet": "/collections/speaking-out-480.webp 480w, /collections/speaking-out-800.webp 800w, /collections/speaking-out-full.webp 1122w",
+      "width": 1122,
+      "height": 1402
+    },
+    "original": "design-kit/01_Black_History_Collection/04-Speaking-Out.png",
+    "personIds": [
+      "mamie-till-mobley",
+      "muhammad-ali",
+      "thurgood-marshall",
+      "nikki-giovanni",
+      "lorraine-hansberry",
+      "barbara-jordan"
+    ],
+    "alt": "Approved T-shirt mockups featuring Mamie Till-Mobley, Muhammad Ali, Thurgood Marshall, Nikki Giovanni, Lorraine Hansberry, and Barbara Jordan, with a close-up of the inside collar print reading Just Vintage, Not Forgotten.",
+    "collarImage": "/collar/speaking-out.webp"
+  },
+  {
+    "id": "breaking-barriers",
+    "collection": "black-history",
+    "title": "Breaking Barriers",
+    "description": "Athletes, aviators and astronauts who went first.",
+    "image": {
+      "src": "/collections/breaking-barriers-800.webp",
+      "srcSet": "/collections/breaking-barriers-480.webp 480w, /collections/breaking-barriers-800.webp 800w, /collections/breaking-barriers-full.webp 1122w",
+      "width": 1122,
+      "height": 1402
+    },
+    "original": "design-kit/01_Black_History_Collection/05-Breaking-Barriers.png",
+    "personIds": [
+      "jackie-robinson",
+      "arthur-ashe",
+      "tommie-smith",
+      "colin-kaepernick",
+      "bessie-coleman",
+      "mae-jemison"
+    ],
+    "alt": "Approved T-shirt mockups featuring Jackie Robinson, Arthur Ashe, Tommie Smith, Colin Kaepernick, Bessie Coleman, and Mae Jemison, with a close-up of the inside collar print reading Just Vintage, Not Forgotten.",
+    "collarImage": "/collar/breaking-barriers.webp"
+  },
+  {
+    "id": "art-and-resistance",
+    "collection": "black-history",
+    "title": "Art and Resistance",
+    "description": "Poets, photographers and performers who turned art into resistance.",
+    "image": {
+      "src": "/collections/art-and-resistance-800.webp",
+      "srcSet": "/collections/art-and-resistance-480.webp 480w, /collections/art-and-resistance-800.webp 800w, /collections/art-and-resistance-full.webp 1122w",
+      "width": 1122,
+      "height": 1402
+    },
+    "original": "design-kit/01_Black_History_Collection/06-Art-and-Resistance.png",
+    "personIds": [
+      "james-weldon-johnson",
+      "langston-hughes",
+      "maya-angelou",
+      "gwendolyn-brooks",
+      "gordon-parks",
+      "paul-robeson"
+    ],
+    "alt": "Approved T-shirt mockups featuring James Weldon Johnson, Langston Hughes, Maya Angelou, Gwendolyn Brooks, Gordon Parks, and Paul Robeson, with a close-up of the inside collar print reading Just Vintage, Not Forgotten.",
+    "collarImage": "/collar/art-and-resistance.webp"
+  },
+  {
+    "id": "justice-and-solidarity",
+    "collection": "black-history",
+    "title": "Justice and Solidarity",
+    "description": "Voices for justice, from Mississippi to South Africa.",
+    "image": {
+      "src": "/collections/justice-and-solidarity-800.webp",
+      "srcSet": "/collections/justice-and-solidarity-480.webp 480w, /collections/justice-and-solidarity-800.webp 800w, /collections/justice-and-solidarity-full.webp 1122w",
+      "width": 1122,
+      "height": 1402
+    },
+    "original": "design-kit/01_Black_History_Collection/07-Justice-and-Solidarity.png",
+    "personIds": [
+      "medgar-evers",
+      "a-philip-randolph",
+      "ruby-bridges",
+      "pauli-murray",
+      "septima-clark",
+      "desmond-tutu"
+    ],
+    "alt": "Approved T-shirt mockups featuring Medgar Evers, A. Philip Randolph, Ruby Bridges, Pauli Murray, Septima Clark, and Desmond Tutu, with a close-up of the inside collar print reading Just Vintage, Not Forgotten.",
+    "collarImage": "/collar/justice-and-solidarity.webp"
+  },
+  {
+    "id": "freedom-and-education",
+    "collection": "black-history",
+    "title": "Freedom and Education",
+    "description": "Liberators and educators who opened doors for others.",
+    "image": {
+      "src": "/collections/freedom-and-education-800.webp",
+      "srcSet": "/collections/freedom-and-education-480.webp 480w, /collections/freedom-and-education-800.webp 800w, /collections/freedom-and-education-full.webp 1122w",
+      "width": 1122,
+      "height": 1402
+    },
+    "original": "design-kit/01_Black_History_Collection/08-Freedom-and-Education.png",
+    "personIds": [
+      "harriet-tubman",
+      "mary-mcleod-bethune",
+      "mary-church-terrell",
+      "booker-t-washington",
+      "marcus-garvey",
+      "nelson-mandela"
+    ],
+    "alt": "Approved T-shirt mockups featuring Harriet Tubman, Mary McLeod Bethune, Mary Church Terrell, Booker T. Washington, Marcus Garvey, and Nelson Mandela, with a close-up of the inside collar print reading Just Vintage, Not Forgotten.",
+    "collarImage": "/collar/freedom-and-education.webp"
+  },
+  {
+    "id": "omega-psi-phi-four-founders",
+    "collection": "divine-nine",
+    "title": "Omega Psi Phi Founders",
+    "description": "The four founders of Omega Psi Phi, founded in 1911 at Howard University, in royal purple and old gold.",
+    "image": {
+      "src": "/collections/omega-psi-phi-four-founders-800.webp",
+      "srcSet": "/collections/omega-psi-phi-four-founders-480.webp 480w, /collections/omega-psi-phi-four-founders-800.webp 800w, /collections/omega-psi-phi-four-founders-full.webp 1216w",
+      "width": 1216,
+      "height": 1293
+    },
+    "original": "design-kit/02_Divine_Nine_Founders/01-Omega-Psi-Phi-Four-Founders.png",
+    "personIds": [
+      "edgar-amos-love",
+      "oscar-james-cooper",
+      "frank-coleman",
+      "ernest-everett-just"
+    ],
+    "organizationIds": [
+      "omega-psi-phi"
+    ],
+    "alt": "Approved T-shirt mockups featuring Edgar Amos Love, Oscar James Cooper, Frank Coleman, and Ernest Everett Just, with a close-up of the inside collar print reading Just Vintage, Not Forgotten.",
+    "collarImage": "/collar/omega-psi-phi-four-founders.webp"
+  },
+  {
+    "id": "alpha-kappa-and-delta",
+    "collection": "divine-nine",
+    "title": "Alpha, Kappa and Delta Founders",
+    "description": "Founders of Alpha Phi Alpha, Alpha Kappa Alpha, Kappa Alpha Psi and Delta Sigma Theta.",
+    "image": {
+      "src": "/collections/alpha-kappa-and-delta-800.webp",
+      "srcSet": "/collections/alpha-kappa-and-delta-480.webp 480w, /collections/alpha-kappa-and-delta-800.webp 800w, /collections/alpha-kappa-and-delta-full.webp 1230w",
+      "width": 1230,
+      "height": 1278
+    },
+    "original": "design-kit/02_Divine_Nine_Founders/02-Alpha-Kappa-and-Delta.png",
+    "personIds": [
+      "henry-arthur-callis",
+      "ethel-hedgeman-lyle",
+      "elder-watson-diggs",
+      "bertha-pitts-campbell"
+    ],
+    "organizationIds": [
+      "alpha-phi-alpha",
+      "alpha-kappa-alpha",
+      "kappa-alpha-psi",
+      "delta-sigma-theta"
+    ],
+    "alt": "Approved T-shirt mockups featuring Henry Arthur Callis, Ethel Hedgeman Lyle, Elder Watson Diggs, and Bertha Pitts Campbell, with a close-up of the inside collar print reading Just Vintage, Not Forgotten.",
+    "collarImage": "/collar/alpha-kappa-and-delta.webp"
+  },
+  {
+    "id": "sigma-zeta-and-iota",
+    "collection": "divine-nine",
+    "title": "Sigma, Zeta and Iota Founders",
+    "description": "Founders of Phi Beta Sigma, Zeta Phi Beta, Sigma Gamma Rho and Iota Phi Theta.",
+    "image": {
+      "src": "/collections/sigma-zeta-and-iota-800.webp",
+      "srcSet": "/collections/sigma-zeta-and-iota-480.webp 480w, /collections/sigma-zeta-and-iota-800.webp 800w, /collections/sigma-zeta-and-iota-full.webp 1199w",
+      "width": 1199,
+      "height": 1312
+    },
+    "original": "design-kit/02_Divine_Nine_Founders/03-Sigma-Zeta-and-Iota.png",
+    "personIds": [
+      "a-langston-taylor",
+      "arizona-cleaver-stemons",
+      "mary-lou-allison-gardner-little",
+      "lonnie-spruill-jr"
+    ],
+    "organizationIds": [
+      "phi-beta-sigma",
+      "zeta-phi-beta",
+      "sigma-gamma-rho",
+      "iota-phi-theta"
+    ],
+    "alt": "Approved T-shirt mockups featuring A. Langston Taylor, Arizona Cleaver Stemons, Mary Lou Allison Gardner Little, and Lonnie Spruill Jr., with a close-up of the inside collar print reading Just Vintage, Not Forgotten.",
+    "collarImage": "/collar/sigma-zeta-and-iota.webp"
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "personId": "sojourner-truth",
+  "status": "accepted",
+  "file": "assets-src/portraits/original/sojourner-truth.jpg",
+  "sourcePage": "https://commons.wikimedia.org/wiki/File:Unidentified_Artist_-_Sojourner_Truth_-_Google_Art_Project.jpg",
+  "originalSource": "National Portrait Gallery, Smithsonian Institution (NPG.78.207), via Google Arts and Culture",
+  "author": "Unidentified photographer",
+  "date": "1864",
+  "license": "Public domain",
+  "licenseEvidence": "Commons extmetadata LicenseShortName = Public domain; file page tag PD-Art (an 1864 photograph, public domain in the United States).",
+  "credit": "National Portrait Gallery, Smithsonian Institution",
+  "notes": "Albumen silver carte de visite with the printed caption I Sell the Shadow to Support the Substance. Seated three-quarter length with knitting; glasses, white cap and shawl, eyes on the camera, as on the approved mockup. The subject is small in the frame, so the pipeline needs a tight crop. Framing hint: the head spans about x 33 to 52 percent and y 16 to 30 percent (roughly 830px tall); the caption sits below 88 percent. Chosen over the Commons lead image (Randall Studio, about 1870, no glasses, busy background). File on disk: the Commons original, 4860x7485, SHA-1 verified against Commons. Fetched from the Internet Archive copy of the Commons file (snapshot 20250805080509) because Wikimedia rate-limited original downloads during sourcing.",
+  "rejectReason": null
+}

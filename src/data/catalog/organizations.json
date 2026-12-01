@@ -1,0 +1,259 @@
+[
+  {
+    "id": "alpha-phi-alpha",
+    "name": "Alpha Phi Alpha",
+    "legalName": "Alpha Phi Alpha Fraternity, Inc.",
+    "kind": "fraternity",
+    "palette": [
+      {
+        "name": "Old Gold",
+        "hex": "#B8860B"
+      },
+      {
+        "name": "Black",
+        "hex": "#000000"
+      }
+    ],
+    "signatureGarmentId": "washed-black",
+    "inkPreference": [
+      "old-gold",
+      "ink-black"
+    ],
+    "foundingYear": 1906,
+    "greekLetters": "ΑΦΑ",
+    "historySourceUrl": "https://www.nphchq.com/our-history/",
+    "foundingDate": "1906-12-04",
+    "foundedAt": "Cornell University, Ithaca, New York",
+    "founderGroupName": "Seven Jewels",
+    "officialSiteUrl": "https://apa1906.net/",
+    "founderRosterUrl": "https://apa1906.net/our-history/"
+  },
+  {
+    "id": "alpha-kappa-alpha",
+    "name": "Alpha Kappa Alpha",
+    "legalName": "Alpha Kappa Alpha Sorority, Incorporated",
+    "kind": "sorority",
+    "palette": [
+      {
+        "name": "Salmon Pink",
+        "hex": "#F3B0B1"
+      },
+      {
+        "name": "Apple Green",
+        "hex": "#A8DA61"
+      }
+    ],
+    "signatureGarmentId": "salmon-pink",
+    "inkPreference": [
+      "aka-green",
+      "aka-pink"
+    ],
+    "foundingYear": 1908,
+    "greekLetters": "ΑΚΑ",
+    "historySourceUrl": "https://www.nphchq.com/our-history/",
+    "foundingDate": "1908-01-15",
+    "foundedAt": "Howard University, Washington, D.C.",
+    "officialSiteUrl": "https://aka1908.com/",
+    "founderRosterUrl": "https://aka1908.com/about/our-founders/"
+  },
+  {
+    "id": "kappa-alpha-psi",
+    "name": "Kappa Alpha Psi",
+    "legalName": "Kappa Alpha Psi Fraternity, Inc.",
+    "kind": "fraternity",
+    "palette": [
+      {
+        "name": "Crimson",
+        "hex": "#70110C"
+      },
+      {
+        "name": "Cream",
+        "hex": "#F2EBD7"
+      }
+    ],
+    "signatureGarmentId": "cardinal",
+    "inkPreference": [
+      "cream",
+      "crimson-ink"
+    ],
+    "foundingYear": 1911,
+    "greekLetters": "ΚΑΨ",
+    "historySourceUrl": "https://www.nphchq.com/our-history/",
+    "foundingDate": "1911-01-05",
+    "foundedAt": "Indiana University, Bloomington, Indiana",
+    "officialSiteUrl": "https://www.kappaalphapsi1911.com/",
+    "founderRosterUrl": "https://www.kappaalphapsi1911.com/founders/"
+  },
+  {
+    "id": "omega-psi-phi",
+    "name": "Omega Psi Phi",
+    "legalName": "Omega Psi Phi Fraternity, Inc.",
+    "kind": "fraternity",
+    "palette": [
+      {
+        "name": "Royal Purple",
+        "hex": "#6D2077"
+      },
+      {
+        "name": "Old Gold",
+        "hex": "#B7A57A"
+      }
+    ],
+    "signatureGarmentId": "royal-purple",
+    "inkPreference": [
+      "old-gold",
+      "royal-purple-ink"
+    ],
+    "founderRosterUrl": "https://oppf.org/about-omega/",
+    "foundingYear": 1911,
+    "greekLetters": "ΩΨΦ",
+    "historySourceUrl": "https://www.nphchq.com/our-history/",
+    "portraitInkPreference": [
+      "old-gold"
+    ],
+    "foundingDate": "1911-11-17",
+    "foundedAt": "Howard University, Washington, D.C.",
+    "officialSiteUrl": "https://oppf.org/"
+  },
+  {
+    "id": "delta-sigma-theta",
+    "name": "Delta Sigma Theta",
+    "legalName": "Delta Sigma Theta Sorority, Incorporated",
+    "kind": "sorority",
+    "palette": [
+      {
+        "name": "Crimson",
+        "hex": "#910811"
+      },
+      {
+        "name": "Deep Cream",
+        "hex": "#F2DAB2"
+      }
+    ],
+    "signatureGarmentId": "crimson",
+    "inkPreference": [
+      "cream",
+      "crimson-ink"
+    ],
+    "foundingYear": 1913,
+    "greekLetters": "ΔΣΘ",
+    "historySourceUrl": "https://www.nphchq.com/our-history/",
+    "foundingDate": "1913-01-13",
+    "foundedAt": "Howard University, Washington, D.C.",
+    "officialSiteUrl": "https://www.deltasigmatheta.org/",
+    "founderRosterUrl": "https://www.deltasigmatheta.org/about-delta/"
+  },
+  {
+    "id": "phi-beta-sigma",
+    "name": "Phi Beta Sigma",
+    "legalName": "Phi Beta Sigma Fraternity, Inc.",
+    "kind": "fraternity",
+    "palette": [
+      {
+        "name": "Royal Blue",
+        "hex": "#164F90"
+      },
+      {
+        "name": "Pure White",
+        "hex": "#FFFFFF"
+      }
+    ],
+    "signatureGarmentId": "royal-blue",
+    "inkPreference": [
+      "white",
+      "royal-blue-ink"
+    ],
+    "foundingYear": 1914,
+    "greekLetters": "ΦΒΣ",
+    "historySourceUrl": "https://www.nphchq.com/our-history/",
+    "foundingDate": "1914-01-09",
+    "foundedAt": "Howard University, Washington, D.C.",
+    "officialSiteUrl": "https://phibetasigma1914.org/",
+    "founderRosterUrl": "https://phibetasigma1914.org/our-founders/"
+  },
+  {
+    "id": "zeta-phi-beta",
+    "name": "Zeta Phi Beta",
+    "legalName": "Zeta Phi Beta Sorority, Incorporated",
+    "kind": "sorority",
+    "palette": [
+      {
+        "name": "Royal Blue",
+        "hex": "#1F3F99"
+      },
+      {
+        "name": "Pure White",
+        "hex": "#FFFFFF"
+      }
+    ],
+    "signatureGarmentId": "bone",
+    "inkPreference": [
+      "royal-blue-ink",
+      "white"
+    ],
+    "foundingYear": 1920,
+    "greekLetters": "ΖΦΒ",
+    "historySourceUrl": "https://www.nphchq.com/our-history/",
+    "foundingDate": "1920-01-16",
+    "foundedAt": "Howard University, Washington, D.C.",
+    "founderGroupName": "Five Pearls",
+    "officialSiteUrl": "https://zphib1920.org/",
+    "founderRosterUrl": "https://zphib1920.org/about/founders-first-initiates/"
+  },
+  {
+    "id": "sigma-gamma-rho",
+    "name": "Sigma Gamma Rho",
+    "legalName": "Sigma Gamma Rho Sorority, Inc.",
+    "kind": "sorority",
+    "palette": [
+      {
+        "name": "Royal Blue",
+        "hex": "#2041A5"
+      },
+      {
+        "name": "Gold",
+        "hex": "#DFB136"
+      }
+    ],
+    "signatureGarmentId": "royal-blue",
+    "inkPreference": [
+      "gold",
+      "royal-blue-ink"
+    ],
+    "officialSiteUrl": "https://sgrho1922.org/",
+    "foundingYear": 1922,
+    "greekLetters": "ΣΓΡ",
+    "historySourceUrl": "https://www.nphchq.com/our-history/",
+    "foundingDate": "1922-11-12",
+    "foundedAt": "Butler University, Indianapolis, Indiana",
+    "founderRosterUrl": "https://sgrho1922.org/our-founders/"
+  },
+  {
+    "id": "iota-phi-theta",
+    "name": "Iota Phi Theta",
+    "legalName": "Iota Phi Theta Fraternity, Incorporated",
+    "kind": "fraternity",
+    "palette": [
+      {
+        "name": "Charcoal Brown",
+        "hex": "#363531"
+      },
+      {
+        "name": "Gilded Gold",
+        "hex": "#AF8837"
+      }
+    ],
+    "signatureGarmentId": "chocolate",
+    "inkPreference": [
+      "gold",
+      "iota-brown"
+    ],
+    "foundingYear": 1963,
+    "greekLetters": "ΙΦΘ",
+    "historySourceUrl": "https://www.nphchq.com/our-history/",
+    "foundingDate": "1963-09-19",
+    "foundedAt": "Morgan State College (now Morgan State University), Baltimore, Maryland",
+    "officialSiteUrl": "https://iotaphitheta.org/",
+    "founderRosterUrl": "https://iotaphitheta.org/founders/"
+  }
+]

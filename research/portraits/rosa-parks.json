@@ -1,0 +1,14 @@
+{
+  "personId": "rosa-parks",
+  "status": "accepted",
+  "file": "assets-src/portraits/original/rosa-parks.jpg",
+  "sourcePage": "https://commons.wikimedia.org/wiki/File:Rosa_Parks,_November_1956_(cropped).jpg",
+  "originalSource": "Library of Congress, Prints and Photographs Division, Visual Materials from the Rosa Parks Papers, LOT 15045 no. 9 (LC-DIG-ppmsca-38464; https://www.loc.gov/item/2015645700/)",
+  "author": "Unknown",
+  "date": "1956-11",
+  "license": "Public domain",
+  "licenseEvidence": "Commons extmetadata LicenseShortName = Public domain; file page tag PD-US-not renewed. Commons cites printings on 24 May 1957 (The Call, Kansas City) and 19 June 1957 (The Morning Call, Paterson) and a search of the 1983 to 1985 renewal records that found no renewal for photographs of Rosa Parks. The Library of Congress record itself carries the general Rosa Parks Papers advisory: Publication may be restricted.",
+  "credit": "Library of Congress, Prints and Photographs Division",
+  "notes": "Studio-style head and shoulders, frontal, slight smile, hair up, no glasses, plain light background. The approved mockup shows her with glasses in three-quarter view. The well-known 1955 U.S. Information Agency photo is no longer on Commons, and the AP fingerprinting photo (PD-US-no notice) shows her looking down. File on disk: the Commons original, 2349x3560, SHA-1 verified against Commons. Fetched from the Internet Archive copy of the Commons file (snapshot 20260805020614) because Wikimedia rate-limited original downloads during sourcing.",
+  "rejectReason": null
+}

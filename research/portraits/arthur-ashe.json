@@ -1,0 +1,14 @@
+{
+  "personId": "arthur-ashe",
+  "status": "rejected",
+  "file": "assets-src/portraits/original/arthur-ashe.tif",
+  "sourcePage": "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101454031-img",
+  "originalSource": "National Library of Medicine, Digital Collections, NLM ID 101454031: poster published by the National Heart, Lung, and Blood Institute (also on Wikimedia Commons as File:Arthur Ashe c-00666.jpg)",
+  "author": "National Heart, Lung, and Blood Institute (photographer not credited)",
+  "date": "1970s (NLM catalog date 197-?)",
+  "license": "Public domain",
+  "licenseEvidence": "NLM record: The National Library of Medicine believes this item to be in the public domain (Creative Commons Public Domain Mark 1.0). Published by the National Heart, Lung, and Blood Institute, a U.S. government agency. Commons copy tagged PD-USGov-HHS-NIH.",
+  "credit": "National Library of Medicine",
+  "notes": "Health poster titled The ball's in your court: black and white photo of Ashe from the chest up, aviator glasses, facing the camera, holding a CPPT booklet at lower right, with a red title band above and a band at the bottom. High-contrast photomechanical reproduction. Apple Vision lifts Ashe together with the booklet (face box about 629 px); the head and shoulders frame sits clear of the poster text and the booklet falls in the lower fade. File on disk: the NLM master TIFF (2124x2934, uncompressed RGB) from https://collections.nlm.nih.gov/master/nlm:nlmuid-101454031-img. Rejected alternates: Arthur Ashe in the 1966 (cropped) and Arthur Ashe 1964 (both CC BY 4.0), Arthur Ashe (cropped) (CC BY-SA 3.0 nl); the CC0 Nationaal Archief photo from 1975 is a distant action shot.",
+  "rejectReason": "Portrait QA: the only public domain source is a high-contrast health poster. Ashe holds a booklet with printed text (Partners in Research, Your Study Medication and Meals) across his chest and up to his shoulder, so no crop, fade or erase removes it without cutting through his body, and the photomechanical reproduction posterizes his face (on dark garments his hair drops out entirely). Not good enough to print; the preview falls back to the type-only layout with the approved mockup as the style reference."
+}

@@ -1,0 +1,14 @@
+{
+  "personId": "bayard-rustin",
+  "status": "accepted",
+  "file": "assets-src/portraits/original/bayard-rustin.jpg",
+  "sourcePage": "https://www.loc.gov/item/2003688133/",
+  "originalSource": "Library of Congress, Prints and Photographs Division, U.S. News & World Report Magazine Photograph Collection (LC-DIG-ppmsc-01272; https://www.loc.gov/item/2003688133/)",
+  "author": "Warren K. Leffler (U.S. News & World Report)",
+  "date": "1963-08-27",
+  "license": "Public domain",
+  "licenseEvidence": "Library of Congress rights advisory on record 2003688133: No known restrictions on publication (U.S. News & World Report Magazine Photograph Collection). The Commons crop of this photograph (File:BayardRustinAug1963-LibraryOfCongress_crop.jpg) carries LicenseShortName = Public domain and the file page tag PD-USNWR.",
+  "credit": "Library of Congress, Prints and Photographs Division",
+  "notes": "At a news briefing on the March on Washington, Statler Hotel (LOC title). Half length, seated at a table, glasses, looking toward screen left, a March on Washington button on his lapel; the approved mockup looks up toward screen right. Another man sits close beside him at the left edge and his own out of focus hand reaches toward the camera at lower left: Apple Vision lifts both men as one subject, so scripts/portrait-framing.json erases the other man and fades the print out above the hand (face box about 611 px). File on disk: the full LOC master TIFF (https://tile.loc.gov/storage-services/master/pnp/ppmsc/01200/01272u.tif, 1686x2680, 8-bit grayscale, SHA-1 10a2f1736e4185e124144d41a7b10603647f140e), saved as a grayscale JPEG at quality 95 and full size with no other change. Portrait QA replaced the earlier file, the Commons head and shoulders crop (1146x1349), because that crop ends just below the shoulders, so at the collection face size the print stopped short.",
+  "rejectReason": null
+}

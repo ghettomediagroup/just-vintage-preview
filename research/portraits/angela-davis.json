@@ -1,0 +1,14 @@
+{
+  "personId": "angela-davis",
+  "status": "rejected",
+  "file": null,
+  "sourcePage": null,
+  "originalSource": null,
+  "author": null,
+  "date": null,
+  "license": null,
+  "licenseEvidence": null,
+  "credit": null,
+  "notes": "Not researched further: the brief excludes living people.",
+  "rejectReason": "living person"
+}

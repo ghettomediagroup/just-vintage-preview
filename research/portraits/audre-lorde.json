@@ -1,0 +1,14 @@
+{
+  "personId": "audre-lorde",
+  "status": "rejected",
+  "file": null,
+  "sourcePage": "https://commons.wikimedia.org/wiki/File:Audre_Lorde,_1970%E2%80%931978.jpg",
+  "originalSource": "Library of Congress, Prints and Photographs Division, BIOG FILE (LC-DIG-ds-17430; https://www.loc.gov/item/2024643033/)",
+  "author": "Eric Stephen Jacobs",
+  "date": "between 1970 and 1978",
+  "license": null,
+  "licenseEvidence": "Commons tags the file Library of Congress-no known copyright restrictions, quoting the record's rights advisory at upload time. The live Library of Congress record (checked 2026-11-30, new and legacy endpoints) now reads: Publication may be restricted. The photo is a publisher's publicity print credited to the photographer.",
+  "credit": null,
+  "notes": "Every other photo of her on Commons is CC BY or CC BY-SA. The Library of Congress search found nothing else. A licensed portrait, or a rights clearance for this print, would be needed.",
+  "rejectReason": "No verifiable public domain or CC0 photograph: the only candidate's Library of Congress rights advisory now says publication may be restricted."
+}

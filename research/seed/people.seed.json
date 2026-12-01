@@ -1,0 +1,742 @@
+[
+  {
+    "id": "james-baldwin",
+    "displayName": "James Baldwin",
+    "collection": "black-history",
+    "bio": "",
+    "defaultGarmentId": "sand",
+    "mockup": {
+      "collageId": "heritage-six",
+      "slot": 0,
+      "image": "/mockups/james-baldwin.webp"
+    }
+  },
+  {
+    "id": "frederick-douglass",
+    "displayName": "Frederick Douglass",
+    "collection": "black-history",
+    "bio": "",
+    "defaultGarmentId": "washed-black",
+    "mockup": {
+      "collageId": "heritage-six",
+      "slot": 1,
+      "image": "/mockups/frederick-douglass.webp"
+    }
+  },
+  {
+    "id": "ida-b-wells",
+    "displayName": "Ida B. Wells",
+    "collection": "black-history",
+    "bio": "",
+    "defaultGarmentId": "sand",
+    "mockup": {
+      "collageId": "heritage-six",
+      "slot": 2,
+      "image": "/mockups/ida-b-wells.webp"
+    }
+  },
+  {
+    "id": "shirley-chisholm",
+    "displayName": "Shirley Chisholm",
+    "collection": "black-history",
+    "bio": "",
+    "defaultGarmentId": "wine",
+    "mockup": {
+      "collageId": "heritage-six",
+      "slot": 3,
+      "image": "/mockups/shirley-chisholm.webp"
+    }
+  },
+  {
+    "id": "martin-luther-king-jr",
+    "displayName": "Martin Luther King Jr.",
+    "collection": "black-history",
+    "bio": "",
+    "defaultGarmentId": "navy",
+    "mockup": {
+      "collageId": "heritage-six",
+      "slot": 4,
+      "image": "/mockups/martin-luther-king-jr.webp"
+    }
+  },
+  {
+    "id": "fannie-lou-hamer",
+    "displayName": "Fannie Lou Hamer",
+    "collection": "black-history",
+    "bio": "",
+    "defaultGarmentId": "olive",
+    "mockup": {
+      "collageId": "heritage-six",
+      "slot": 5,
+      "image": "/mockups/fannie-lou-hamer.webp"
+    }
+  },
+  {
+    "id": "malcolm-x",
+    "displayName": "Malcolm X",
+    "collection": "black-history",
+    "bio": "",
+    "defaultGarmentId": "washed-black",
+    "mockup": {
+      "collageId": "justice-and-activism",
+      "slot": 0,
+      "image": "/mockups/malcolm-x.webp"
+    }
+  },
+  {
+    "id": "ella-baker",
+    "displayName": "Ella Baker",
+    "collection": "black-history",
+    "bio": "",
+    "defaultGarmentId": "sand",
+    "mockup": {
+      "collageId": "justice-and-activism",
+      "slot": 1,
+      "image": "/mockups/ella-baker.webp"
+    }
+  },
+  {
+    "id": "john-lewis",
+    "displayName": "John Lewis",
+    "collection": "black-history",
+    "bio": "",
+    "defaultGarmentId": "wine",
+    "mockup": {
+      "collageId": "justice-and-activism",
+      "slot": 2,
+      "image": "/mockups/john-lewis.webp"
+    }
+  },
+  {
+    "id": "toni-morrison",
+    "displayName": "Toni Morrison",
+    "collection": "black-history",
+    "bio": "",
+    "defaultGarmentId": "plum",
+    "mockup": {
+      "collageId": "justice-and-activism",
+      "slot": 3,
+      "image": "/mockups/toni-morrison.webp"
+    }
+  },
+  {
+    "id": "audre-lorde",
+    "displayName": "Audre Lorde",
+    "collection": "black-history",
+    "bio": "",
+    "defaultGarmentId": "navy",
+    "mockup": {
+      "collageId": "justice-and-activism",
+      "slot": 4,
+      "image": "/mockups/audre-lorde.webp"
+    }
+  },
+  {
+    "id": "fred-hampton",
+    "displayName": "Fred Hampton",
+    "collection": "black-history",
+    "bio": "",
+    "defaultGarmentId": "olive",
+    "mockup": {
+      "collageId": "justice-and-activism",
+      "slot": 5,
+      "image": "/mockups/fred-hampton.webp"
+    }
+  },
+  {
+    "id": "rosa-parks",
+    "displayName": "Rosa Parks",
+    "collection": "black-history",
+    "bio": "",
+    "defaultGarmentId": "sand",
+    "mockup": {
+      "collageId": "arts-and-liberation",
+      "slot": 0,
+      "image": "/mockups/rosa-parks.webp"
+    }
+  },
+  {
+    "id": "bayard-rustin",
+    "displayName": "Bayard Rustin",
+    "collection": "black-history",
+    "bio": "",
+    "defaultGarmentId": "washed-black",
+    "mockup": {
+      "collageId": "arts-and-liberation",
+      "slot": 1,
+      "image": "/mockups/bayard-rustin.webp"
+    }
+  },
+  {
+    "id": "angela-davis",
+    "displayName": "Angela Davis",
+    "collection": "black-history",
+    "bio": "",
+    "defaultGarmentId": "wine",
+    "mockup": {
+      "collageId": "arts-and-liberation",
+      "slot": 2,
+      "image": "/mockups/angela-davis.webp"
+    }
+  },
+  {
+    "id": "w-e-b-du-bois",
+    "displayName": "W. E. B. Du Bois",
+    "collection": "black-history",
+    "bio": "",
+    "defaultGarmentId": "navy",
+    "mockup": {
+      "collageId": "arts-and-liberation",
+      "slot": 3,
+      "image": "/mockups/w-e-b-du-bois.webp"
+    }
+  },
+  {
+    "id": "nina-simone",
+    "displayName": "Nina Simone",
+    "collection": "black-history",
+    "bio": "",
+    "defaultGarmentId": "spruce",
+    "mockup": {
+      "collageId": "arts-and-liberation",
+      "slot": 4,
+      "image": "/mockups/nina-simone.webp"
+    }
+  },
+  {
+    "id": "sojourner-truth",
+    "displayName": "Sojourner Truth",
+    "collection": "black-history",
+    "bio": "",
+    "defaultGarmentId": "chocolate",
+    "mockup": {
+      "collageId": "arts-and-liberation",
+      "slot": 5,
+      "image": "/mockups/sojourner-truth.webp"
+    }
+  },
+  {
+    "id": "mamie-till-mobley",
+    "displayName": "Mamie Till-Mobley",
+    "collection": "black-history",
+    "bio": "",
+    "defaultGarmentId": "sand",
+    "mockup": {
+      "collageId": "speaking-out",
+      "slot": 0,
+      "image": "/mockups/mamie-till-mobley.webp"
+    },
+    "featuredQuoteId": "mamie-till-mobley-let-the-people-see"
+  },
+  {
+    "id": "muhammad-ali",
+    "displayName": "Muhammad Ali",
+    "collection": "black-history",
+    "bio": "",
+    "defaultGarmentId": "washed-black",
+    "mockup": {
+      "collageId": "speaking-out",
+      "slot": 1,
+      "image": "/mockups/muhammad-ali.webp"
+    }
+  },
+  {
+    "id": "thurgood-marshall",
+    "displayName": "Thurgood Marshall",
+    "collection": "black-history",
+    "bio": "",
+    "defaultGarmentId": "wine",
+    "mockup": {
+      "collageId": "speaking-out",
+      "slot": 2,
+      "image": "/mockups/thurgood-marshall.webp"
+    }
+  },
+  {
+    "id": "nikki-giovanni",
+    "displayName": "Nikki Giovanni",
+    "collection": "black-history",
+    "bio": "",
+    "defaultGarmentId": "navy",
+    "mockup": {
+      "collageId": "speaking-out",
+      "slot": 3,
+      "image": "/mockups/nikki-giovanni.webp"
+    },
+    "featuredQuoteId": "nikki-giovanni-good-time-for-the-truth"
+  },
+  {
+    "id": "lorraine-hansberry",
+    "displayName": "Lorraine Hansberry",
+    "collection": "black-history",
+    "bio": "",
+    "defaultGarmentId": "spruce",
+    "mockup": {
+      "collageId": "speaking-out",
+      "slot": 4,
+      "image": "/mockups/lorraine-hansberry.webp"
+    }
+  },
+  {
+    "id": "barbara-jordan",
+    "displayName": "Barbara Jordan",
+    "collection": "black-history",
+    "bio": "",
+    "defaultGarmentId": "olive",
+    "mockup": {
+      "collageId": "speaking-out",
+      "slot": 5,
+      "image": "/mockups/barbara-jordan.webp"
+    }
+  },
+  {
+    "id": "jackie-robinson",
+    "displayName": "Jackie Robinson",
+    "collection": "black-history",
+    "bio": "",
+    "defaultGarmentId": "sand",
+    "mockup": {
+      "collageId": "breaking-barriers",
+      "slot": 0,
+      "image": "/mockups/jackie-robinson.webp"
+    }
+  },
+  {
+    "id": "arthur-ashe",
+    "displayName": "Arthur Ashe",
+    "collection": "black-history",
+    "bio": "",
+    "defaultGarmentId": "washed-black",
+    "mockup": {
+      "collageId": "breaking-barriers",
+      "slot": 1,
+      "image": "/mockups/arthur-ashe.webp"
+    }
+  },
+  {
+    "id": "tommie-smith",
+    "displayName": "Tommie Smith",
+    "collection": "black-history",
+    "bio": "",
+    "defaultGarmentId": "wine",
+    "mockup": {
+      "collageId": "breaking-barriers",
+      "slot": 2,
+      "image": "/mockups/tommie-smith.webp"
+    }
+  },
+  {
+    "id": "colin-kaepernick",
+    "displayName": "Colin Kaepernick",
+    "collection": "black-history",
+    "bio": "",
+    "defaultGarmentId": "navy",
+    "mockup": {
+      "collageId": "breaking-barriers",
+      "slot": 3,
+      "image": "/mockups/colin-kaepernick.webp"
+    }
+  },
+  {
+    "id": "bessie-coleman",
+    "displayName": "Bessie Coleman",
+    "collection": "black-history",
+    "bio": "",
+    "defaultGarmentId": "spruce",
+    "mockup": {
+      "collageId": "breaking-barriers",
+      "slot": 4,
+      "image": "/mockups/bessie-coleman.webp"
+    },
+    "featuredQuoteId": "bessie-coleman-air-free-from-prejudices"
+  },
+  {
+    "id": "mae-jemison",
+    "displayName": "Mae Jemison",
+    "collection": "black-history",
+    "bio": "",
+    "defaultGarmentId": "olive",
+    "mockup": {
+      "collageId": "breaking-barriers",
+      "slot": 5,
+      "image": "/mockups/mae-jemison.webp"
+    }
+  },
+  {
+    "id": "james-weldon-johnson",
+    "displayName": "James Weldon Johnson",
+    "collection": "black-history",
+    "bio": "",
+    "defaultGarmentId": "sand",
+    "mockup": {
+      "collageId": "art-and-resistance",
+      "slot": 0,
+      "image": "/mockups/james-weldon-johnson.webp"
+    }
+  },
+  {
+    "id": "langston-hughes",
+    "displayName": "Langston Hughes",
+    "collection": "black-history",
+    "bio": "",
+    "defaultGarmentId": "washed-black",
+    "mockup": {
+      "collageId": "art-and-resistance",
+      "slot": 1,
+      "image": "/mockups/langston-hughes.webp"
+    }
+  },
+  {
+    "id": "maya-angelou",
+    "displayName": "Maya Angelou",
+    "collection": "black-history",
+    "bio": "",
+    "defaultGarmentId": "wine",
+    "mockup": {
+      "collageId": "art-and-resistance",
+      "slot": 2,
+      "image": "/mockups/maya-angelou.webp"
+    }
+  },
+  {
+    "id": "gwendolyn-brooks",
+    "displayName": "Gwendolyn Brooks",
+    "collection": "black-history",
+    "bio": "",
+    "defaultGarmentId": "navy",
+    "mockup": {
+      "collageId": "art-and-resistance",
+      "slot": 3,
+      "image": "/mockups/gwendolyn-brooks.webp"
+    }
+  },
+  {
+    "id": "gordon-parks",
+    "displayName": "Gordon Parks",
+    "collection": "black-history",
+    "bio": "",
+    "defaultGarmentId": "spruce",
+    "mockup": {
+      "collageId": "art-and-resistance",
+      "slot": 4,
+      "image": "/mockups/gordon-parks.webp"
+    }
+  },
+  {
+    "id": "paul-robeson",
+    "displayName": "Paul Robeson",
+    "collection": "black-history",
+    "bio": "",
+    "defaultGarmentId": "olive",
+    "mockup": {
+      "collageId": "art-and-resistance",
+      "slot": 5,
+      "image": "/mockups/paul-robeson.webp"
+    }
+  },
+  {
+    "id": "medgar-evers",
+    "displayName": "Medgar Evers",
+    "collection": "black-history",
+    "bio": "",
+    "defaultGarmentId": "sand",
+    "mockup": {
+      "collageId": "justice-and-solidarity",
+      "slot": 0,
+      "image": "/mockups/medgar-evers.webp"
+    }
+  },
+  {
+    "id": "a-philip-randolph",
+    "displayName": "A. Philip Randolph",
+    "collection": "black-history",
+    "bio": "",
+    "defaultGarmentId": "washed-black",
+    "mockup": {
+      "collageId": "justice-and-solidarity",
+      "slot": 1,
+      "image": "/mockups/a-philip-randolph.webp"
+    }
+  },
+  {
+    "id": "ruby-bridges",
+    "displayName": "Ruby Bridges",
+    "collection": "black-history",
+    "bio": "",
+    "defaultGarmentId": "wine",
+    "mockup": {
+      "collageId": "justice-and-solidarity",
+      "slot": 2,
+      "image": "/mockups/ruby-bridges.webp"
+    }
+  },
+  {
+    "id": "pauli-murray",
+    "displayName": "Pauli Murray",
+    "collection": "black-history",
+    "bio": "",
+    "defaultGarmentId": "navy",
+    "mockup": {
+      "collageId": "justice-and-solidarity",
+      "slot": 3,
+      "image": "/mockups/pauli-murray.webp"
+    }
+  },
+  {
+    "id": "septima-clark",
+    "displayName": "Septima Clark",
+    "collection": "black-history",
+    "bio": "",
+    "defaultGarmentId": "spruce",
+    "mockup": {
+      "collageId": "justice-and-solidarity",
+      "slot": 4,
+      "image": "/mockups/septima-clark.webp"
+    }
+  },
+  {
+    "id": "desmond-tutu",
+    "displayName": "Desmond Tutu",
+    "collection": "black-history",
+    "bio": "",
+    "defaultGarmentId": "olive",
+    "mockup": {
+      "collageId": "justice-and-solidarity",
+      "slot": 5,
+      "image": "/mockups/desmond-tutu.webp"
+    }
+  },
+  {
+    "id": "harriet-tubman",
+    "displayName": "Harriet Tubman",
+    "collection": "black-history",
+    "bio": "",
+    "defaultGarmentId": "sand",
+    "mockup": {
+      "collageId": "freedom-and-education",
+      "slot": 0,
+      "image": "/mockups/harriet-tubman.webp"
+    }
+  },
+  {
+    "id": "mary-mcleod-bethune",
+    "displayName": "Mary McLeod Bethune",
+    "collection": "black-history",
+    "bio": "",
+    "defaultGarmentId": "washed-black",
+    "mockup": {
+      "collageId": "freedom-and-education",
+      "slot": 1,
+      "image": "/mockups/mary-mcleod-bethune.webp"
+    }
+  },
+  {
+    "id": "mary-church-terrell",
+    "displayName": "Mary Church Terrell",
+    "collection": "black-history",
+    "bio": "",
+    "defaultGarmentId": "wine",
+    "mockup": {
+      "collageId": "freedom-and-education",
+      "slot": 2,
+      "image": "/mockups/mary-church-terrell.webp"
+    }
+  },
+  {
+    "id": "booker-t-washington",
+    "displayName": "Booker T. Washington",
+    "collection": "black-history",
+    "bio": "",
+    "defaultGarmentId": "navy",
+    "mockup": {
+      "collageId": "freedom-and-education",
+      "slot": 3,
+      "image": "/mockups/booker-t-washington.webp"
+    }
+  },
+  {
+    "id": "marcus-garvey",
+    "displayName": "Marcus Garvey",
+    "collection": "black-history",
+    "bio": "",
+    "defaultGarmentId": "spruce",
+    "mockup": {
+      "collageId": "freedom-and-education",
+      "slot": 4,
+      "image": "/mockups/marcus-garvey.webp"
+    }
+  },
+  {
+    "id": "nelson-mandela",
+    "displayName": "Nelson Mandela",
+    "collection": "black-history",
+    "bio": "",
+    "defaultGarmentId": "olive",
+    "mockup": {
+      "collageId": "freedom-and-education",
+      "slot": 5,
+      "image": "/mockups/nelson-mandela.webp"
+    }
+  },
+  {
+    "id": "edgar-amos-love",
+    "displayName": "Edgar Amos Love",
+    "collection": "divine-nine",
+    "bio": "",
+    "defaultGarmentId": "royal-purple",
+    "mockup": {
+      "collageId": "omega-psi-phi-four-founders",
+      "slot": 0,
+      "image": "/mockups/edgar-amos-love.webp"
+    },
+    "organizationId": "omega-psi-phi",
+    "featuredQuoteId": "edgar-amos-love-shining-light"
+  },
+  {
+    "id": "oscar-james-cooper",
+    "displayName": "Oscar James Cooper",
+    "collection": "divine-nine",
+    "bio": "",
+    "defaultGarmentId": "royal-purple",
+    "mockup": {
+      "collageId": "omega-psi-phi-four-founders",
+      "slot": 1,
+      "image": "/mockups/oscar-james-cooper.webp"
+    },
+    "organizationId": "omega-psi-phi",
+    "featuredQuoteId": "oscar-james-cooper-manhood-first-sought"
+  },
+  {
+    "id": "frank-coleman",
+    "displayName": "Frank Coleman",
+    "collection": "divine-nine",
+    "bio": "",
+    "defaultGarmentId": "royal-purple",
+    "mockup": {
+      "collageId": "omega-psi-phi-four-founders",
+      "slot": 2,
+      "image": "/mockups/frank-coleman.webp"
+    },
+    "organizationId": "omega-psi-phi",
+    "featuredQuoteId": "frank-coleman-light-we-saw"
+  },
+  {
+    "id": "ernest-everett-just",
+    "displayName": "Ernest Everett Just",
+    "collection": "divine-nine",
+    "bio": "",
+    "defaultGarmentId": "royal-purple",
+    "mockup": {
+      "collageId": "omega-psi-phi-four-founders",
+      "slot": 3,
+      "image": "/mockups/ernest-everett-just.webp"
+    },
+    "organizationId": "omega-psi-phi",
+    "featuredQuoteId": "ernest-everett-just-harmonious-organization"
+  },
+  {
+    "id": "henry-arthur-callis",
+    "displayName": "Henry Arthur Callis",
+    "collection": "divine-nine",
+    "bio": "",
+    "defaultGarmentId": "washed-black",
+    "mockup": {
+      "collageId": "alpha-kappa-and-delta",
+      "slot": 0,
+      "image": "/mockups/henry-arthur-callis.webp"
+    },
+    "organizationId": "alpha-phi-alpha"
+  },
+  {
+    "id": "ethel-hedgeman-lyle",
+    "displayName": "Ethel Hedgeman Lyle",
+    "collection": "divine-nine",
+    "bio": "",
+    "defaultGarmentId": "salmon-pink",
+    "mockup": {
+      "collageId": "alpha-kappa-and-delta",
+      "slot": 1,
+      "image": "/mockups/ethel-hedgeman-lyle.webp"
+    },
+    "organizationId": "alpha-kappa-alpha"
+  },
+  {
+    "id": "elder-watson-diggs",
+    "displayName": "Elder Watson Diggs",
+    "collection": "divine-nine",
+    "bio": "",
+    "defaultGarmentId": "cardinal",
+    "mockup": {
+      "collageId": "alpha-kappa-and-delta",
+      "slot": 2,
+      "image": "/mockups/elder-watson-diggs.webp"
+    },
+    "organizationId": "kappa-alpha-psi"
+  },
+  {
+    "id": "bertha-pitts-campbell",
+    "displayName": "Bertha Pitts Campbell",
+    "collection": "divine-nine",
+    "bio": "",
+    "defaultGarmentId": "crimson",
+    "mockup": {
+      "collageId": "alpha-kappa-and-delta",
+      "slot": 3,
+      "image": "/mockups/bertha-pitts-campbell.webp"
+    },
+    "organizationId": "delta-sigma-theta"
+  },
+  {
+    "id": "a-langston-taylor",
+    "displayName": "A. Langston Taylor",
+    "collection": "divine-nine",
+    "bio": "",
+    "defaultGarmentId": "royal-blue",
+    "mockup": {
+      "collageId": "sigma-zeta-and-iota",
+      "slot": 0,
+      "image": "/mockups/a-langston-taylor.webp"
+    },
+    "organizationId": "phi-beta-sigma"
+  },
+  {
+    "id": "arizona-cleaver-stemons",
+    "displayName": "Arizona Cleaver Stemons",
+    "collection": "divine-nine",
+    "bio": "",
+    "defaultGarmentId": "bone",
+    "mockup": {
+      "collageId": "sigma-zeta-and-iota",
+      "slot": 1,
+      "image": "/mockups/arizona-cleaver-stemons.webp"
+    },
+    "organizationId": "zeta-phi-beta"
+  },
+  {
+    "id": "mary-lou-allison-gardner-little",
+    "displayName": "Mary Lou Allison Gardner Little",
+    "collection": "divine-nine",
+    "bio": "",
+    "defaultGarmentId": "royal-blue",
+    "mockup": {
+      "collageId": "sigma-zeta-and-iota",
+      "slot": 2,
+      "image": "/mockups/mary-lou-allison-gardner-little.webp"
+    },
+    "organizationId": "sigma-gamma-rho",
+    "featuredQuoteId": "sigma-gamma-rho-slogan"
+  },
+  {
+    "id": "lonnie-spruill-jr",
+    "displayName": "Lonnie Spruill Jr.",
+    "collection": "divine-nine",
+    "bio": "",
+    "defaultGarmentId": "chocolate",
+    "mockup": {
+      "collageId": "sigma-zeta-and-iota",
+      "slot": 3,
+      "image": "/mockups/lonnie-spruill-jr.webp"
+    },
+    "organizationId": "iota-phi-theta"
+  }
+]

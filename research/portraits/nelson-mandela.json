@@ -1,0 +1,14 @@
+{
+  "personId": "nelson-mandela",
+  "status": "accepted",
+  "file": "assets-src/portraits/original/nelson-mandela.jpg",
+  "sourcePage": "https://commons.wikimedia.org/wiki/File:President_Bill_Clinton_with_Nelson_Mandela.jpg",
+  "originalSource": "William J. Clinton Presidential Library, item 99655 (https://clinton.presidentiallibraries.us/items/show/99655)",
+  "author": "Robert McNeely, White House Photograph Office",
+  "date": "1993-07-04",
+  "license": "Public domain",
+  "licenseEvidence": "Commons extmetadata LicenseShortName = Public domain, Copyrighted = False; file page tag PD-USGov-POTUS (photograph by a White House photographer, a work of the U.S. federal government).",
+  "credit": "William J. Clinton Presidential Library",
+  "notes": "Philadelphia, 4 July 1993: smiling, gray hair, three-quarter view toward screen left, dark suit and patterned tie, blurred brick wall behind. The full frame (3600x2404) is a group shot with President Clinton and others, and Mandela has only the third largest face, so automatic framing would pick the wrong person. File on disk: a lossless JPEG crop (jpegtran, x=1808, y=384, 992x1504, no recompression) of the Commons original, which was SHA-1 verified before cropping. A sliver of a neighbor's dark sleeve touches the left edge and falls in the side fade. Face box about 296 px. Rejected alternates: Nelson Mandela 1994.jpg (CC BY-SA 2.0) and other White House and Defense Department photos where he is small in a group.",
+  "rejectReason": null
+}

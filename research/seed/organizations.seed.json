@@ -1,0 +1,223 @@
+[
+  {
+    "id": "alpha-phi-alpha",
+    "name": "Alpha Phi Alpha",
+    "legalName": "Alpha Phi Alpha Fraternity, Inc.",
+    "kind": "fraternity",
+    "palette": [
+      {
+        "name": "Black",
+        "hex": "#1C1C1C"
+      },
+      {
+        "name": "Old Gold",
+        "hex": "#C9A24A"
+      }
+    ],
+    "signatureGarmentId": "washed-black",
+    "inkPreference": [
+      "old-gold",
+      "ink-black"
+    ],
+    "foundingYear": 1906,
+    "greekLetters": "ΑΦΑ",
+    "historySourceUrl": "https://www.nphchq.com/our-history/"
+  },
+  {
+    "id": "alpha-kappa-alpha",
+    "name": "Alpha Kappa Alpha",
+    "legalName": "Alpha Kappa Alpha Sorority, Incorporated",
+    "kind": "sorority",
+    "palette": [
+      {
+        "name": "Salmon Pink",
+        "hex": "#E8A3A0"
+      },
+      {
+        "name": "Apple Green",
+        "hex": "#3C8D45"
+      }
+    ],
+    "signatureGarmentId": "salmon-pink",
+    "inkPreference": [
+      "aka-green",
+      "aka-pink"
+    ],
+    "foundingYear": 1908,
+    "greekLetters": "ΑΚΑ",
+    "historySourceUrl": "https://www.nphchq.com/our-history/"
+  },
+  {
+    "id": "kappa-alpha-psi",
+    "name": "Kappa Alpha Psi",
+    "legalName": "Kappa Alpha Psi Fraternity, Inc.",
+    "kind": "fraternity",
+    "palette": [
+      {
+        "name": "Crimson",
+        "hex": "#9B1B30"
+      },
+      {
+        "name": "Cream",
+        "hex": "#F3E9D2"
+      }
+    ],
+    "signatureGarmentId": "cardinal",
+    "inkPreference": [
+      "cream",
+      "crimson-ink"
+    ],
+    "foundingYear": 1911,
+    "greekLetters": "ΚΑΨ",
+    "historySourceUrl": "https://www.nphchq.com/our-history/"
+  },
+  {
+    "id": "omega-psi-phi",
+    "name": "Omega Psi Phi",
+    "legalName": "Omega Psi Phi Fraternity, Inc.",
+    "kind": "fraternity",
+    "palette": [
+      {
+        "name": "Royal Purple",
+        "hex": "#4B2A6B"
+      },
+      {
+        "name": "Old Gold",
+        "hex": "#C9A24A"
+      }
+    ],
+    "signatureGarmentId": "royal-purple",
+    "inkPreference": [
+      "old-gold",
+      "royal-purple-ink"
+    ],
+    "founderRosterUrl": "https://oppf.org/about-omega/",
+    "foundingYear": 1911,
+    "greekLetters": "ΩΨΦ",
+    "historySourceUrl": "https://www.nphchq.com/our-history/",
+    "portraitInkPreference": [
+      "old-gold"
+    ]
+  },
+  {
+    "id": "delta-sigma-theta",
+    "name": "Delta Sigma Theta",
+    "legalName": "Delta Sigma Theta Sorority, Inc.",
+    "kind": "sorority",
+    "palette": [
+      {
+        "name": "Crimson",
+        "hex": "#9B1B30"
+      },
+      {
+        "name": "Cream",
+        "hex": "#F3E9D2"
+      }
+    ],
+    "signatureGarmentId": "crimson",
+    "inkPreference": [
+      "cream",
+      "crimson-ink"
+    ],
+    "foundingYear": 1913,
+    "greekLetters": "ΔΣΘ",
+    "historySourceUrl": "https://www.nphchq.com/our-history/"
+  },
+  {
+    "id": "phi-beta-sigma",
+    "name": "Phi Beta Sigma",
+    "legalName": "Phi Beta Sigma Fraternity, Inc.",
+    "kind": "fraternity",
+    "palette": [
+      {
+        "name": "Royal Blue",
+        "hex": "#1F3F99"
+      },
+      {
+        "name": "Pure White",
+        "hex": "#FFFFFF"
+      }
+    ],
+    "signatureGarmentId": "royal-blue",
+    "inkPreference": [
+      "white",
+      "royal-blue-ink"
+    ],
+    "foundingYear": 1914,
+    "greekLetters": "ΦΒΣ",
+    "historySourceUrl": "https://www.nphchq.com/our-history/"
+  },
+  {
+    "id": "zeta-phi-beta",
+    "name": "Zeta Phi Beta",
+    "legalName": "Zeta Phi Beta Sorority, Inc.",
+    "kind": "sorority",
+    "palette": [
+      {
+        "name": "Royal Blue",
+        "hex": "#1F3F99"
+      },
+      {
+        "name": "Pure White",
+        "hex": "#FFFFFF"
+      }
+    ],
+    "signatureGarmentId": "bone",
+    "inkPreference": [
+      "royal-blue-ink",
+      "white"
+    ],
+    "foundingYear": 1920,
+    "greekLetters": "ΖΦΒ",
+    "historySourceUrl": "https://www.nphchq.com/our-history/"
+  },
+  {
+    "id": "sigma-gamma-rho",
+    "name": "Sigma Gamma Rho",
+    "legalName": "Sigma Gamma Rho Sorority, Inc.",
+    "kind": "sorority",
+    "palette": [
+      {
+        "name": "Royal Blue",
+        "hex": "#1F3F99"
+      },
+      {
+        "name": "Gold",
+        "hex": "#E2B65C"
+      }
+    ],
+    "signatureGarmentId": "royal-blue",
+    "inkPreference": [
+      "gold",
+      "royal-blue-ink"
+    ],
+    "officialSiteUrl": "https://sgrho1922.org/",
+    "foundingYear": 1922,
+    "greekLetters": "ΣΓΡ",
+    "historySourceUrl": "https://www.nphchq.com/our-history/"
+  },
+  {
+    "id": "iota-phi-theta",
+    "name": "Iota Phi Theta",
+    "legalName": "Iota Phi Theta Fraternity, Inc.",
+    "kind": "fraternity",
+    "palette": [
+      {
+        "name": "Charcoal Brown",
+        "hex": "#3E2C22"
+      },
+      {
+        "name": "Gilded Gold",
+        "hex": "#D4AF37"
+      }
+    ],
+    "signatureGarmentId": "chocolate",
+    "inkPreference": [
+      "gold",
+      "iota-brown"
+    ],
+    "foundingYear": 1963,
+    "greekLetters": "ΙΦΘ",
+    "historySourceUrl": "https://www.nphchq.com/our-history/"
+  }
+]

@@ -1,0 +1,173 @@
+/* Grid of person cards: as many columns as fit at a comfortable card width. */
+.person-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 20rem), 1fr));
+  gap: var(--space-3);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.person-grid > li {
+  display: grid;
+  /* Cards adapt to the width they are given, not the viewport. */
+  container-type: inline-size;
+}
+.person-grid--compact {
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr));
+}
+
+/* Linked person card: thumbnail (or organization swatch) beside the name and featured quote. */
+.person-card {
+  position: relative;
+  display: grid;
+  grid-template-columns: 6.25rem minmax(0, 1fr);
+  gap: 0.9rem;
+  align-items: center;
+  padding: 0.55rem 0.9rem 0.55rem 0.55rem;
+  background: var(--color-paper);
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-md);
+  transition: box-shadow 0.18s ease, border-color 0.18s ease, transform 0.18s ease;
+}
+.person-card:hover {
+  border-color: rgba(37, 34, 32, 0.34);
+  box-shadow: var(--shadow-card);
+  transform: translateY(-1px);
+}
+
+.person-card__media {
+  position: relative;
+  aspect-ratio: 600 / 540;
+  overflow: hidden;
+  border-radius: var(--radius-sm);
+  background: var(--color-oatmeal-deep);
+}
+.person-card__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.person-card__badge {
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  padding: 0 0.25rem;
+  font-size: 1.15rem;
+  border-radius: 0;
+}
+.person-card__initials {
+  display: grid;
+  place-items: center;
+  background: var(--color-ink);
+  color: var(--color-oatmeal);
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-size: 1.4rem;
+  letter-spacing: 0.04em;
+}
+
+.person-card__body {
+  min-width: 0;
+  padding-block: 0.15rem;
+}
+
+.person-card__name {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-size: 1.08rem;
+  line-height: 1.2;
+  text-wrap: pretty;
+}
+.person-card__link {
+  color: var(--color-ink);
+  text-decoration: none;
+}
+/* The whole card is the link target; the focus ring wraps the card. */
+.person-card__link::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: var(--radius-md);
+}
+.person-card__link:focus-visible {
+  outline: none;
+}
+.person-card__link:focus-visible::after {
+  outline: 3px solid var(--color-focus);
+  outline-offset: 2px;
+}
+.person-card:hover .person-card__link {
+  color: var(--color-brick);
+}
+
+.person-card__meta {
+  margin: 0.2rem 0 0;
+  font-size: 0.8rem;
+  line-height: 1.35;
+  color: var(--color-ink-muted);
+}
+/* A year range such as 1879–1957 never breaks at the dash. */
+.person-card__years {
+  white-space: nowrap;
+}
+
+.person-card__quote {
+  margin: 0.4rem 0 0;
+  font-family: var(--font-serif);
+  font-size: 0.92rem;
+  line-height: 1.38;
+}
+.person-card__quote-text {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  line-clamp: 3;
+  overflow: hidden;
+  font-style: italic;
+}
+.person-card__label {
+  display: block;
+  margin-top: 0.3rem;
+  font-family: var(--font-sans);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-brick);
+}
+
+/* Compact roster cards: text only, name over a short line of context. */
+.person-card--compact {
+  grid-template-columns: minmax(0, 1fr);
+  align-items: start;
+  align-content: center;
+  min-height: 4.4rem;
+  padding: 0.65rem 0.9rem;
+}
+.person-card--compact .person-card__name {
+  font-size: 1rem;
+}
+
+@media (min-width: 30em) {
+  .person-card:not(.person-card--compact) {
+    grid-template-columns: 7.25rem minmax(0, 1fr);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .person-card:hover {
+    transform: none;
+  }
+}
+
+/* Narrow cards (small phones, nested lists): a smaller thumbnail leaves room for the name. */
+@container (max-width: 19rem) {
+  .person-card:not(.person-card--compact) {
+    grid-template-columns: 4.75rem minmax(0, 1fr);
+    gap: 0.75rem;
+  }
+  .person-card__name {
+    font-size: 1rem;
+  }
+}

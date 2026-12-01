@@ -1,0 +1,75 @@
+[
+  {
+    "id": "mamie-till-mobley-let-the-people-see",
+    "text": "Let the people see what I’ve seen.",
+    "type": "personal",
+    "personId": "mamie-till-mobley",
+    "sourceUrl": "https://home.nps.gov/till/learn/historyculture/index.htm",
+    "sourceTitle": "National Park Service, Emmett Till and Mamie Till-Mobley National Monument",
+    "onApprovedDesign": true
+  },
+  {
+    "id": "nikki-giovanni-good-time-for-the-truth",
+    "text": "If now isn’t a good time for the truth I don’t see when we’ll get to it.",
+    "type": "personal",
+    "personId": "nikki-giovanni",
+    "sourceUrl": "https://legacyprojectchicago.org/person/nikki-giovanni",
+    "sourceTitle": "Legacy Project Chicago, Nikki Giovanni",
+    "onApprovedDesign": true
+  },
+  {
+    "id": "bessie-coleman-air-free-from-prejudices",
+    "text": "The air is the only place free from prejudices.",
+    "type": "personal",
+    "personId": "bessie-coleman",
+    "sourceUrl": "https://www.si.edu/newsdesk/releases/smithsonian-traveling-exhibition-tells-story-african-american-pioneers-flight",
+    "sourceTitle": "Smithsonian, traveling exhibition on African American pioneers of flight",
+    "onApprovedDesign": true
+  },
+  {
+    "id": "edgar-amos-love-shining-light",
+    "text": "I want Omega to be a shining light among all the fraternities among us.",
+    "type": "personal",
+    "personId": "edgar-amos-love",
+    "sourceUrl": "https://stoppf7dorgmedia.blob.core.windows.net/media/documents/56f5e04783ba02c9bf21965aa09334eb.pdf",
+    "sourceTitle": "Omega Psi Phi document (PDF)",
+    "onApprovedDesign": true
+  },
+  {
+    "id": "oscar-james-cooper-manhood-first-sought",
+    "text": "We felt that Manhood was primarily the quality to be first sought",
+    "type": "excerpt",
+    "personId": "oscar-james-cooper",
+    "sourceUrl": "https://assimediafinal.s3.amazonaws.com/site3793/reseller3323/company37748/user82771/1538514078_TheOracleSpring2009.pdf",
+    "sourceTitle": "The Oracle, Spring 2009 (PDF)",
+    "onApprovedDesign": true
+  },
+  {
+    "id": "frank-coleman-light-we-saw",
+    "text": "The light we saw shined from beyond time itself.",
+    "type": "personal",
+    "personId": "frank-coleman",
+    "sourceUrl": "https://d2r6h7ytneza1l.cloudfront.net/title/756ce43c-b104-4078-a7c5-553727dc6f95/20241202T154230Z_Jeffries-Vol1-Excerpt.pdf",
+    "sourceTitle": "Jeffries, Volume 1 excerpt (PDF)",
+    "onApprovedDesign": true
+  },
+  {
+    "id": "ernest-everett-just-harmonious-organization",
+    "text": "Life is the harmonious organization of events, the resultant of a communion of structures and reactions.",
+    "type": "personal",
+    "personId": "ernest-everett-just",
+    "sourceUrl": "https://www.sciencebuff.org/wp-content/uploads/2021/03/BlackHistoryMonthExhibit_Web-1.pdf",
+    "sourceTitle": "Buffalo Museum of Science, Black History Month exhibit (PDF)",
+    "onApprovedDesign": true
+  },
+  {
+    "id": "sigma-gamma-rho-slogan",
+    "text": "Greater Service, Greater Progress",
+    "type": "organization-slogan",
+    "organizationId": "sigma-gamma-rho",
+    "label": "Sigma Gamma Rho slogan",
+    "sourceUrl": "https://sgrho1922.org/",
+    "sourceTitle": "Sigma Gamma Rho Sorority, Inc.",
+    "onApprovedDesign": true
+  }
+]

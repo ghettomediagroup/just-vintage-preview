@@ -1,0 +1,14 @@
+{
+  "personId": "jackie-robinson",
+  "status": "accepted",
+  "file": "assets-src/portraits/original/jackie-robinson.jpg",
+  "sourcePage": "https://commons.wikimedia.org/wiki/File:Jackie_Robinson,_NPG_97_135.jpg",
+  "originalSource": "National Portrait Gallery, Smithsonian Institution, object NPG.97.135 (https://www.si.edu/object/jackie-robinson:npg_NPG.97.135)",
+  "author": "Harry Warnecke, Frank Livia, Robert F. Cranston and William Klein (credits as listed on the Commons file page)",
+  "date": "1949",
+  "license": "CC0",
+  "licenseEvidence": "Commons extmetadata LicenseShortName = CC0, UsageTerms = Creative Commons Zero, Public Domain Dedication; file page tags Cc-zero and licensereview; source is the Smithsonian National Portrait Gallery open access record NPG.97.135.",
+  "credit": "National Portrait Gallery, Smithsonian Institution",
+  "notes": "Color carbro print. Head and upper body in a Brooklyn cap and Dodgers jersey, bat on the shoulder, intense gaze toward screen left, sky background. Apple Vision lifts him cleanly with the bat (face box about 425 px). File on disk: the Commons 1920 px rendition (1920x2473) of the 3386x4361 original, fetched through the Commons imageinfo API at a standard thumbnail width because Wikimedia throttled original downloads (HTTP 429) during sourcing. Alternate considered and set aside: LOOK Magazine portrait by Bob Sandberg, 1954 (LOC ppmsc.00048, Commons tag PD-Look), a closer match to the mockup pose, because the LOC record says Publication may be restricted and the donor of the LOOK collection asked that the images not be used for trade or advertising purposes.",
+  "rejectReason": null
+}

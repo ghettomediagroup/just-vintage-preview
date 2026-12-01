@@ -1,0 +1,14 @@
+{
+  "personId": "martin-luther-king-jr",
+  "status": "accepted",
+  "file": "assets-src/portraits/original/martin-luther-king-jr.jpg",
+  "sourcePage": "https://www.loc.gov/item/2003688129/",
+  "originalSource": "Library of Congress, Prints and Photographs Division, U.S. News & World Report Magazine Photograph Collection (LC-DIG-ppmsc-01269; https://www.loc.gov/item/2003688129/)",
+  "author": "Marion S. Trikosko (U.S. News & World Report)",
+  "date": "1964-03-26",
+  "license": "Public domain",
+  "licenseEvidence": "Library of Congress rights advisory on record 2003688129: No known restrictions on publication (U.S. News & World Report Magazine Photograph Collection). The Commons crop of this photograph (File:Martin_Luther_King_press_conference_(3x4_cropped).jpg) carries LicenseShortName = Public domain and the file page tag PD-USNWR.",
+  "credit": "Library of Congress, Prints and Photographs Division",
+  "notes": "Press conference (LOC title). Head, shoulders and arms, leaning on a lectern and looking up toward screen right like the approved mockup, plain dark background; the film rebate with its sprocket holes frames the image, and Apple Vision leaves it out of the cutout (face box about 1402 px). His hands and the lectern sit below the chest; scripts/portrait-framing.json ends the print above them. File on disk: the full LOC master TIFF (https://tile.loc.gov/storage-services/master/pnp/ppmsc/01200/01269u.tif, 5133x5828, 8-bit grayscale, SHA-1 fd85bd35640efbcb025bdbc659b3fa81fb668968), saved as a grayscale JPEG at quality 95 and full size with no other change. Portrait QA replaced the earlier file, the Commons 3:4 crop (1884x2508), because that crop ends at the shirt collar, so at the collection face size the print had no shoulders.",
+  "rejectReason": null
+}

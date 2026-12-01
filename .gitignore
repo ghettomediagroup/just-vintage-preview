@@ -1,0 +1,10 @@
+node_modules
+dist
+dist-pages
+test-results
+playwright-report
+.DS_Store
+*.local
+# Full-resolution portrait originals and cutouts (about 230 MB). Kept on the build machine;
+# research/portraits/<id>.json records where each original came from.
+assets-src/

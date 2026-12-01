@@ -1,0 +1,14 @@
+{
+  "personId": "frederick-douglass",
+  "status": "accepted",
+  "file": "assets-src/portraits/original/frederick-douglass.jpg",
+  "sourcePage": "https://commons.wikimedia.org/wiki/File:Frederick_Douglass_(circa_1879).jpg",
+  "originalSource": "U.S. National Archives and Records Administration, NARA ID 558770",
+  "author": "George Kendall Warren",
+  "date": "c. 1879",
+  "license": "Public domain",
+  "licenseEvidence": "Commons extmetadata LicenseShortName = Public domain, Copyrighted = False, AttributionRequired = false; file page license tag PD-old-auto-expired (author death year given as 1884)",
+  "credit": "U.S. National Archives and Records Administration",
+  "notes": "Seated, three-quarter length, white hair and beard, head turned slightly toward screen left and eyes on the camera, close to the approved mockup. Grayscale scan, 2089x3000 (the uncropped NARA file). Framing hint: the head with hair spans about x 30 to 80 percent and y 19 to 50 percent of the frame. Original downloaded earlier by the portrait pipeline as a test sample; checked by portrait sourcing group 1: byte-identical to the Commons original (SHA-1 match) and the license confirmed.",
+  "rejectReason": null
+}

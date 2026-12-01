@@ -1,0 +1,541 @@
+{
+  "slice": "bh-4",
+  "people": [
+    {
+      "personId": "medgar-evers",
+      "displayName": "Medgar Evers",
+      "born": 1925,
+      "died": 1963,
+      "role": "NAACP field secretary in Mississippi",
+      "bio": "Medgar Evers was born in Decatur, Mississippi, in 1925 and served in segregated U.S. Army units in England, Belgium and France. In 1955 he became the NAACP’s first field secretary in Mississippi, where he encouraged voter registration and documented cases of discrimination and violence against Black residents. He was shot and killed outside his home in June 1963.",
+      "bioSourceUrl": "https://www.nps.gov/memy/learn/historyculture/medgar-evers.htm",
+      "mockupQuote": {
+        "printedText": "You can kill a man, but you can’t kill an idea.",
+        "status": "unverified",
+        "documentedText": null,
+        "notes": "No speech, letter, interview or contemporary report of Medgar Evers saying this was found, and the family’s own accounts disagree about who said it. VOA (2013) reports that his widow, Myrlie Evers-Williams, “remembers her husband saying ‘you can kill a man but you can’t kill an idea,’” but their daughter Reena Evers-Everette wrote in the Mississippi Free Press (June 12, 2020): “As my mother Myrlie Evers said in 1963, ‘You can kill a man, but you can’t kill an idea.’” Myrlie Evers’s 1967 book For Us, the Living puts the idea in her own words (the killer’s “insane notion that by killing a man he could kill an idea”), and the AFRO-American’s 1963 report on the mass meeting after his death quotes the Rev. S. L. Whitney: “Bullets can kill men, but not ideas.” Not cataloged. Featured instead: Evers’s own words from his May 18, 1958 address to the Milwaukee NAACP branch, as printed in The Autobiography of Medgar Evers (2005) and quoted by his daughter in 2020."
+      },
+      "quotes": [
+        {
+          "id": "medgar-evers-press-forward-relentlessly",
+          "text": "We shall not cease to press forward, relentlessly, until every vestige of segregation and discrimination in America becomes annihilated.",
+          "type": "excerpt",
+          "sourceUrl": "https://www.mississippifreepress.org/i-watched-my-father-medgar-die-but-you-cannot-kill-his-ideas/",
+          "sourceTitle": "Address on the fourth anniversary of the Brown decision, Milwaukee NAACP branch, May 18, 1958, as quoted by Reena Evers-Everette, Mississippi Free Press, June 12, 2020",
+          "context": "From Evers’s address to the Milwaukee, Wisconsin, NAACP branch at the Masonic Hall on May 18, 1958, printed as Document 28 in The Autobiography of Medgar Evers (Basic Civitas, 2005), where the full sentence reads: “However, I have been told that ‘resistance to tyranny is obedience to God,’ and for that reason if for no other we shall not cease to press forward, relentlessly, until every vestige of segregation and discrimination in America becomes annihilated.” His daughter quotes the same passage, without “However,” in the cited essay. Stored as an excerpt (the main clause of that sentence).",
+          "onApprovedDesign": false,
+          "evidence": "Dad’s words on May 18, 1958, still hold true today: “I have been told that ‘resistance to tyranny is obedience to God,’ and for that reason if for no other we shall not cease to press forward, relentlessly, until every vestige of segregation and discrimination in America becomes annihilated.”",
+          "sourceKind": "news"
+        },
+        {
+          "id": "medgar-evers-i-love-the-south",
+          "text": "It may sound funny, but I love the South.",
+          "type": "personal",
+          "sourceUrl": "https://www.npr.org/transcripts/1180727818",
+          "sourceTitle": "“Why I Live in Mississippi,” Ebony, as read by Charles Evers in NPR’s “60 years ago, Medgar Evers became a martyr of the Civil Rights Movement,” June 12, 2023",
+          "context": "From Evers’s essay “Why I Live in Mississippi,” which NPR dates to the November 1958 issue of Ebony. The passage continues: “I don’t choose to live anywhere else. There is room here for my children to play and grow and become good citizens if the white man will let them.” The same words appear in The Autobiography of Medgar Evers (2005).",
+          "onApprovedDesign": false,
+          "evidence": "He wrote an essay titled \"Why I Live In Mississippi,\" which was published in the November 1958 issue of Ebony magazine. His older brother Charles read an excerpt on NPR. CHARLES EVERS: (Reading) It may sound funny, but I love the South. I don't choose to live anywhere else.",
+          "sourceKind": "news"
+        }
+      ],
+      "featuredQuoteId": "medgar-evers-press-forward-relentlessly",
+      "noQuoteNote": null
+    },
+    {
+      "personId": "a-philip-randolph",
+      "displayName": "A. Philip Randolph",
+      "born": 1889,
+      "died": 1979,
+      "role": "Labor leader and civil rights organizer",
+      "bio": "A. Philip Randolph founded the Brotherhood of Sleeping Car Porters in 1925 and secured its membership in the American Federation of Labor. He was a principal organizer of the 1963 March on Washington and received the Presidential Medal of Freedom in 1964.",
+      "bioSourceUrl": "https://www.nps.gov/people/a-philip-randolph.htm",
+      "mockupQuote": {
+        "printedText": "Freedom is never granted: It is won.",
+        "status": "verified-exact",
+        "documentedText": "Freedom is never granted: it is won.",
+        "notes": "The documented word is “granted,” with a colon, as in Randolph’s 1969 speech “A Vision of Freedom” printed in Kersten and Lucander, eds., For Jobs and Freedom (2014), p. 110, and quoted in Raymond M. Summerville’s article in Proverbium 37 (2020). “Given” belongs to the next sentence (“Justice is never given: it is exacted.”). Only the capital “It” differs from the mockup. The epigraph of Jervis Anderson’s 1972 biography gives a longer version with semicolons."
+      },
+      "quotes": [
+        {
+          "id": "a-philip-randolph-freedom-never-granted",
+          "text": "Freedom is never granted: it is won.",
+          "type": "personal",
+          "sourceUrl": "https://hrcak.srce.hr/file/402895",
+          "sourceTitle": "“A Vision of Freedom,” address at Randolph’s 80th birthday gala, Waldorf-Astoria, New York, 1969, as quoted in Raymond M. Summerville, “Winning Freedom and Exacting Justice,” Proverbium 37 (2020)",
+          "context": "Closing of the 1969 speech as printed in Andrew E. Kersten and David Lucander, eds., For Jobs and Freedom: Selected Speeches and Writings of A. Philip Randolph (2014), p. 110: “Salvation for the Negro masses must come from within. Freedom is never granted: it is won. Justice is never given: it is exacted. But in our struggle we must draw for strength upon something that far transcends the boundaries of race.”",
+          "onApprovedDesign": true,
+          "evidence": "Salvation for the Negro masses must come from within. Freedom is never granted: it is won. Justice is never given: it is exacted. But in our struggle we must draw for strength upon something that far transcends the boundaries of race.",
+          "sourceKind": "university"
+        },
+        {
+          "id": "a-philip-randolph-justice-never-given",
+          "text": "Justice is never given: it is exacted.",
+          "type": "personal",
+          "sourceUrl": "https://hrcak.srce.hr/file/402895",
+          "sourceTitle": "“A Vision of Freedom,” address at Randolph’s 80th birthday gala, Waldorf-Astoria, New York, 1969, as quoted in Raymond M. Summerville, “Winning Freedom and Exacting Justice,” Proverbium 37 (2020)",
+          "context": "The sentence that follows “Freedom is never granted: it is won.” in the same 1969 speech (Kersten and Lucander, For Jobs and Freedom, 2014, p. 110).",
+          "onApprovedDesign": false,
+          "evidence": "Salvation for the Negro masses must come from within. Freedom is never granted: it is won. Justice is never given: it is exacted. But in our struggle we must draw for strength upon something that far transcends the boundaries of race.",
+          "sourceKind": "university"
+        }
+      ],
+      "featuredQuoteId": "a-philip-randolph-freedom-never-granted",
+      "noQuoteNote": null
+    },
+    {
+      "personId": "ruby-bridges",
+      "displayName": "Ruby Bridges",
+      "born": 1954,
+      "died": null,
+      "role": "Civil rights activist and children’s author",
+      "bio": "Ruby Bridges was born in Tylertown, Mississippi, in 1954, and her family later moved to New Orleans. In November 1960, escorted by U.S. Marshals, she began attending the once all-white William Frantz Elementary School. She continues to speak and write children’s books against racism, including through the Ruby Bridges Foundation.",
+      "bioSourceUrl": "https://www.womenshistory.org/education-resources/biographies/ruby-bridges",
+      "mockupQuote": {
+        "printedText": "Racism is a grown-up disease.",
+        "status": "verified-exact",
+        "documentedText": "racism is a grown-up disease.",
+        "notes": "NPR host Scott Simon quotes the line from her 2020 book This Is Your Time, and Bridges explains that it was her way of explaining racism to young children."
+      },
+      "quotes": [
+        {
+          "id": "ruby-bridges-grown-up-disease",
+          "text": "Racism is a grown-up disease.",
+          "type": "personal",
+          "sourceUrl": "https://www.npr.org/transcripts/932091148",
+          "sourceTitle": "This Is Your Time (2020), as discussed in “60 Years Later, Ruby Bridges Tells Her Story In ‘This Is Your Time’,” NPR, November 7, 2020",
+          "context": "Asked what she meant, Bridges answered: “That was the best way for me to try to explain it to young kids. None of our babies are born into the world knowing anything about disliking one another or disliking someone because of the color of their skin.”",
+          "onApprovedDesign": true,
+          "evidence": "SIMON: You write in the book - I'll quote you - \"racism is a grown-up disease.\" How so? BRIDGES: That was the best way for me to try to explain it to young kids.",
+          "sourceKind": "news"
+        }
+      ],
+      "featuredQuoteId": "ruby-bridges-grown-up-disease",
+      "noQuoteNote": null
+    },
+    {
+      "personId": "pauli-murray",
+      "displayName": "Pauli Murray",
+      "born": 1910,
+      "died": 1985,
+      "role": "Attorney, activist, poet and Episcopal priest",
+      "bio": "Pauli Murray was an attorney, civil rights activist and Episcopal priest. Murray was a founding member of the Congress of Racial Equality and the National Organization for Women. The poem “Dark Testament” appeared in Murray’s only book of poetry, Dark Testament and Other Poems (1970), a collection of poems written between 1933 and 1941.",
+      "bioSourceUrl": "https://www.radcliffe.harvard.edu/news-and-ideas/pauli-murray-reads-dark-testament",
+      "mockupQuote": {
+        "printedText": "Hope is a song in a weary throat.",
+        "status": "verified-exact",
+        "documentedText": "Hope is a song in a weary throat.",
+        "notes": "A line from the poem “Dark Testament,” confirmed in the Radcliffe Institute (Harvard) transcript of Murray’s recorded reading. Stored as an excerpt."
+      },
+      "quotes": [
+        {
+          "id": "pauli-murray-song-in-weary-throat",
+          "text": "Hope is a song in a weary throat.",
+          "type": "excerpt",
+          "sourceUrl": "https://www.radcliffe.harvard.edu/news-and-ideas/pauli-murray-reads-dark-testament",
+          "sourceTitle": "“Dark Testament,” Dark Testament and Other Poems (1970); transcript of Murray’s recorded reading, Radcliffe Institute for Advanced Study, Harvard University",
+          "context": "The stanza reads: “Hope is a crushed stalk Between clenched fingers. Hope is a bird’s wing Broken by a stone. Hope is a word in a tuneless ditty ... A dream of forty acres and a mule, A cabin of one’s own and a moment to rest, A name and place for one’s children And children’s children at last. Hope is a song in a weary throat.” The next stanza begins “Give me a song of hope And a world where I can sing it.”",
+          "onApprovedDesign": true,
+          "evidence": "A cabin of one's own and a moment to rest, A name and place for one's children And children's children at last. Hope is a song in a weary throat.",
+          "sourceKind": "university"
+        },
+        {
+          "id": "pauli-murray-dream-was-freedom",
+          "text": "Always the dream was freedom.",
+          "type": "excerpt",
+          "sourceUrl": "https://www.radcliffe.harvard.edu/news-and-ideas/pauli-murray-reads-dark-testament",
+          "sourceTitle": "“Dark Testament,” Dark Testament and Other Poems (1970); transcript of Murray’s recorded reading, Radcliffe Institute for Advanced Study, Harvard University",
+          "context": "From the opening section of the poem: “I was an Israelite walking a sea bottom, I was a Negro slave following the North Star, I was an immigrant huddled in ship’s belly, I was a Mormon searching for a temple, I was a refugee clogging roads to nowhere ... Always the dream was the same ... Always the dream was freedom.”",
+          "onApprovedDesign": false,
+          "evidence": "I was an Israelite walking a sea bottom, I was a Negro slave following the North Star, I was an immigrant huddled in ship's belly, I was a Mormon searching for a temple, I was a refugee clogging roads to nowhere [...] Always the dream was freedom.",
+          "sourceKind": "university"
+        }
+      ],
+      "featuredQuoteId": "pauli-murray-song-in-weary-throat",
+      "noQuoteNote": null
+    },
+    {
+      "personId": "septima-clark",
+      "displayName": "Septima Clark",
+      "born": 1898,
+      "died": 1987,
+      "role": "Educator and civil rights activist",
+      "bio": "Septima Clark was born in Charleston, South Carolina, in 1898 and taught in South Carolina schools for more than 30 years. She led citizenship workshops at the Highlander Folk School and later directed education and teaching for the Southern Christian Leadership Conference’s Citizenship Education Program.",
+      "bioSourceUrl": "https://kinginstitute.stanford.edu/clark-septima-poinsette",
+      "mockupQuote": {
+        "printedText": "I believe unconditionally in the ability of people to respond when they are told the truth.",
+        "status": "verified-exact",
+        "documentedText": "I believe unconditionally in the ability of people to respond when they are told the truth.",
+        "notes": "First sentence of the passage the College of Charleston quotes on its “Saint Septima” mural, taken from Clark’s 1970 Antioch College speech “The Challenge to Black and White.” Her handwritten speech is in the Septima Clark Collection at the College of Charleston. The college’s site timed out during research, so the text was confirmed on the Wayback Machine copy of 24 March 2024; the college’s Lowcountry Digital History Initiative exhibit also quotes the sentence."
+      },
+      "quotes": [
+        {
+          "id": "septima-clark-told-the-truth",
+          "text": "I believe unconditionally in the ability of people to respond when they are told the truth.",
+          "type": "personal",
+          "sourceUrl": "https://discovering.cofc.edu/files/show/637",
+          "sourceTitle": "“The Challenge to Black and White,” speech at Antioch College, 1970, as quoted by the College of Charleston (Avery Research Center), “Septima Clark quotation used on ‘Saint Septima’ mural”",
+          "context": "The full quotation on the mural: “I believe unconditionally in the ability of people to respond when they are told the truth. We need to be taught to study rather than to believe, to inquire rather than to affirm.” Archived copy: https://web.archive.org/web/20240324153736/https://discovering.cofc.edu/files/show/637",
+          "onApprovedDesign": true,
+          "evidence": "The mural “Saint Septima” in the Education Center of the College of Charleston quotes from a speech Septima Clark delivered at Antioch College in 1970 entitled “The Challenge to Black and White.” Clark’s handwritten speech is in the Septima Clark Collection at the College of Charleston. The quotation on the mural reads, “I believe unconditionally in the ability of people to respond when they are told the truth. We need to be taught to study rather than to believe, to inquire rather than to affirm.”",
+          "sourceKind": "university"
+        },
+        {
+          "id": "septima-clark-study-rather-than-believe",
+          "text": "We need to be taught to study rather than to believe, to inquire rather than to affirm.",
+          "type": "personal",
+          "sourceUrl": "https://discovering.cofc.edu/files/show/637",
+          "sourceTitle": "“The Challenge to Black and White,” speech at Antioch College, 1970, as quoted by the College of Charleston (Avery Research Center), “Septima Clark quotation used on ‘Saint Septima’ mural”",
+          "context": "The sentence that follows “I believe unconditionally in the ability of people to respond when they are told the truth” in the same speech, as quoted on the mural.",
+          "onApprovedDesign": false,
+          "evidence": "The mural “Saint Septima” in the Education Center of the College of Charleston quotes from a speech Septima Clark delivered at Antioch College in 1970 entitled “The Challenge to Black and White.” Clark’s handwritten speech is in the Septima Clark Collection at the College of Charleston. The quotation on the mural reads, “I believe unconditionally in the ability of people to respond when they are told the truth. We need to be taught to study rather than to believe, to inquire rather than to affirm.”",
+          "sourceKind": "university"
+        }
+      ],
+      "featuredQuoteId": "septima-clark-told-the-truth",
+      "noQuoteNote": null
+    },
+    {
+      "personId": "desmond-tutu",
+      "displayName": "Desmond Tutu",
+      "born": 1931,
+      "died": 2021,
+      "role": "Archbishop and anti-apartheid activist",
+      "bio": "Desmond Tutu was awarded the Nobel Peace Prize in 1984 for his role in the nonviolent campaign against apartheid in South Africa, and in 1986 he was elected Archbishop of Cape Town. He chaired South Africa’s Truth and Reconciliation Commission and was a founding member and chair of The Elders.",
+      "bioSourceUrl": "https://theelders.org/desmond-tutu",
+      "mockupQuote": {
+        "printedText": "If you are neutral in situations of injustice, you have chosen the side of the oppressor.",
+        "status": "documented-different-wording",
+        "documentedText": "If you are neutral in a situation of injustice, you have chosen the side of the oppressor.",
+        "notes": "The earliest printing found, an epigraph credited to “Desmond Tutu, bishop of the Church of the Province of South Africa” in Robert McAfee Brown, Unexpected News: Reading the Bible with Third World Eyes (Westminster Press, 1984), reads “in a situation of injustice.” Tutu’s own collected words use the same phrase: “To be neutral in a situation of injustice is to have chosen sides already” (The Words of Desmond Tutu, 1989). The mockup’s “in situations of injustice” is the later popular form. The Elders, the group Tutu chaired, prints that form on its Tutu page without a citation, but the same site posts “It always seems impossible until it’s done” for Mandela without a source, so it was not treated as an authority on exact wording. No recording or transcript of Tutu saying either version was found. The catalog uses the 1984 wording."
+      },
+      "quotes": [
+        {
+          "id": "desmond-tutu-neutral-in-injustice",
+          "text": "If you are neutral in a situation of injustice, you have chosen the side of the oppressor.",
+          "type": "personal",
+          "sourceUrl": "https://archive.org/details/unexpectednewsre0000brow",
+          "sourceTitle": "Epigraph credited to Desmond Tutu in Robert McAfee Brown, Unexpected News: Reading the Bible with Third World Eyes (Philadelphia: Westminster Press, 1984)",
+          "context": "Brown prints the words after his preface (signed “Heath, Massachusetts, Autumn 1983”), credited to “Desmond Tutu, bishop of the Church of the Province of South Africa.” The epigraph continues: “If an elephant has his foot on the tail of the mouse, and you say you are neutral, the mouse will not appreciate your neutrality.” Later citations give the page as 19. Tutu’s own book The Words of Desmond Tutu (1989; Newmarket Press, 2007) has the related sentence “To be neutral in a situation of injustice is to have chosen sides already.” The archive.org copy is a lending-library scan; the wording was confirmed with archive.org full-text search.",
+          "onApprovedDesign": true,
+          "evidence": "If you are neutral in a situation of injustice, you have chosen the side of the oppressor. If an elephant has his foot on the tail of the mouse, and you say you are neutral, the mouse will not appreciate your neutrality. [...] Desmond Tutu, bishop of the Church of the Province of South Africa",
+          "sourceKind": "publisher"
+        },
+        {
+          "id": "desmond-tutu-human-together",
+          "text": "My humanity is bound up in yours, for we can only be human together.",
+          "type": "excerpt",
+          "sourceUrl": "https://archive.org/details/wordsofdesmondtu0000tutu",
+          "sourceTitle": "The Words of Desmond Tutu, selected by Naomi Tutu (Newmarket Press, 2007; first published 1989)",
+          "context": "Tutu describing ubuntu: “It embraces compassion and toughness. It recognizes that my humanity is bound up in yours, for we can only be human together.” Stored as an excerpt because the sentence begins “It recognizes that.” The archive.org copy is a lending-library scan; the wording was confirmed with archive.org full-text search in both the 1989 and 2007 editions.",
+          "onApprovedDesign": false,
+          "evidence": "It recognizes that my humanity is bound up in yours, for we can only be human together.",
+          "sourceKind": "publisher"
+        }
+      ],
+      "featuredQuoteId": "desmond-tutu-neutral-in-injustice",
+      "noQuoteNote": null
+    },
+    {
+      "personId": "harriet-tubman",
+      "displayName": "Harriet Tubman",
+      "born": 1822,
+      "died": 1913,
+      "role": "Abolitionist and Underground Railroad conductor",
+      "bio": "Harriet Tubman was born into slavery on Maryland’s Eastern Shore in 1822 and escaped in 1849. Over the next decade she made about 13 trips back into Maryland to bring family and friends to freedom, and in 1863 she took part in the Combahee River raid that freed more than 700 enslaved people. She later campaigned for women’s suffrage and died in Auburn, New York, in 1913.",
+      "bioSourceUrl": "https://www.nps.gov/people/harriet-tubman.htm",
+      "mockupQuote": {
+        "printedText": "I never ran my train off the track and I never lost a passenger.",
+        "status": "verified-exact",
+        "documentedText": "I never ran my train off the track and I never lost a passenger.",
+        "notes": "The National Park Service quotes the full remark from an 1896 women’s suffrage convention; the mockup prints its second half, so it is stored as an excerpt. NPS does not name the convention or the contemporary report it relies on."
+      },
+      "quotes": [
+        {
+          "id": "harriet-tubman-never-lost-a-passenger",
+          "text": "I never ran my train off the track and I never lost a passenger.",
+          "type": "excerpt",
+          "sourceUrl": "https://www.nps.gov/articles/harriet-tubman-and-the-underground-railroad.htm",
+          "sourceTitle": "Remarks at a women’s suffrage convention, 1896, as quoted by the National Park Service, “Harriet Tubman and the Underground Railroad”",
+          "context": "NPS gives the full sentence as: “I was the conductor of the Underground Railroad for eight years, and I can say what most conductors can’t say,” followed by “I never ran my train off the track and I never lost a passenger.”",
+          "onApprovedDesign": true,
+          "evidence": "She was proud of her accomplishments and in 1896 spoke at a women’s suffrage convention, “I was the conductor of the Underground Railroad for eight years, and I can say what most conductors can't say [...] I never ran my train off the track and I never lost a passenger.”",
+          "sourceKind": "government"
+        },
+        {
+          "id": "harriet-tubman-they-should-be-free",
+          "text": "But I was free, and they should be free.",
+          "type": "personal",
+          "sourceUrl": "https://docsouth.unc.edu/neh/bradford/bradford.html",
+          "sourceTitle": "Sarah H. Bradford, Scenes in the Life of Harriet Tubman (Auburn, N.Y., 1869), Documenting the American South, University of North Carolina at Chapel Hill",
+          "context": "Tubman describing her arrival in the North, as recorded by Bradford: “I had crossed the line. I was free; but there was no one to welcome me to the land of freedom. I was a stranger in a strange land; and my home, after all, was down in Maryland; because my father, my mother, my brothers, and sisters, and friends were there. But I was free, and they should be free. I would make a home in the North and bring them there, God helping me.”",
+          "onApprovedDesign": false,
+          "evidence": "\"So it was with me,\" she said. \"I had crossed the line. I was free; but there was no one to welcome me to the land of freedom. I was a stranger in a strange land; and my home, after all, was down in Maryland; because my father, my mother, my brothers, and sisters, and friends were there. But I was free, and they should be free. I would make a home in the North and bring them there, God helping me.",
+          "sourceKind": "university"
+        },
+        {
+          "id": "harriet-tubman-fight-for-my-liberty",
+          "text": "No one will take me back alive; I shall fight for my liberty",
+          "type": "excerpt",
+          "sourceUrl": "https://docsouth.unc.edu/neh/bradford/bradford.html",
+          "sourceTitle": "Sarah H. Bradford, Scenes in the Life of Harriet Tubman (Auburn, N.Y., 1869), Documenting the American South, University of North Carolina at Chapel Hill",
+          "context": "Bradford records Tubman, partly in dialect: “I started with this idea in my head, ‘Dere’s two things I’ve got a right to, and dese are, Death or Liberty ... No one will take me back alive; I shall fight for my liberty, and when de time has come for me to go, de Lord will let dem kill me.” The excerpt stops before the dialect spelling.",
+          "onApprovedDesign": false,
+          "evidence": "No one will take me back alive; I shall fight for my liberty, and when de time has come for me to go, de Lord will let dem kill me.",
+          "sourceKind": "university"
+        }
+      ],
+      "featuredQuoteId": "harriet-tubman-never-lost-a-passenger",
+      "noQuoteNote": null
+    },
+    {
+      "personId": "mary-mcleod-bethune",
+      "displayName": "Mary McLeod Bethune",
+      "born": 1875,
+      "died": 1955,
+      "role": "Educator and civil rights leader",
+      "bio": "Mary McLeod Bethune was born near Mayesville, South Carolina, in 1875, one of 17 children of formerly enslaved parents. In 1904 she opened a school in Daytona Beach, Florida, that grew into Bethune-Cookman College, and in 1935 she founded the National Council of Negro Women. She later directed the Division of Negro Affairs of the National Youth Administration under President Franklin D. Roosevelt.",
+      "bioSourceUrl": "https://www.nps.gov/people/mary-mcleod-bethune.htm",
+      "mockupQuote": {
+        "printedText": "I leave you a thirst for education.",
+        "status": "verified-exact",
+        "documentedText": "I LEAVE YOU A THIRST FOR EDUCATION.",
+        "notes": "From her Last Will and Testament (1955) as published by Bethune-Cookman University (the source sets each bequest in capitals). The page is no longer on the live university site; the cited copy is the Wayback Machine capture of 27 November 2020."
+      },
+      "quotes": [
+        {
+          "id": "mary-mcleod-bethune-thirst-for-education",
+          "text": "I leave you a thirst for education.",
+          "type": "personal",
+          "sourceUrl": "https://web.archive.org/web/20201127063512/https://www.cookman.edu/about_BCU/history/lastwill_testament.html",
+          "sourceTitle": "Dr. Bethune’s Last Will & Testament (1955), Bethune-Cookman University",
+          "context": "One of the bequests in the testament Bethune wrote near the end of her life (“as my life draws to a close, I will pass them on to Negroes everywhere”). The section continues: “Knowledge is the prime need of the hour.”",
+          "onApprovedDesign": true,
+          "evidence": "I LEAVE YOU A THIRST FOR EDUCATION. Knowledge is the prime need of the hour.",
+          "sourceKind": "university"
+        },
+        {
+          "id": "mary-mcleod-bethune-i-leave-you-love",
+          "text": "I leave you love.",
+          "type": "personal",
+          "sourceUrl": "https://web.archive.org/web/20201127063512/https://www.cookman.edu/about_BCU/history/lastwill_testament.html",
+          "sourceTitle": "Dr. Bethune’s Last Will & Testament (1955), Bethune-Cookman University",
+          "context": "The first bequest in the testament: “Here, then is my legacy. I LEAVE YOU LOVE. Love builds. It is positive and helpful. It is more beneficial than hate.”",
+          "onApprovedDesign": false,
+          "evidence": "Here, then is my legacy. I LEAVE YOU LOVE. Love builds.",
+          "sourceKind": "university"
+        },
+        {
+          "id": "mary-mcleod-bethune-without-faith",
+          "text": "Without faith, nothing is possible. With it, nothing is impossible.",
+          "type": "personal",
+          "sourceUrl": "https://web.archive.org/web/20201127063512/https://www.cookman.edu/about_BCU/history/lastwill_testament.html",
+          "sourceTitle": "Dr. Bethune’s Last Will & Testament (1955), Bethune-Cookman University",
+          "context": "From the bequest “I LEAVE YOU FAITH. Faith is the first factor in a life devoted to service. Without faith, nothing is possible. With it, nothing is impossible. Faith in God is the greatest power, but great, too, is faith in oneself.”",
+          "onApprovedDesign": false,
+          "evidence": "I LEAVE YOU FAITH. Faith is the first factor in a life devoted to service. Without faith, nothing is possible. With it, nothing is impossible.",
+          "sourceKind": "university"
+        }
+      ],
+      "featuredQuoteId": "mary-mcleod-bethune-thirst-for-education",
+      "noQuoteNote": null
+    },
+    {
+      "personId": "mary-church-terrell",
+      "displayName": "Mary Church Terrell",
+      "born": 1863,
+      "died": 1954,
+      "role": "Civil rights activist and suffragist",
+      "bio": "Mary Church Terrell was born in Memphis, Tennessee, in 1863 to formerly enslaved parents and earned bachelor’s and master’s degrees from Oberlin College. She served as president of the National Association of Colored Women and supported women’s suffrage, including picketing the White House.",
+      "bioSourceUrl": "https://www.nps.gov/people/mary-church-terrell.htm",
+      "mockupQuote": {
+        "printedText": "Lifting as we climb.",
+        "status": "verified-exact",
+        "documentedText": "lifting as we climb",
+        "notes": "Owner should know: “Lifting as we climb” was also the motto of the National Association of Colored Women, which Terrell helped found in 1896 and led as president from 1896 to 1901 (National Women’s History Museum). It is cataloged under her name, as an excerpt, because she used the words herself in her 1898 address “The Progress of Colored Women,” given while she was president of the National Association of Colored Women (Library of Congress text). The National Women’s History Museum calls the phrase “her words”; no source checked shows who first coined it."
+      },
+      "quotes": [
+        {
+          "id": "mary-church-terrell-lifting-as-we-climb",
+          "text": "Lifting as we climb.",
+          "type": "excerpt",
+          "sourceUrl": "https://www.loc.gov/item/90898298/",
+          "sourceTitle": "“The Progress of Colored Women,” address before the National American Women’s Suffrage Association, Columbia Theater, Washington, D.C., February 18, 1898 (Library of Congress, African American Pamphlet Collection)",
+          "context": "The full sentence: “And so, lifting as we climb, onward and upward we go, struggling and striving, and hoping that the buds and blossoms of our desires will burst into glorious fruition ere long.” The same words served as the motto of the National Association of Colored Women, of which Terrell was president.",
+          "onApprovedDesign": true,
+          "evidence": "And so, lifting as we climb, onward and upward we go, struggling and striving, and hoping that the buds and blossoms of our desires will burst into glorious fruition ere long.",
+          "sourceKind": "archive"
+        },
+        {
+          "id": "mary-church-terrell-bar-of-justice",
+          "text": "Seeking no favors because of our color, nor patronage because of our needs, we knock at the bar of justice, asking an equal chance.",
+          "type": "personal",
+          "sourceUrl": "https://www.loc.gov/item/90898298/",
+          "sourceTitle": "“The Progress of Colored Women,” address before the National American Women’s Suffrage Association, Columbia Theater, Washington, D.C., February 18, 1898 (Library of Congress, African American Pamphlet Collection)",
+          "context": "The closing sentence of the 1898 address.",
+          "onApprovedDesign": false,
+          "evidence": "Seeking no favors because of our color, nor patronage because of our needs, we knock at the bar of justice, asking an equal chance.",
+          "sourceKind": "archive"
+        }
+      ],
+      "featuredQuoteId": "mary-church-terrell-lifting-as-we-climb",
+      "noQuoteNote": null
+    },
+    {
+      "personId": "booker-t-washington",
+      "displayName": "Booker T. Washington",
+      "born": 1856,
+      "died": 1915,
+      "role": "Educator who led Tuskegee Institute",
+      "bio": "Booker T. Washington was born enslaved in Franklin County, Virginia, in 1856 and worked as a janitor to put himself through Hampton Institute. In 1881 he went to Alabama to lead the new Tuskegee State Normal School, which opened that July with 30 students. His 1895 Atlanta Exposition speech, which W. E. B. Du Bois nicknamed the Atlanta Compromise, made him nationally known.",
+      "bioSourceUrl": "https://www.nps.gov/tuin/learn/historyculture/booker-t-washington.htm",
+      "mockupQuote": {
+        "printedText": "Cast down your bucket where you are.",
+        "status": "verified-exact",
+        "documentedText": "Cast down your bucket where you are.",
+        "notes": "The refrain of the parable in his 1895 Atlanta Exposition Address. Owner should know the address is the one Du Bois nicknamed the “Atlanta Compromise” (NPS), and it also contains the line “In all things that are purely social we can be as separate as the fingers, yet one as the hand in all things essential to mutual progress,” so product copy may want to give context."
+      },
+      "quotes": [
+        {
+          "id": "booker-t-washington-cast-down-your-bucket",
+          "text": "Cast down your bucket where you are.",
+          "type": "personal",
+          "sourceUrl": "https://sourcebooks.web.fordham.edu/mod/1895washington-atlanta.asp",
+          "sourceTitle": "Atlanta Exposition Address, September 18, 1895, text from The Booker T. Washington Papers, vol. 3 (University of Illinois Press, 1974), Fordham University Internet Modern History Sourcebook",
+          "context": "A ship lost at sea signals for water and is told by a friendly vessel, “Cast down your bucket where you are”; its captain does so and draws up fresh water from the mouth of the Amazon. Washington repeats the phrase to his audience, urging them to “cast it down” in agriculture, mechanics, commerce, domestic service and the professions.",
+          "onApprovedDesign": true,
+          "evidence": "The answer from the friendly vessel at once came back, \"Cast down your bucket where you are.\"",
+          "sourceKind": "university"
+        },
+        {
+          "id": "booker-t-washington-dignity-in-tilling",
+          "text": "No race can prosper till it learns that there is as much dignity in tilling a field as in writing a poem.",
+          "type": "personal",
+          "sourceUrl": "https://sourcebooks.web.fordham.edu/mod/1895washington-atlanta.asp",
+          "sourceTitle": "Atlanta Exposition Address, September 18, 1895, text from The Booker T. Washington Papers, vol. 3 (University of Illinois Press, 1974), Fordham University Internet Modern History Sourcebook",
+          "context": "From the same address; it follows his call to “dignify and glorify common labour, and put brains and skill into the common occupations of life.”",
+          "onApprovedDesign": false,
+          "evidence": "No race can prosper till it learns that there is as much dignity in tilling a field as in writing a poem.",
+          "sourceKind": "university"
+        },
+        {
+          "id": "booker-t-washington-no-defense-or-security",
+          "text": "There is no defense or security for any of us except in the highest intelligence and development of all.",
+          "type": "personal",
+          "sourceUrl": "https://sourcebooks.web.fordham.edu/mod/1895washington-atlanta.asp",
+          "sourceTitle": "Atlanta Exposition Address, September 18, 1895, text from The Booker T. Washington Papers, vol. 3 (University of Illinois Press, 1974), Fordham University Internet Modern History Sourcebook",
+          "context": "From the same address.",
+          "onApprovedDesign": false,
+          "evidence": "There is no defense or security for any of us except in the highest intelligence and development of all.",
+          "sourceKind": "university"
+        }
+      ],
+      "featuredQuoteId": "booker-t-washington-cast-down-your-bucket",
+      "noQuoteNote": null
+    },
+    {
+      "personId": "marcus-garvey",
+      "displayName": "Marcus Garvey",
+      "born": 1887,
+      "died": 1940,
+      "role": "Founder of the Universal Negro Improvement Association",
+      "bio": "Jamaican-born Marcus Garvey founded the Universal Negro Improvement Association in 1914 and came to the United States in 1916. He was deported to Jamaica in 1927 and died in 1940.",
+      "bioSourceUrl": "https://www.international.ucla.edu/asc/mgpp/lifeintr",
+      "mockupQuote": {
+        "printedText": "Up, you mighty race, you can accomplish what you will.",
+        "status": "verified-minor-variance",
+        "documentedText": "Up, you mighty race! You can accomplish what you will.",
+        "notes": "Documented as Garvey’s rallying cry rather than as a line from a dated speech. Historian E. David Cronon (Marcus Garvey, Prentice-Hall, 1973) writes: “Up, you mighty race!” Garvey thundered. “You can accomplish what you will.” Amy Jacques Garvey, his widow, gives “Up you mighty race, you can accomplish what you will” as his cry in Garvey and Garveyism (Collier Books, 1970), and UCLA’s profile of Garvey Papers editor Robert Hill cites “Up, you mighty race!” as Garvey’s call. Same words as the mockup; only the punctuation differs. One page from Virginia Commonwealth University’s Social Welfare History Project (republished from BlackPast) calls it “Washington’s inspirational phrase” with “conquer” for “accomplish”; nothing found supports that, and the scholarly sources credit Garvey. No primary transcript was found."
+      },
+      "quotes": [
+        {
+          "id": "marcus-garvey-up-you-mighty-race",
+          "text": "Up, you mighty race! You can accomplish what you will.",
+          "type": "personal",
+          "sourceUrl": "https://archive.org/details/marcusgarvey0000cron",
+          "sourceTitle": "As quoted in E. David Cronon, ed., Marcus Garvey (Englewood Cliffs, N.J.: Prentice-Hall, 1973)",
+          "context": "Cronon quotes the cry right after describing the riots of the summer of 1919. His earlier book Black Moses (University of Wisconsin Press, 1955) titles a chapter “Up, You Mighty Race!” Amy Jacques Garvey, Garvey and Garveyism (1970): “The cry ‘Up you mighty race, you can accomplish what you will’ was a call to the black man to reclaim ...” UCLA Newsroom on Robert Hill: https://newsroom.ucla.edu/magazine/marcus-garvey-activist-robert-hill. The archive.org copies are lending-library scans; the wording was confirmed with archive.org full-text search.",
+          "onApprovedDesign": true,
+          "evidence": "riots throughout the country in the summer of 1919. “Up, you mighty race!\" Garvey thundered. “You can accomplish what you will.\" [...] The cry “Up you mighty race, you can accomplish what you will” was a call to the black man to reclaim",
+          "sourceKind": "publisher"
+        },
+        {
+          "id": "marcus-garvey-won-before-you-started",
+          "text": "With confidence you have won even before you have started.",
+          "type": "personal",
+          "sourceUrl": "https://archive.org/details/ThePhilosophyOpinionsOfMarcusGarveyOrAfricaForTheAfricans",
+          "sourceTitle": "Philosophy and Opinions of Marcus Garvey, compiled by Amy Jacques Garvey (first published 1923), Journal of Pan African Studies eBook edition, 2009",
+          "context": "From the sayings his wife compiled from his speeches and writings: “If you have no confidence in self you are twice defeated in the race of life. With confidence you have won even before you have started.”",
+          "onApprovedDesign": false,
+          "evidence": "If you have no confidence in self you are twice defeated in the race of life. With confidence you have won even before you have started.",
+          "sourceKind": "primary"
+        },
+        {
+          "id": "marcus-garvey-liberate-ourselves",
+          "text": "We have to liberate ourselves.",
+          "type": "personal",
+          "sourceUrl": "https://archive.org/details/ThePhilosophyOpinionsOfMarcusGarveyOrAfricaForTheAfricans",
+          "sourceTitle": "Philosophy and Opinions of Marcus Garvey, compiled by Amy Jacques Garvey (first published 1923), Journal of Pan African Studies eBook edition, 2009",
+          "context": "“For over three hundred years the white man has been our oppressor, and he naturally is not going to liberate us to the higher freedom, the truer liberty, and the truer democracy. We have to liberate ourselves.”",
+          "onApprovedDesign": false,
+          "evidence": "For over three hundred years the white man has been our oppressor, and he naturally is not going to liberate us to the higher freedom, the truer liberty, and the truer democracy. We have to liberate ourselves.",
+          "sourceKind": "primary"
+        }
+      ],
+      "featuredQuoteId": "marcus-garvey-up-you-mighty-race",
+      "noQuoteNote": null
+    },
+    {
+      "personId": "nelson-mandela",
+      "displayName": "Nelson Mandela",
+      "born": 1918,
+      "died": 2013,
+      "role": "Anti-apartheid leader and President of South Africa",
+      "bio": "Nelson Mandela was imprisoned from 1962 to 1990 for his role in the struggle against apartheid in South Africa. He received the Nobel Peace Prize in 1993 and served as the first president of post-apartheid South Africa from 1994 to 1999. In 2007 he founded The Elders.",
+      "bioSourceUrl": "https://theelders.org/nelson-mandela",
+      "mockupQuote": {
+        "printedText": "Education is the most powerful weapon which you can use to change the world.",
+        "status": "documented-different-wording",
+        "documentedText": "Education is the most powerful weapon we can use to change the world",
+        "notes": "The Nelson Mandela Foundation’s transcript of his 16 July 2003 speech at the launch of Mindset Network reads “we can use,” not “which you can use,” in both the verbatim and the prepared versions. The clause is the first half of a longer sentence, so it is stored as an excerpt. The Foundation’s archive blocks automated requests; the text was confirmed on the Wayback Machine copy of 3 March 2026."
+      },
+      "quotes": [
+        {
+          "id": "nelson-mandela-most-powerful-weapon",
+          "text": "Education is the most powerful weapon we can use to change the world.",
+          "type": "excerpt",
+          "sourceUrl": "https://archive.nelsonmandela.org/index.php/za-com-mr-s-909",
+          "sourceTitle": "“Lighting your way to a better future,” speech at the launch of Mindset Network, 16 July 2003, Nelson Mandela Foundation archive (ZA COM MR-S-909)",
+          "context": "The full sentence: “Education is the most powerful weapon we can use to change the world and Mindset Network is a powerful part of that world changing arsenal.” Archived copy: https://web.archive.org/web/20260303222132/https://archive.nelsonmandela.org/index.php/za-com-mr-s-909",
+          "onApprovedDesign": true,
+          "evidence": "Education is the most powerful weapon we can use to change the world and Mindset Network is a powerful part of that world changing arsenal.",
+          "sourceKind": "foundation"
+        },
+        {
+          "id": "nelson-mandela-prepared-to-die",
+          "text": "It is an ideal which I hope to live for and to achieve. But if needs be, it is an ideal for which I am prepared to die.",
+          "type": "personal",
+          "sourceUrl": "https://nelsonmandela.org/news/entry/i-am-prepared-to-die",
+          "sourceTitle": "Statement from the dock at the Rivonia Trial, 20 April 1964, Nelson Mandela Foundation",
+          "context": "The closing words of the statement: “During my lifetime I have dedicated myself to this struggle of the African people. I have fought against white domination, and I have fought against black domination. I have cherished the ideal of a democratic and free society in which all persons live together in harmony and with equal opportunities. It is an ideal which I hope to live for and to achieve. But if needs be, it is an ideal for which I am prepared to die.” The United Nations publishes the same text.",
+          "onApprovedDesign": false,
+          "evidence": "It is an ideal which I hope to live for and to achieve. But if needs be, it is an ideal for which I am prepared to die.",
+          "sourceKind": "foundation"
+        },
+        {
+          "id": "nelson-mandela-taught-to-love",
+          "text": "People must learn to hate, and if they can learn to hate, they can be taught to love.",
+          "type": "excerpt",
+          "sourceUrl": "https://archive.org/details/longwalktofreed000mand",
+          "sourceTitle": "Long Walk to Freedom: The Autobiography of Nelson Mandela (Boston: Little, Brown, 1995 edition)",
+          "context": "The passage reads: “No one is born hating another person because of the colour of his skin, or his background, or his religion. People must learn to hate, and if they can learn to hate, they can be taught to love, for love comes more naturally to the human heart than its opposite.” The Elders, which Mandela founded, quote it on his profile page. The archive.org copy is a lending-library scan; the wording was confirmed with archive.org full-text search.",
+          "onApprovedDesign": false,
+          "evidence": "his background, or his religion. People must learn to hate, and if they can learn to hate, they can be taught to love, for love comes more naturally to the human heart than its opposite.",
+          "sourceKind": "publisher"
+        }
+      ],
+      "featuredQuoteId": "nelson-mandela-most-powerful-weapon",
+      "noQuoteNote": null
+    }
+  ]
+}

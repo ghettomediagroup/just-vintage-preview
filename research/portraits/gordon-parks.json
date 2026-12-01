@@ -1,0 +1,14 @@
+{
+  "personId": "gordon-parks",
+  "status": "accepted",
+  "file": "assets-src/portraits/original/gordon-parks.tif",
+  "sourcePage": "https://commons.wikimedia.org/wiki/File:Civil_Rights_March_on_Washington,_D.C._(Photographer_Gordon_Parks.)_-_NARA_-_542074.tif",
+  "originalSource": "U.S. National Archives and Records Administration, NAID 542074 (https://catalog.archives.gov/id/542074)",
+  "author": "Rowland Scherman, U.S. Information Agency",
+  "date": "1963-08-28",
+  "license": "Public domain",
+  "licenseEvidence": "Commons extmetadata LicenseShortName = Public domain, Copyrighted = False; file page tags PD-USGov and NARA-cooperation (uploaded by the National Archives). NARA title: Civil Rights March on Washington, D.C. (Photographer Gordon Parks.)",
+  "credit": "U.S. National Archives and Records Administration",
+  "notes": "At the March on Washington: head and shoulders, three-quarter view toward screen right, mustache, light jacket with a camera strap (the mockup shows him with a camera). File on disk: a lossless crop (x=386, y=0, 1094x1420, uncompressed TIFF, no other changes) of the 2000x1420 NARA TIFF, made so that a second man at the right edge (his face at x=1712 in the original) is excluded; on the full frame Apple Vision merges both men into one subject. His hand holding a pencil remains at the lower right edge and falls in the fade. Face box about 414 px. The only public domain photo of Parks found: the other Commons photos are CC BY 4.0 (Los Angeles Times via UCLA) or CC BY-SA 2.0, and the 1991 LOC portrait carries Publication may be restricted.",
+  "rejectReason": null
+}

@@ -1,0 +1,353 @@
+[
+  {
+    "personId": "a-philip-randolph",
+    "light": "/portraits/a-philip-randolph-light.webp",
+    "dark": "/portraits/a-philip-randolph-dark.webp",
+    "alt": "Halftone portrait of A. Philip Randolph",
+    "credit": "Library of Congress, Prints and Photographs Division",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:A._Philip_Randolph_1963_NYWTS.jpg",
+    "license": "Public domain"
+  },
+  {
+    "personId": "barbara-jordan",
+    "light": "/portraits/barbara-jordan-light.webp",
+    "dark": "/portraits/barbara-jordan-dark.webp",
+    "alt": "Halftone portrait of Barbara Jordan",
+    "credit": "U.S. House of Representatives, Office of the Clerk",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rep._Barbara_Jordan_-_Restoration.jpg",
+    "license": "Public domain"
+  },
+  {
+    "personId": "bayard-rustin",
+    "light": "/portraits/bayard-rustin-light.webp",
+    "dark": "/portraits/bayard-rustin-dark.webp",
+    "alt": "Halftone portrait of Bayard Rustin",
+    "credit": "Library of Congress, Prints and Photographs Division",
+    "sourceUrl": "https://www.loc.gov/item/2003688133/",
+    "license": "Public domain"
+  },
+  {
+    "personId": "bessie-coleman",
+    "light": "/portraits/bessie-coleman-light.webp",
+    "dark": "/portraits/bessie-coleman-dark.webp",
+    "alt": "Halftone portrait of Bessie Coleman",
+    "credit": "National Air and Space Museum, Smithsonian Institution",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bessie_Coleman,_First_African_American_Pilot_-_GPN-2004-00027.jpg",
+    "license": "Public domain"
+  },
+  {
+    "personId": "booker-t-washington",
+    "light": "/portraits/booker-t-washington-light.webp",
+    "dark": "/portraits/booker-t-washington-dark.webp",
+    "alt": "Halftone portrait of Booker T. Washington",
+    "credit": "Library of Congress, Prints and Photographs Division",
+    "sourceUrl": "https://www.loc.gov/item/2016857180/",
+    "license": "Public domain"
+  },
+  {
+    "personId": "desmond-tutu",
+    "light": "/portraits/desmond-tutu-light.webp",
+    "dark": "/portraits/desmond-tutu-dark.webp",
+    "alt": "Halftone portrait of Desmond Tutu",
+    "credit": "Nationaal Archief, Fotocollectie Anefo",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aankomst_SG_Zuid-Afrikaanse_raad_van_Kerken,_Desmond_Tutu_op_Schiphol,_na_uitnodiging_Nederlandse_raad_van_Kerken,_Desmond_Tutu,_Bestanddeelnr_931-3829.jpg",
+    "license": "CC0"
+  },
+  {
+    "personId": "elder-watson-diggs",
+    "light": "/portraits/elder-watson-diggs-light.webp",
+    "dark": "/portraits/elder-watson-diggs-dark.webp",
+    "alt": "Halftone portrait of Elder Watson Diggs",
+    "credit": "Kappa Alpha Nu Journal, April 1914",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Elder_watson_diggs_1914.jpg",
+    "license": "Public domain"
+  },
+  {
+    "personId": "ella-baker",
+    "light": "/portraits/ella-baker-light.webp",
+    "dark": "/portraits/ella-baker-dark.webp",
+    "alt": "Halftone portrait of Ella Baker",
+    "credit": "Wikimedia Commons (public domain)",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ella_J._Baker_1953_Edit_(HQ).jpg",
+    "license": "Public domain"
+  },
+  {
+    "personId": "ernest-everett-just",
+    "light": "/portraits/ernest-everett-just-light.webp",
+    "dark": "/portraits/ernest-everett-just-dark.webp",
+    "alt": "Halftone portrait of Ernest Everett Just",
+    "credit": "Wikimedia Commons (public domain)",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ernest_Everett_Just,_Professor_of_Physiology,_Howard_University.jpg",
+    "license": "Public domain"
+  },
+  {
+    "personId": "fannie-lou-hamer",
+    "light": "/portraits/fannie-lou-hamer-light.webp",
+    "dark": "/portraits/fannie-lou-hamer-dark.webp",
+    "alt": "Halftone portrait of Fannie Lou Hamer",
+    "credit": "Library of Congress, Prints and Photographs Division",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fannie_Lou_Hamer_1964-08-22.png",
+    "license": "Public domain"
+  },
+  {
+    "personId": "fred-hampton",
+    "light": "/portraits/fred-hampton-light.webp",
+    "dark": "/portraits/fred-hampton-dark.webp",
+    "alt": "Halftone portrait of Fred Hampton",
+    "credit": "Wikimedia Commons (public domain)",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fred_Hampton_speaks_at_a_rally_in_Grant_Park,_Chicago,_1969.jpg",
+    "license": "Public domain"
+  },
+  {
+    "personId": "frederick-douglass",
+    "light": "/portraits/frederick-douglass-light.webp",
+    "dark": "/portraits/frederick-douglass-dark.webp",
+    "alt": "Halftone portrait of Frederick Douglass",
+    "credit": "U.S. National Archives and Records Administration",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Frederick_Douglass_(circa_1879).jpg",
+    "license": "Public domain"
+  },
+  {
+    "personId": "gordon-parks",
+    "light": "/portraits/gordon-parks-light.webp",
+    "dark": "/portraits/gordon-parks-dark.webp",
+    "alt": "Halftone portrait of Gordon Parks",
+    "credit": "U.S. National Archives and Records Administration",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Civil_Rights_March_on_Washington,_D.C._(Photographer_Gordon_Parks.)_-_NARA_-_542074.tif",
+    "license": "Public domain"
+  },
+  {
+    "personId": "gwendolyn-brooks",
+    "light": "/portraits/gwendolyn-brooks-light.webp",
+    "dark": "/portraits/gwendolyn-brooks-dark.webp",
+    "alt": "Halftone portrait of Gwendolyn Brooks",
+    "credit": "Wikimedia Commons (public domain)",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gwendolyn_Brooks_ACME_1950.jpg",
+    "license": "Public domain"
+  },
+  {
+    "personId": "harriet-tubman",
+    "light": "/portraits/harriet-tubman-light.webp",
+    "dark": "/portraits/harriet-tubman-dark.webp",
+    "alt": "Halftone portrait of Harriet Tubman",
+    "credit": "Collection of the Smithsonian National Museum of African American History and Culture",
+    "sourceUrl": "https://nmaahc.si.edu/object/nmaahc_2009.50.2",
+    "license": "Public domain"
+  },
+  {
+    "personId": "ida-b-wells",
+    "light": "/portraits/ida-b-wells-light.webp",
+    "dark": "/portraits/ida-b-wells-dark.webp",
+    "alt": "Halftone portrait of Ida B. Wells",
+    "credit": "National Portrait Gallery, Smithsonian Institution",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mary_Garrity_-_Ida_B._Wells-Barnett_-_Google_Art_Project_-_restoration_crop.jpg",
+    "license": "Public domain"
+  },
+  {
+    "personId": "jackie-robinson",
+    "light": "/portraits/jackie-robinson-light.webp",
+    "dark": "/portraits/jackie-robinson-dark.webp",
+    "alt": "Halftone portrait of Jackie Robinson",
+    "credit": "National Portrait Gallery, Smithsonian Institution",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jackie_Robinson,_NPG_97_135.jpg",
+    "license": "CC0"
+  },
+  {
+    "personId": "james-baldwin",
+    "light": "/portraits/james-baldwin-light.webp",
+    "dark": "/portraits/james-baldwin-dark.webp",
+    "alt": "Halftone portrait of James Baldwin",
+    "credit": "Library of Congress, Prints and Photographs Division, Carl Van Vechten Collection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jamesbaldwin.jpg",
+    "license": "Public domain"
+  },
+  {
+    "personId": "james-weldon-johnson",
+    "light": "/portraits/james-weldon-johnson-light.webp",
+    "dark": "/portraits/james-weldon-johnson-dark.webp",
+    "alt": "Halftone portrait of James Weldon Johnson",
+    "credit": "Library of Congress, Prints and Photographs Division",
+    "sourceUrl": "https://www.loc.gov/item/2004663098/",
+    "license": "Public domain"
+  },
+  {
+    "personId": "john-lewis",
+    "light": "/portraits/john-lewis-light.webp",
+    "dark": "/portraits/john-lewis-dark.webp",
+    "alt": "Halftone portrait of John Lewis",
+    "credit": "Library of Congress, Prints and Photographs Division",
+    "sourceUrl": "https://www.loc.gov/item/2011647995/",
+    "license": "Public domain"
+  },
+  {
+    "personId": "langston-hughes",
+    "light": "/portraits/langston-hughes-light.webp",
+    "dark": "/portraits/langston-hughes-dark.webp",
+    "alt": "Halftone portrait of Langston Hughes",
+    "credit": "Library of Congress, Prints and Photographs Division",
+    "sourceUrl": "https://www.loc.gov/item/2017830103/",
+    "license": "Public domain"
+  },
+  {
+    "personId": "malcolm-x",
+    "light": "/portraits/malcolm-x-light.webp",
+    "dark": "/portraits/malcolm-x-dark.webp",
+    "alt": "Halftone portrait of Malcolm X",
+    "credit": "Library of Congress, Prints and Photographs Division",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Malcolm_X_NYWTS_4.jpg",
+    "license": "Public domain"
+  },
+  {
+    "personId": "marcus-garvey",
+    "light": "/portraits/marcus-garvey-light.webp",
+    "dark": "/portraits/marcus-garvey-dark.webp",
+    "alt": "Halftone portrait of Marcus Garvey",
+    "credit": "Library of Congress, Prints and Photographs Division",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marcus_Garvey,_%22Provisional_President_of_Africa%22,_by_the_Keystone_View_Company.jpg",
+    "license": "Public domain"
+  },
+  {
+    "personId": "martin-luther-king-jr",
+    "light": "/portraits/martin-luther-king-jr-light.webp",
+    "dark": "/portraits/martin-luther-king-jr-dark.webp",
+    "alt": "Halftone portrait of Martin Luther King Jr.",
+    "credit": "Library of Congress, Prints and Photographs Division",
+    "sourceUrl": "https://www.loc.gov/item/2003688129/",
+    "license": "Public domain"
+  },
+  {
+    "personId": "mary-church-terrell",
+    "light": "/portraits/mary-church-terrell-light.webp",
+    "dark": "/portraits/mary-church-terrell-dark.webp",
+    "alt": "Halftone portrait of Mary Church Terrell",
+    "credit": "Library of Congress, Prints and Photographs Division",
+    "sourceUrl": "https://www.loc.gov/item/95519620/",
+    "license": "Public domain"
+  },
+  {
+    "personId": "mary-lou-allison-gardner-little",
+    "light": "/portraits/mary-lou-allison-gardner-little-light.webp",
+    "dark": "/portraits/mary-lou-allison-gardner-little-dark.webp",
+    "alt": "Halftone portrait of Mary Lou Allison Gardner Little",
+    "credit": "Shortridge High School Annual, 1915",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:MaryLouAllisonGardnerLittle1915.png",
+    "license": "Public domain"
+  },
+  {
+    "personId": "mary-mcleod-bethune",
+    "light": "/portraits/mary-mcleod-bethune-light.webp",
+    "dark": "/portraits/mary-mcleod-bethune-dark.webp",
+    "alt": "Halftone portrait of Mary McLeod Bethune",
+    "credit": "Library of Congress, Prints and Photographs Division",
+    "sourceUrl": "https://www.loc.gov/item/2017841904/",
+    "license": "Public domain"
+  },
+  {
+    "personId": "maya-angelou",
+    "light": "/portraits/maya-angelou-light.webp",
+    "dark": "/portraits/maya-angelou-dark.webp",
+    "alt": "Halftone portrait of Maya Angelou",
+    "credit": "William J. Clinton Presidential Library",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Angelou_at_Clinton_inauguration_(cropped_2).jpg",
+    "license": "Public domain"
+  },
+  {
+    "personId": "medgar-evers",
+    "light": "/portraits/medgar-evers-light.webp",
+    "dark": "/portraits/medgar-evers-dark.webp",
+    "alt": "Halftone portrait of Medgar Evers",
+    "credit": "Wikimedia Commons (public domain)",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Medgar_Evers_press_photo.jpg",
+    "license": "Public domain"
+  },
+  {
+    "personId": "nelson-mandela",
+    "light": "/portraits/nelson-mandela-light.webp",
+    "dark": "/portraits/nelson-mandela-dark.webp",
+    "alt": "Halftone portrait of Nelson Mandela",
+    "credit": "William J. Clinton Presidential Library",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:President_Bill_Clinton_with_Nelson_Mandela.jpg",
+    "license": "Public domain"
+  },
+  {
+    "personId": "nikki-giovanni",
+    "light": "/portraits/nikki-giovanni-light.webp",
+    "dark": "/portraits/nikki-giovanni-dark.webp",
+    "alt": "Halftone portrait of Nikki Giovanni",
+    "credit": "U.S. Air Force",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nikki_Giovanni_Mountain_Home.JPG",
+    "license": "Public domain"
+  },
+  {
+    "personId": "nina-simone",
+    "light": "/portraits/nina-simone-light.webp",
+    "dark": "/portraits/nina-simone-dark.webp",
+    "alt": "Halftone portrait of Nina Simone",
+    "credit": "Nationaal Archief (National Archives of the Netherlands), Anefo collection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nina_Simone_1965_-_restoration1.jpg",
+    "license": "CC0"
+  },
+  {
+    "personId": "paul-robeson",
+    "light": "/portraits/paul-robeson-light.webp",
+    "dark": "/portraits/paul-robeson-dark.webp",
+    "alt": "Halftone portrait of Paul Robeson",
+    "credit": "Library of Congress, Prints and Photographs Division",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paul_Robeson_1942_crop.jpg",
+    "license": "Public domain"
+  },
+  {
+    "personId": "rosa-parks",
+    "light": "/portraits/rosa-parks-light.webp",
+    "dark": "/portraits/rosa-parks-dark.webp",
+    "alt": "Halftone portrait of Rosa Parks",
+    "credit": "Library of Congress, Prints and Photographs Division",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rosa_Parks,_November_1956_(cropped).jpg",
+    "license": "Public domain"
+  },
+  {
+    "personId": "shirley-chisholm",
+    "light": "/portraits/shirley-chisholm-light.webp",
+    "dark": "/portraits/shirley-chisholm-dark.webp",
+    "alt": "Halftone portrait of Shirley Chisholm",
+    "credit": "Library of Congress, Prints and Photographs Division",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shirley_Chisholm.jpg",
+    "license": "Public domain"
+  },
+  {
+    "personId": "sojourner-truth",
+    "light": "/portraits/sojourner-truth-light.webp",
+    "dark": "/portraits/sojourner-truth-dark.webp",
+    "alt": "Halftone portrait of Sojourner Truth",
+    "credit": "National Portrait Gallery, Smithsonian Institution",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Unidentified_Artist_-_Sojourner_Truth_-_Google_Art_Project.jpg",
+    "license": "Public domain"
+  },
+  {
+    "personId": "thurgood-marshall",
+    "light": "/portraits/thurgood-marshall-light.webp",
+    "dark": "/portraits/thurgood-marshall-dark.webp",
+    "alt": "Halftone portrait of Thurgood Marshall",
+    "credit": "U.S. National Archives and Records Administration",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thurgoodmarshall1967_(close_up_cropped).jpg",
+    "license": "Public domain"
+  },
+  {
+    "personId": "toni-morrison",
+    "light": "/portraits/toni-morrison-light.webp",
+    "dark": "/portraits/toni-morrison-dark.webp",
+    "alt": "Halftone portrait of Toni Morrison",
+    "credit": "Library of Congress, Prints and Photographs Division",
+    "sourceUrl": "https://www.loc.gov/item/2020731991/",
+    "license": "No known restrictions on publication (Library of Congress)"
+  },
+  {
+    "personId": "w-e-b-du-bois",
+    "light": "/portraits/w-e-b-du-bois-light.webp",
+    "dark": "/portraits/w-e-b-du-bois-dark.webp",
+    "alt": "Halftone portrait of W. E. B. Du Bois",
+    "credit": "National Portrait Gallery, Smithsonian Institution",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:W.E.B._Du_Bois_by_James_E._Purdy,_1907_(3x4).jpg",
+    "license": "Public domain"
+  }
+]

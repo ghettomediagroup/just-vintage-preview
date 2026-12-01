@@ -1,0 +1,95 @@
+/* Footer: the dark inside of the shirt, with the collar mark in oatmeal. */
+.site-footer {
+  margin-top: clamp(1.5rem, 4vw, 2.5rem);
+  background: var(--color-ink);
+  color: var(--color-oatmeal);
+}
+
+.site-footer a {
+  color: inherit;
+}
+.site-footer :focus-visible {
+  outline-color: var(--color-brick-light);
+}
+
+.site-footer__inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-6);
+  padding-block: var(--space-7) var(--space-6);
+}
+
+.site-footer__mark {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  text-decoration: none;
+  border-radius: var(--radius-sm);
+}
+.site-footer__mark .wordmark {
+  align-items: flex-start;
+}
+
+.site-footer__tagline {
+  max-width: 30ch;
+  margin: var(--space-4) 0 0;
+  color: var(--color-on-dark-muted);
+  font-family: var(--font-serif);
+  font-size: 1.05rem;
+  font-style: italic;
+  line-height: 1.5;
+}
+
+.site-footer__nav {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr));
+  gap: var(--space-5);
+}
+
+.site-footer__heading {
+  margin: 0 0 var(--space-3);
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--color-brick-light);
+}
+
+.site-footer ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.site-footer li a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  text-decoration: none;
+}
+.site-footer li a:hover {
+  text-decoration: underline;
+}
+
+.site-footer__note p {
+  max-width: 34ch;
+  margin: 0;
+  color: var(--color-on-dark-muted);
+}
+
+.site-footer__legal {
+  padding-block: var(--space-4) var(--space-5);
+  border-top: 1px solid rgba(231, 218, 197, 0.16);
+}
+.site-footer__legal p {
+  margin: 0;
+  font-size: 0.85rem;
+  color: var(--color-on-dark-muted);
+}
+
+@media (min-width: 52em) {
+  .site-footer__inner {
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 1.4fr) minmax(0, 1fr);
+    align-items: start;
+  }
+}

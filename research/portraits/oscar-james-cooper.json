@@ -1,0 +1,14 @@
+{
+  "personId": "oscar-james-cooper",
+  "status": "rejected",
+  "file": null,
+  "sourcePage": null,
+  "originalSource": null,
+  "author": null,
+  "date": null,
+  "license": null,
+  "licenseEvidence": null,
+  "credit": null,
+  "notes": "The Wikipedia article (Wikidata Q110409084) has no image. The only Commons file, Dr. Oscar James Cooper.jpg (CC0, 2026), is a photo of a Pennsylvania historical marker with text only, no portrait. Nothing at the Library of Congress.",
+  "rejectReason": "no public domain or CC0 photograph found"
+}

@@ -1,0 +1,14 @@
+{
+  "personId": "maya-angelou",
+  "status": "accepted",
+  "file": "assets-src/portraits/original/maya-angelou.jpg",
+  "sourcePage": "https://commons.wikimedia.org/wiki/File:Angelou_at_Clinton_inauguration_(cropped_2).jpg",
+  "originalSource": "William J. Clinton Presidential Library",
+  "author": "Clinton Presidential Library (photographer not named)",
+  "date": "1993-01-20",
+  "license": "Public domain",
+  "licenseEvidence": "Commons extmetadata LicenseShortName = Public domain, Copyrighted = False; file page tag PD-USGov (work of the U.S. federal government); source William J. Clinton Presidential Library.",
+  "credit": "William J. Clinton Presidential Library",
+  "notes": "Reciting On the Pulse of Morning at the 1993 presidential inauguration: head and shoulders, three-quarter view toward screen left, hoop earring as on the mockup, mouth open mid-recitation, blurred crowd behind. A crop made on Commons from a larger frame. Apple Vision lifts her cleanly (face box about 548 px). File on disk: the Commons original, 1180x1600, SHA-1 verified.",
+  "rejectReason": null
+}

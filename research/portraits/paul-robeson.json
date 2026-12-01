@@ -1,0 +1,14 @@
+{
+  "personId": "paul-robeson",
+  "status": "accepted",
+  "file": "assets-src/portraits/original/paul-robeson.jpg",
+  "sourcePage": "https://commons.wikimedia.org/wiki/File:Paul_Robeson_1942_crop.jpg",
+  "originalSource": "Library of Congress, Prints and Photographs Division, FSA/OWI Collection, negative LC-USF34-013362-C (digital ID fsa.8b14812; https://www.loc.gov/item/2017765028/)",
+  "author": "Gordon Parks, U.S. Office of War Information",
+  "date": "1942-06",
+  "license": "Public domain",
+  "licenseEvidence": "Commons extmetadata LicenseShortName = Public domain, Copyrighted = False; file page tag PD-USGov-FSA. LOC rights advisory on record 2017765028: No known restrictions (FSA/OWI Black and White Photographs).",
+  "credit": "Library of Congress, Prints and Photographs Division",
+  "notes": "Washington, D.C., June 1942: head and shoulders, smiling at the camera, suit and tie, patterned textile behind. A crop of the full negative made on Commons. Apple Vision lifts him cleanly (face box about 1239 px). File on disk: the Commons 3840 px rendition (3840x4786) of the 9300x11591 original, fetched through the Commons imageinfo API at a standard thumbnail width because Wikimedia throttled original downloads (HTTP 429) during sourcing. Commons also shows a personality rights warning, which concerns publicity rights, not copyright.",
+  "rejectReason": null
+}

@@ -1,0 +1,14 @@
+{
+  "personId": "john-lewis",
+  "status": "accepted",
+  "file": "assets-src/portraits/original/john-lewis.jpg",
+  "sourcePage": "https://www.loc.gov/item/2011647995/",
+  "originalSource": "Library of Congress, Prints and Photographs Division, U.S. News & World Report Magazine Photograph Collection, Job no. 11812, frame 29 (LC-DIG-ppmsca-31571; https://www.loc.gov/item/2011647995/)",
+  "author": "Marion S. Trikosko (U.S. News & World Report)",
+  "date": "1964-04-16",
+  "license": "Public domain",
+  "licenseEvidence": "Library of Congress rights advisory on record 2011647995: No known restrictions on publication (U.S. News & World Report Magazine Photograph Collection, whose rights the magazine transferred to the Library). Commons hosts frame 26 of the same job under the file page tag PD-USNWR with LicenseShortName = Public domain (File:John_Lewis_1964-04-16_(cropped)_(a).jpg).",
+  "credit": "Library of Congress, Prints and Photographs Division",
+  "notes": "Speaking at a meeting of the American Society of Newspaper Editors, Statler Hilton Hotel, Washington (LOC title). Young Lewis in three-quarter profile toward screen left, suit and tie, mouth slightly open; the approved mockup also shows him turned to the side. The microphone stands at the left in front of another man, clear of his chest, so the head and shoulders print down to the bottom fade. The frame cuts the top of his hair, and Apple Vision lifts him together with the other man and the microphone; scripts/portrait-framing.json keeps only Lewis and rounds off the hair. File on disk: the LOC master TIFF scanned from the contact sheet (https://tile.loc.gov/storage-services/master/pnp/ppmsca/31500/31571u.tif, 4866x4486, 8-bit RGB, SHA-1 fc71ad36a5b2a5eb1dc1eafecdbeb84bc465e32a), saved as a grayscale JPEG at quality 95 and full size with no other change. Portrait QA replaced the earlier file, frame 26 of the same job (the Commons crop File:John_Lewis_1964-04-16_(cropped)_(a).jpg, frontal), because a microphone and a water glass stand in front of his chest there, so the print had to stop at the tie knot. Chosen over the 2006 official House portrait (also public domain) because the approved mockup shows the young Lewis.",
+  "rejectReason": null
+}

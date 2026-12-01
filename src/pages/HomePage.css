@@ -1,0 +1,478 @@
+/* ---------- Hero ---------- */
+.home-hero {
+  padding-block: clamp(1.75rem, 5vw, 4rem) clamp(2.5rem, 6vw, 5rem);
+  border-bottom: 1px solid var(--color-line);
+}
+
+.home-hero__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: clamp(2rem, 5vw, 4rem);
+  align-items: center;
+}
+
+.home-hero__brand {
+  margin: 0 0 var(--space-5);
+  color: var(--color-brick);
+}
+.home-hero__brand .wordmark {
+  align-items: flex-start;
+}
+
+.home-hero__title {
+  margin: 0 0 var(--space-5);
+  font-size: clamp(2.75rem, 1.5rem + 5.4vw, 5.6rem);
+  font-weight: 800;
+  font-variation-settings: 'opsz' 60;
+  line-height: 0.98;
+  letter-spacing: -0.028em;
+}
+
+.home-hero__lede {
+  max-width: 34rem;
+  margin: 0;
+  font-size: clamp(1.08rem, 1rem + 0.45vw, 1.3rem);
+  line-height: 1.55;
+  color: var(--color-ink-muted);
+}
+
+.home-hero__actions {
+  margin-top: var(--space-6);
+}
+
+.home-hero__note {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin: var(--space-5) 0 0;
+  font-size: 0.92rem;
+  color: var(--color-ink-muted);
+}
+.home-hero__note-mark {
+  width: 8px;
+  height: 8px;
+  flex: none;
+  border-radius: 50%;
+  background: var(--color-brick);
+}
+
+.home-hero__art {
+  margin: 0;
+  justify-self: center;
+  width: 100%;
+  /* Keep the whole collage on screen on short desktop windows. */
+  max-width: min(100%, calc((100svh - 13rem) * 1122 / 1402), 36rem);
+}
+.home-hero__frame {
+  padding: clamp(6px, 1.2vw, 12px);
+  background: var(--color-paper);
+  border-radius: 3px;
+  box-shadow:
+    0 1px 2px rgba(37, 34, 32, 0.12),
+    0 28px 50px -22px rgba(37, 34, 32, 0.55);
+}
+.home-hero__frame .collage-image {
+  border-radius: 1px;
+}
+.home-hero__caption {
+  margin-top: var(--space-4);
+  font-size: 0.82rem;
+  letter-spacing: 0.04em;
+  text-align: center;
+  color: var(--color-ink-muted);
+}
+.home-hero__caption span {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 0.95rem;
+  letter-spacing: 0;
+  color: var(--color-ink);
+}
+
+@media (min-width: 48em) {
+  .home-hero__grid {
+    grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  }
+  .home-hero__art {
+    justify-self: end;
+  }
+  .home-hero__frame {
+    transform: rotate(0.8deg);
+  }
+}
+
+/*
+ * Phones: lead with the headline, one sentence and the main button, then the Heritage Six collage,
+ * so the collage starts in the first screen. The header already shows the brand mark just above,
+ * the second sentence of the lede is what the buttons say, and the second button and the note
+ * follow the collage. The copy wrapper and button row step aside (display: contents) so their
+ * children can be ordered around the collage; neither carries any meaning of its own.
+ */
+@media (max-width: 47.99em) {
+  .home-hero__grid {
+    gap: 0;
+  }
+  .home-hero .home-hero__copy,
+  .home-hero .home-hero__actions {
+    display: contents;
+  }
+  .home-hero__brand,
+  .home-hero__lede-more {
+    display: none;
+  }
+  .home-hero__title {
+    margin-bottom: var(--space-4);
+  }
+  .home-hero__actions > .btn-primary {
+    margin-top: var(--space-5);
+  }
+  .home-hero__art {
+    order: 1;
+    margin-top: var(--space-6);
+  }
+  .home-hero__actions > .btn-secondary {
+    order: 2;
+    margin-top: var(--space-5);
+  }
+  .home-hero__note {
+    order: 3;
+    margin-top: var(--space-4);
+  }
+}
+
+/* ---------- Collection cards ---------- */
+.collection-cards {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-5);
+}
+
+.collection-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  /* No overflow clipping here: the focus ring is drawn just outside the card (see the link below). */
+  background: var(--color-paper);
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+  transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+.collection-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 2px 4px rgba(37, 34, 32, 0.1), 0 18px 40px rgba(37, 34, 32, 0.16);
+}
+
+.collection-card__media {
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  /* The card's 1px border sits outside the media, so its corners are 1px tighter. */
+  border-radius: calc(var(--radius-lg) - 1px) calc(var(--radius-lg) - 1px) 0 0;
+  background: var(--color-oatmeal-deep);
+}
+.collection-card__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 14%;
+  transition: transform 0.5s ease;
+}
+.collection-card:hover .collection-card__image {
+  transform: scale(1.03);
+}
+/*
+ * The first two rows of shirts on a three-row collage, cut cleanly in the gap above the third row
+ * (no quotes over the tops of heads). The approved collages share one layout: the gap between the
+ * second and third rows sits at 52.6% of the image height, and each side has a margin of 8% or more.
+ * Widening the image to 114% of the card puts that gap exactly at the bottom of a 4:3 frame
+ * (0.75 / (1.14 x 1402 / 1122) = 0.526) and trims 6% of the empty margin on each side.
+ */
+.collection-card__media--two-rows .collection-card__image {
+  width: 114%;
+  max-width: none;
+  height: auto;
+  margin-left: -7%;
+}
+
+.collection-card__body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: var(--space-5) var(--space-5) var(--space-6);
+}
+.collection-card__title {
+  margin: var(--space-2) 0 var(--space-3);
+  font-size: clamp(1.7rem, 1.3rem + 1.4vw, 2.3rem);
+}
+.collection-card__link {
+  color: var(--color-ink);
+  text-decoration: none;
+}
+.collection-card__link::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  border-radius: var(--radius-lg);
+}
+.collection-card__link:focus-visible {
+  outline: none;
+}
+.collection-card__link:focus-visible::after {
+  outline: 3px solid var(--color-focus);
+  outline-offset: 3px;
+}
+.collection-card__text {
+  margin: 0;
+  max-width: 36rem;
+  color: var(--color-ink-muted);
+}
+.collection-card__stats {
+  margin: var(--space-4) 0 0;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-ink);
+}
+.collection-card__cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  margin-top: auto;
+  padding-top: var(--space-5);
+  font-weight: 700;
+  color: var(--color-brick);
+}
+.collection-card__cta svg {
+  transition: transform 0.2s ease;
+}
+.collection-card:hover .collection-card__cta svg {
+  transform: translateX(4px);
+}
+
+@media (min-width: 48em) {
+  .collection-cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-6);
+  }
+}
+
+/* ---------- How it works ---------- */
+.steps {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-5);
+  margin: 0 0 var(--space-6);
+  padding: 0;
+  list-style: none;
+}
+.steps__item {
+  position: relative;
+  padding-top: var(--space-4);
+  border-top: 2px solid var(--color-ink);
+}
+.steps__number {
+  display: block;
+  font-family: var(--font-serif);
+  font-size: 3rem;
+  font-weight: 800;
+  font-variation-settings: 'opsz' 60;
+  line-height: 1;
+  color: var(--color-brick);
+}
+.steps__title {
+  margin: var(--space-3) 0 var(--space-2);
+  font-size: 1.45rem;
+}
+.steps__item p {
+  margin: 0;
+  max-width: 30rem;
+  color: var(--color-ink-muted);
+}
+
+@media (min-width: 48em) {
+  .steps {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--space-6);
+  }
+}
+
+/* ---------- Documented quotes ---------- */
+.home-sourced__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-6);
+  align-items: center;
+}
+.home-sourced__more {
+  margin: var(--space-5) 0 0;
+}
+
+.text-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-weight: 700;
+  color: var(--color-brick);
+  text-decoration-thickness: 2px;
+}
+.text-link:hover {
+  color: var(--color-brick-deep);
+}
+
+.sample-quote {
+  position: relative;
+  margin: 0;
+  padding: clamp(1.5rem, 4vw, 2.75rem);
+  padding-top: clamp(2.75rem, 6vw, 3.75rem);
+  border-radius: var(--radius-lg);
+  background-color: #2a2a2c;
+  background-image:
+    radial-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1.3px),
+    radial-gradient(rgba(0, 0, 0, 0.18) 1px, transparent 1.3px);
+  background-size: 5px 5px, 8px 8px;
+  background-position: 0 0, 2px 3px;
+  color: #efe3ca;
+  box-shadow: 0 24px 50px -24px rgba(37, 34, 32, 0.6);
+}
+.sample-quote__mark {
+  position: absolute;
+  top: 0.1em;
+  left: 0.32em;
+  font-family: var(--font-serif);
+  font-size: 5.5rem;
+  font-weight: 800;
+  line-height: 1;
+  color: var(--color-brick-light);
+}
+.sample-quote__text {
+  margin: 0;
+}
+.sample-quote__text p {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: clamp(1.6rem, 1.15rem + 2vw, 2.5rem);
+  font-weight: 700;
+  font-variation-settings: 'opsz' 48;
+  line-height: 1.15;
+  text-wrap: balance;
+}
+.sample-quote__caption {
+  display: grid;
+  gap: var(--space-3);
+  margin-top: var(--space-5);
+}
+.sample-quote__name {
+  justify-self: start;
+  font-family: var(--font-serif);
+  font-size: 1.2rem;
+  font-style: italic;
+  color: inherit;
+}
+.sample-quote__meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2) var(--space-4);
+  font-size: 0.9rem;
+}
+.sample-quote .type-label {
+  background: #efe3ca;
+  color: #252220;
+}
+.sample-quote__source {
+  color: var(--color-on-dark-muted);
+}
+.sample-quote .source-link {
+  color: #efe3ca;
+  text-decoration-color: rgba(224, 133, 122, 0.8);
+}
+.sample-quote .source-link:hover {
+  color: #fff;
+}
+.sample-quote :focus-visible {
+  outline-color: var(--color-brick-light);
+}
+
+@media (min-width: 56em) {
+  .home-sourced__grid {
+    grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+    gap: var(--space-8);
+  }
+}
+
+/* ---------- Inside the collar ---------- */
+.home-collar__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-6);
+  align-items: center;
+}
+.home-collar__figure {
+  margin: 0;
+  overflow: hidden;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+  background: var(--color-oatmeal-deep);
+}
+.home-collar__image {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 900 / 289;
+  object-fit: cover;
+}
+@media (min-width: 56em) {
+  .home-collar__grid {
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+    gap: var(--space-8);
+  }
+  /* Image on the left on wide screens; the copy stays first in reading order. */
+  .home-collar__figure {
+    grid-column: 1;
+    grid-row: 1;
+  }
+}
+
+/* ---------- Closing call to action ---------- */
+.home-final {
+  margin-top: var(--space-5);
+  padding-block: clamp(2.5rem, 7vw, 4.5rem);
+  background: var(--color-brick);
+  color: #fff;
+}
+.home-final__inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-5);
+}
+.home-final__title {
+  max-width: 22ch;
+  margin: 0;
+  font-size: clamp(1.7rem, 1.2rem + 2.2vw, 2.6rem);
+}
+.home-final .btn-primary {
+  background: var(--color-oatmeal);
+  color: var(--color-ink);
+}
+@media (hover: hover) {
+  .home-final .btn-primary:hover {
+    background: #fff;
+  }
+}
+.home-final :focus-visible {
+  outline-color: #fff;
+}
+/* The site footer follows directly; no extra gap. */
+.site-main:has(.home-final) + .site-footer {
+  margin-top: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .collection-card:hover,
+  .collection-card:hover .collection-card__image {
+    transform: none;
+  }
+}
