@@ -90,8 +90,25 @@ on the About page and in `research/portraits/`. Notes:
 - People without a portrait show a clean type-only preview with the approved mockup as a style
   reference. Add real portraits through `docs/portrait-pipeline.md`.
 
-## 6. Commerce
+## 6. The store (cart, checkout, orders)
 
-Pricing, checkout and fulfillment are not connected. When a platform is chosen (for example
-Shopify or Stripe Checkout), each saved design already carries the person, quote, garment and size
-IDs needed to create an order.
+The store is built and live in demo mode at https://just-vintage.ghettomediagroup.workers.dev, with
+the admin at /admin. Decisions needed before real sales:
+
+- **Prices are placeholders:** $34 per shirt, +$3 for 2XL, +$5 for 3XL, $6.95 flat shipping, free
+  over $100, no sales tax. Change them in the admin under Settings.
+- **Sales tax:** depends on where the business is registered. Set the rate in Settings, or use
+  Stripe Tax once Stripe is connected.
+- **Stripe:** the brand needs its own Stripe account. Then add the key as a server secret and pick
+  Stripe in Settings (steps in the README).
+- **Contact channel:** there is no shop email or contact form yet. Pick an address (or ask for a
+  contact form that lands in the admin) so shoppers can reach the shop about an order.
+- **Policy promises to confirm** (drafted on the Shipping and returns, Terms and Privacy pages):
+  misprints, damage or the wrong item are reprinted or refunded when reported within 30 days with a
+  photo; a paid order the shop cancels gets a full refund (cancelling in the admin does not refund
+  the card automatically, refund it in Stripe); the storefront sets no cookies; checkout details are
+  used only for the order.
+- **Size guide numbers are samples** (labeled as such on the page) until the garment supplier is
+  chosen.
+- **Order emails to customers:** Stripe sends card receipts. Shipping notices by email need a sending
+  domain; until then customers follow their order on its order page.

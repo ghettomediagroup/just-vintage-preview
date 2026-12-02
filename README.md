@@ -13,6 +13,34 @@ back collar. Payments and fulfillment are not connected yet; designs are saved i
 
 ## See it live
 
+- **Store (full, with cart and orders):** https://just-vintage.ghettomediagroup.workers.dev
+- **Owner admin:** https://just-vintage.ghettomediagroup.workers.dev/admin (password in the owner's Keychain,
+  "Just Vintage store admin password")
+- **GitHub Pages copy:** https://ghettomediagroup.github.io/just-vintage-preview/ (same site; its cart and
+  order pages use the store server above)
+
+The store runs in **demo mode**: orders are recorded and can be managed in the admin, but no card is
+charged and every screen says so. See "Taking real payments" below.
+
+### Deploying the store
+
+```bash
+npm run build && npx wrangler deploy        # Worker "just-vintage" on the GMG Cloudflare account
+npm run build:pages                          # then push dist-pages/ to the gh-pages branch
+```
+
+Order data lives in the D1 database `just-vintage`. API contract, local development and tests:
+`docs/COMMERCE-API.md` (`npm run test:api` runs 46 API tests against a local Worker and a fake Stripe).
+
+### Taking real payments
+
+1. Create the brand's own Stripe account and a restricted key that can create Checkout Sessions.
+2. `npx wrangler secret put STRIPE_SECRET_KEY` (test key first; card 4242 4242 4242 4242).
+3. In the admin, Settings, choose **Stripe** and set real prices, shipping and sales tax.
+4. Optional order alert email: `RESEND_KEY`, `OWNER_EMAIL` and `EMAIL_FROM` secrets.
+
+### Previous preview notes
+
 **https://ghettomediagroup.github.io/just-vintage-preview/**
 
 This is a preview build hosted on GitHub Pages. Saved designs stay in each visitor's own browser.
