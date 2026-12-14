@@ -13,7 +13,7 @@ import {
   handleStats,
   handleUpdate,
 } from './admin';
-import { handleLogin, handleLogout, isSignedIn } from './auth';
+import { getSession, handleLogin, handleLogout, sessionJson } from './auth';
 import { handleCheckout } from './checkout';
 import type { Env } from './env';
 import { HttpError, corsHeaders, errorJson, isSameOriginRequest, json, withHeaders } from './http';
@@ -84,29 +84,33 @@ async function routeAdmin(request: Request, url: URL, env: Env, ctx: ExecutionCo
   if (sub === '/login') return method === 'POST' ? run(() => handleLogin(request, env, ctx)) : methodNotAllowed(['POST']);
   if (sub === '/logout') return method === 'POST' ? handleLogout() : methodNotAllowed(['POST']);
   if (sub === '/session') {
-    return method === 'GET' ? run(async () => json({ signedIn: await isSignedIn(request, env) })) : methodNotAllowed(['GET']);
+    return method === 'GET' ? run(async () => json(sessionJson(await getSession(request, env)))) : methodNotAllowed(['GET']);
   }
 
-  if (!(await isSignedIn(request, env))) return errorJson(401, 'Please sign in.');
+  const session = await getSession(request, env);
+  if (!session) return errorJson(401, 'Please sign in.');
 
   if (sub === '/stats') return method === 'GET' ? run(() => handleStats(env, ctx)) : methodNotAllowed(['GET']);
   if (sub === '/orders') return method === 'GET' ? run(() => handleList(url, env, ctx)) : methodNotAllowed(['GET']);
   if (sub === '/orders.csv') return method === 'GET' ? run(() => handleCsv(env)) : methodNotAllowed(['GET']);
   if (sub === '/settings') {
     if (method === 'GET') return run(() => handleGetSettings(env));
-    if (method === 'PUT') return run(() => handlePutSettings(request, env));
+    if (method === 'PUT') {
+      if (session.role !== 'owner') return errorJson(403, 'Only the owner can change store settings.');
+      return run(() => handlePutSettings(request, env));
+    }
     return methodNotAllowed(['GET', 'PUT']);
   }
   const notes = /^\/orders\/([^/]+)\/notes$/.exec(sub);
   if (notes) {
     const id = decodeSegment(notes[1] as string);
-    return method === 'POST' ? run(() => handleNote(id, request, env)) : methodNotAllowed(['POST']);
+    return method === 'POST' ? run(() => handleNote(id, request, env, session)) : methodNotAllowed(['POST']);
   }
   const detail = /^\/orders\/([^/]+)$/.exec(sub);
   if (detail) {
     const id = decodeSegment(detail[1] as string);
     if (method === 'GET') return run(() => handleDetail(id, env, ctx));
-    if (method === 'PATCH') return run(() => handleUpdate(id, request, env));
+    if (method === 'PATCH') return run(() => handleUpdate(id, request, env, session));
     return methodNotAllowed(['GET', 'PATCH']);
   }
   return errorJson(404, 'Not found.');

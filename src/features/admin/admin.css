@@ -46,6 +46,7 @@
   grid-template-columns: 1fr auto;
   grid-template-areas:
     'brand signout'
+    'whoami whoami'
     'nav nav';
   align-items: center;
   column-gap: 12px;
@@ -87,7 +88,8 @@
 }
 .adm-nav__list {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
   margin: 0;
   padding: 0;
   list-style: none;
@@ -148,6 +150,34 @@
   color: var(--color-oatmeal);
   font-size: 0.86rem;
 }
+.adm-whoami {
+  grid-area: whoami;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 8px;
+  margin: 0;
+  padding-top: 2px;
+  line-height: 1.15;
+}
+@media (min-width: 52em) {
+  .adm-whoami {
+    flex-direction: column;
+    align-items: flex-end;
+    padding-top: 0;
+    text-align: right;
+  }
+}
+.adm-whoami__name {
+  color: #fff;
+  font: 700 0.86rem/1.2 var(--font-sans);
+}
+.adm-whoami__role {
+  color: var(--color-on-dark-muted);
+  font: 600 0.72rem/1.2 var(--font-sans);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
 .adm-signout:disabled {
   opacity: 0.6;
   cursor: progress;
@@ -169,8 +199,8 @@
 
 @media (min-width: 52em) {
   .adm-bar__inner {
-    grid-template-columns: auto 1fr auto;
-    grid-template-areas: 'brand nav signout';
+    grid-template-columns: auto 1fr auto auto;
+    grid-template-areas: 'brand nav whoami signout';
     column-gap: 24px;
     padding: 8px 24px;
   }

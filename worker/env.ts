@@ -10,8 +10,14 @@ export interface Env {
   /** Comma separated origins allowed to call the public endpoints from another site. */
   ALLOWED_ORIGINS?: string;
 
+  /** Owner sign-in: everything, including store settings. */
   ADMIN_PASSWORD?: string;
+  /** Optional production partner sign-in: orders, printing and shipping, no store settings. */
+  PRODUCTION_PASSWORD?: string;
   SESSION_SECRET?: string;
+  /** Display names shown in the admin and on each order's history. */
+  OWNER_NAME?: string;
+  PRODUCTION_NAME?: string;
 
   STRIPE_SECRET_KEY?: string;
   /** Test only: a fake Stripe on localhost. */

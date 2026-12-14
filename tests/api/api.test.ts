@@ -26,6 +26,9 @@ import {
 } from './harness.ts';
 
 const ADMIN_PASSWORD = 'test-admin-password-7Q';
+const PRODUCTION_PASSWORD = 'test-production-password-3K';
+const OWNER_NAME = 'Owner Tester';
+const PRODUCTION_NAME = 'Print Partner';
 const APP_URL = 'https://shop.example.com';
 const ALLOWED = 'http://localhost:5173,https://preview.example.com';
 const SELF = BASE; // the Worker's own origin in local dev
@@ -106,6 +109,9 @@ describe('store API (wrangler dev, fake Stripe)', { timeout: 300_000 }, () => {
         APP_URL,
         ALLOWED_ORIGINS: ALLOWED,
         ADMIN_PASSWORD,
+        PRODUCTION_PASSWORD,
+        OWNER_NAME,
+        PRODUCTION_NAME,
         SESSION_SECRET: 'test-session-secret-0123456789abcdef',
         STRIPE_SECRET_KEY: 'sk_test_fake',
         STRIPE_API_BASE: fakes.url,
@@ -401,9 +407,9 @@ describe('store API (wrangler dev, fake Stripe)', { timeout: 300_000 }, () => {
     it('signs in with an HttpOnly, Secure, SameSite=Strict cookie', async () => {
       const res = await call('/api/admin/login', { json: { password: ADMIN_PASSWORD }, ip: nextIp(), origin: SELF });
       assert.equal(res.status, 200, res.text);
-      assert.deepEqual(res.body, { signedIn: true });
+      assert.deepEqual(res.body, { signedIn: true, role: 'owner', name: OWNER_NAME });
       const setCookie = res.headers.get('set-cookie') ?? '';
-      assert.match(setCookie, /^jv_admin=\d+\.[A-Za-z0-9_-]{43};/);
+      assert.match(setCookie, /^jv_admin=owner\.\d+\.[A-Za-z0-9_-]{43};/);
       assert.match(setCookie, /HttpOnly/);
       assert.match(setCookie, /Secure/);
       assert.match(setCookie, /SameSite=Strict/);
@@ -411,21 +417,25 @@ describe('store API (wrangler dev, fake Stripe)', { timeout: 300_000 }, () => {
       assert.match(setCookie, /Max-Age=43200/);
       assert.equal(setCookie.includes(ADMIN_PASSWORD), false);
       cookie = setCookie.split(';')[0] as string;
-      assert.deepEqual((await admin('/session')).body, { signedIn: true });
+      assert.deepEqual((await admin('/session')).body, { signedIn: true, role: 'owner', name: OWNER_NAME });
     });
 
     it('rejects a tampered or expired cookie', async () => {
       const [name, value] = cookie.split('=') as [string, string];
-      const [expiry, sig] = value.split('.') as [string, string];
+      const [role, expiry, sig] = value.split('.') as [string, string, string];
+      assert.equal(role, 'owner');
       const flip = (s: string, i: number) => `${s.slice(0, i)}${s[i] === 'A' ? 'B' : 'A'}${s.slice(i + 1)}`;
-      assert.equal((await call('/api/admin/stats', { cookie: `${name}=${expiry}.${flip(sig, 10)}` })).status, 401);
+      assert.equal((await call('/api/admin/stats', { cookie: `${name}=${role}.${expiry}.${flip(sig, 10)}` })).status, 401);
       // The last character carries two unused bits; a non-canonical spelling is refused too.
-      assert.equal((await call('/api/admin/stats', { cookie: `${name}=${expiry}.${flip(sig, 42)}` })).status, 401);
-      assert.equal((await call('/api/admin/stats', { cookie: `${name}=${expiry}.${sig}` })).status, 200);
-      const longer = `${name}=${Number(expiry) + 3600}.${sig}`;
+      assert.equal((await call('/api/admin/stats', { cookie: `${name}=${role}.${expiry}.${flip(sig, 42)}` })).status, 401);
+      assert.equal((await call('/api/admin/stats', { cookie: `${name}=${role}.${expiry}.${sig}` })).status, 200);
+      const longer = `${name}=${role}.${Number(expiry) + 3600}.${sig}`;
       assert.equal((await call('/api/admin/stats', { cookie: longer })).status, 401);
-      const past = `${name}=1000000000.${sig}`;
+      const past = `${name}=${role}.1000000000.${sig}`;
       assert.equal((await call('/api/admin/stats', { cookie: past })).status, 401);
+      // The role is signed: an owner signature does not pass as production, and the old format is refused.
+      assert.equal((await call('/api/admin/stats', { cookie: `${name}=production.${expiry}.${sig}` })).status, 401);
+      assert.equal((await call('/api/admin/stats', { cookie: `${name}=${expiry}.${sig}` })).status, 401);
     });
 
     it('refuses cross-origin state changes even with a valid cookie', async () => {
@@ -621,6 +631,84 @@ describe('store API (wrangler dev, fake Stripe)', { timeout: 300_000 }, () => {
     });
   });
 
+  describe('production sign-in (the partner who prints and ships)', () => {
+    let production = '';
+    const asProduction = (path: string, opts: CallOptions = {}) =>
+      call(`/api/admin${path}`, { cookie: production, ...(opts.method && opts.method !== 'GET' ? { origin: SELF } : {}), ...opts });
+
+    before(async () => {
+      const res = await call('/api/admin/login', { json: { password: PRODUCTION_PASSWORD }, ip: nextIp(), origin: SELF });
+      assert.equal(res.status, 200, res.text);
+      assert.deepEqual(res.body, { signedIn: true, role: 'production', name: PRODUCTION_NAME });
+      const setCookie = res.headers.get('set-cookie') ?? '';
+      assert.match(setCookie, /^jv_admin=production\.\d+\.[A-Za-z0-9_-]{43};/);
+      production = setCookie.split(';')[0] as string;
+    });
+
+    it('reports the production role and name', async () => {
+      assert.deepEqual((await asProduction('/session')).body, { signedIn: true, role: 'production', name: PRODUCTION_NAME });
+    });
+
+    it('a production signature does not pass as the owner', async () => {
+      const [name, value] = production.split('=') as [string, string];
+      const [, expiry, sig] = value.split('.') as [string, string, string];
+      assert.equal((await call('/api/admin/settings', { cookie: `${name}=owner.${expiry}.${sig}` })).status, 401);
+    });
+
+    it('works orders: list, detail, stats, export, status, tracking and notes, each signed with the name', async () => {
+      const { id } = await placeOrder();
+      assert.equal((await asProduction('/stats')).status, 200);
+      assert.equal((await asProduction('/orders?status=all')).status, 200);
+      assert.equal((await asProduction(`/orders/${id}`)).status, 200);
+      assert.equal((await asProduction('/orders.csv')).status, 200);
+
+      const printing = await asProduction(`/orders/${id}`, { method: 'PATCH', json: { status: 'in_production' } });
+      assert.equal(printing.status, 200, printing.text);
+      const shipped = await asProduction(`/orders/${id}`, {
+        method: 'PATCH',
+        json: { status: 'shipped', carrier: 'USPS', trackingNumber: '9400 1000 0000 0000 0000 00' },
+      });
+      assert.equal(shipped.status, 200, shipped.text);
+      const noted = await asProduction(`/orders/${id}/notes`, { method: 'POST', json: { text: 'Shipped in a poly mailer.' } });
+      assert.equal(noted.status, 200, noted.text);
+
+      const events = (noted.body as AdminOrder).events;
+      const mine = events.filter((e) => e.actor === 'admin');
+      assert.deepEqual(
+        mine.map((e) => [e.type, e.actorName]),
+        [
+          ['status', PRODUCTION_NAME],
+          ['tracking', PRODUCTION_NAME],
+          ['status', PRODUCTION_NAME],
+          ['note', PRODUCTION_NAME],
+        ],
+      );
+      // Customers never see who did it.
+      const pub = await call(`/api/orders/${id}?t=${tokens.get(id)}`);
+      assert.equal(pub.status, 200);
+      assert.equal(pub.text.includes(PRODUCTION_NAME), false);
+    });
+
+    it('can read store settings but only the owner can change them', async () => {
+      const current = await asProduction('/settings');
+      assert.equal(current.status, 200);
+      const before = current.body as StoreSettings;
+      const res = await asProduction('/settings', {
+        method: 'PUT',
+        json: { mode: before.mode, acceptingOrders: before.acceptingOrders, pricing: { ...before.pricing, basePriceCents: 100 } },
+      });
+      assert.equal(res.status, 403);
+      assert.deepEqual(res.body, { error: 'Only the owner can change store settings.' });
+      assert.deepEqual(((await admin('/settings')).body as StoreSettings).pricing, before.pricing);
+    });
+
+    it('signs out on its own without touching the owner session', async () => {
+      const out = await asProduction('/logout', { method: 'POST' });
+      assert.equal(out.status, 200);
+      assert.deepEqual((await admin('/session')).body, { signedIn: true, role: 'owner', name: OWNER_NAME });
+    });
+  });
+
   describe('settings', () => {
     it('reports what is configured, without secrets', async () => {
       const res = await admin('/settings');
@@ -795,6 +883,7 @@ describe('store API (wrangler dev, fake Stripe)', { timeout: 300_000 }, () => {
       const note = (res.body as AdminOrder).events.find((e) => e.type === 'note');
       assert.equal(note?.message, 'Customer asked for gift wrap.');
       assert.equal(note?.actor, 'admin');
+      assert.equal(note?.actorName, OWNER_NAME);
       assert.equal((await admin(`/orders/${id}/notes`, { method: 'POST', json: { text: '   ' } })).status, 400);
       assert.equal((await admin(`/orders/${id}/notes`, { method: 'POST', json: { text: 'n'.repeat(1001) } })).status, 400);
       const pub = await call(`/api/orders/${id}?t=${tokens.get(id)}`);

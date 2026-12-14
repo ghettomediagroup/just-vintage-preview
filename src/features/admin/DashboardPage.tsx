@@ -72,7 +72,8 @@ const byOldest = (a: AdminOrderSummary, b: AdminOrderSummary) => a.createdAt.loc
 
 export function DashboardPage() {
   const heading = usePageHeading('Dashboard');
-  const { setToPrint } = useAdmin();
+  const { setToPrint, role } = useAdmin();
+  const isOwner = role === 'owner';
   const stats = useAdminData(() => api.admin.stats(), []);
   const orders = useAdminData(() => api.admin.orders({ status: 'all' }), []);
   const settings = useAdminData(() => api.admin.settings(), []);
@@ -98,15 +99,28 @@ export function DashboardPage() {
       {s && s.mode === 'demo' && (
         <div className="adm-banner adm-banner--demo" data-testid="demo-banner">
           <p>
-            <strong>Demo mode: orders are not charged.</strong> Switch to request or Stripe in <Link to="/admin/settings">Settings</Link>.
+            <strong>Demo mode: orders are not charged.</strong>{' '}
+            {isOwner ? (
+              <>
+                Switch to request or Stripe in <Link to="/admin/settings">Settings</Link>.
+              </>
+            ) : (
+              'Do not print demo orders. The owner switches the store to real payments.'
+            )}
           </p>
         </div>
       )}
       {s && !s.acceptingOrders && (
         <div className="adm-banner adm-banner--warn" data-testid="paused-banner">
           <p>
-            <strong>Ordering is paused.</strong> Shoppers cannot check out until you turn ordering back on in{' '}
-            <Link to="/admin/settings">Settings</Link>.
+            <strong>Ordering is paused.</strong>{' '}
+            {isOwner ? (
+              <>
+                Shoppers cannot check out until you turn ordering back on in <Link to="/admin/settings">Settings</Link>.
+              </>
+            ) : (
+              'Shoppers cannot check out until the owner turns ordering back on.'
+            )}
           </p>
         </div>
       )}
@@ -114,7 +128,12 @@ export function DashboardPage() {
         <div className="adm-banner adm-banner--warn" data-testid="stripe-missing-banner">
           <p>
             <strong>Card payments are not connected.</strong> Stripe is selected, but the store server has no Stripe key yet, so new orders
-            arrive as requests. See <Link to="/admin/settings">Settings</Link>.
+            arrive as requests.{isOwner && (
+              <>
+                {' '}
+                See <Link to="/admin/settings">Settings</Link>.
+              </>
+            )}
           </p>
         </div>
       )}

@@ -354,7 +354,7 @@ function Timeline({ events }: { events: OrderEvent[] }) {
           <p className="adm-event__head">
             <span className="adm-event__type">{event.type === 'status' && event.status ? STATUS_LABEL[event.status] : EVENT_LABEL[event.type]}</span>
             <span className="adm-event__meta">
-              {ACTOR_LABEL[event.actor]} ·{' '}
+              {event.actorName ?? ACTOR_LABEL[event.actor]} ·{' '}
               <time dateTime={event.at} title={formatFull(event.at)}>
                 {formatWhen(event.at)}
               </time>

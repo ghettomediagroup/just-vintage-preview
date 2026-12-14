@@ -12,3 +12,4 @@ assets-src/
 # Local Worker secrets and state
 .dev.vars
 .wrangler/
+docs/private/

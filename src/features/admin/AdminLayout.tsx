@@ -9,7 +9,7 @@ import { DashboardIcon, OrdersIcon, SettingsIcon, SignOutIcon, StoreIcon } from 
 const navClass = ({ isActive }: { isActive: boolean }) => (isActive ? 'adm-nav__link is-active' : 'adm-nav__link');
 
 export function AdminLayout() {
-  const { toPrint, signOut } = useAdmin();
+  const { toPrint, signOut, role, userName } = useAdmin();
   const [signingOut, setSigningOut] = useState(false);
   const [signOutError, setSignOutError] = useState<string | null>(null);
 
@@ -66,12 +66,14 @@ export function AdminLayout() {
                   ) : null}
                 </NavLink>
               </li>
-              <li>
-                <NavLink to="/admin/settings" className={navClass}>
-                  <SettingsIcon className="adm-nav__icon" />
-                  <span>Settings</span>
-                </NavLink>
-              </li>
+              {role === 'owner' && (
+                <li>
+                  <NavLink to="/admin/settings" className={navClass} data-testid="nav-settings">
+                    <SettingsIcon className="adm-nav__icon" />
+                    <span>Settings</span>
+                  </NavLink>
+                </li>
+              )}
               <li>
                 <a href={BASE_URL} className="adm-nav__link" target="_blank" rel="noopener">
                   <StoreIcon className="adm-nav__icon" />
@@ -82,6 +84,10 @@ export function AdminLayout() {
             </ul>
           </nav>
 
+          <p className="adm-whoami" data-testid="signed-in-as">
+            <span className="adm-whoami__name">{userName}</span>
+            <span className="adm-whoami__role">{role === 'owner' ? 'Owner' : 'Production'}</span>
+          </p>
           <button type="button" className="adm-signout" onClick={handleSignOut} disabled={signingOut} data-testid="sign-out">
             <SignOutIcon className="adm-nav__icon" />
             <span>{signingOut ? 'Signing out…' : 'Sign out'}</span>

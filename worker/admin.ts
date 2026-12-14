@@ -4,6 +4,7 @@
  */
 import type { AdminOrderSummary, AdminStats, OrderItemSnapshot, OrderStatus } from '../src/types/commerce';
 import { emailConfigured } from './email';
+import type { Session } from './auth';
 import type { Env } from './env';
 import { HttpError, isRecord, json, readJson, text } from './http';
 import { ORDER_ID_RE, nowIso } from './ids';
@@ -188,7 +189,7 @@ function optionalText(body: Record<string, unknown>, key: string, max: number, l
   return t || undefined;
 }
 
-export async function handleUpdate(id: string, request: Request, env: Env): Promise<Response> {
+export async function handleUpdate(id: string, request: Request, env: Env, session: Session): Promise<Response> {
   checkId(id);
   const body = await readJson(request, 8192);
   if (!isRecord(body)) throw new HttpError(400, 'We could not read that request.');
@@ -240,7 +241,7 @@ export async function handleUpdate(id: string, request: Request, env: Env): Prom
   const now = nowIso();
   const events: NewEvent[] = [];
   if (trackingTouched && (carrier !== order.carrier || number !== order.tracking_number || trackingUrl !== order.tracking_url)) {
-    events.push({ type: 'tracking', message: `Tracking saved: ${carrier} ${number}.`, actor: 'admin', at: now });
+    events.push({ type: 'tracking', message: `Tracking saved: ${carrier} ${number}.`, actor: 'admin', actorName: session.name, at: now });
   }
   if (next) {
     let message = `Marked ${STATUS_LABEL[next]}.`;
@@ -249,7 +250,7 @@ export async function handleUpdate(id: string, request: Request, env: Env): Prom
     } else if (next === 'paid' && order.status === 'requested') {
       message = 'Marked paid (payment received outside the store).';
     }
-    events.push({ type: 'status', status: next, message, actor: 'admin', at: now });
+    events.push({ type: 'status', status: next, message, actor: 'admin', actorName: session.name, at: now });
   }
 
   const status = next ?? order.status;
@@ -270,7 +271,7 @@ export async function handleUpdate(id: string, request: Request, env: Env): Prom
 
 // ---------------------------------------------------------------- notes
 
-export async function handleNote(id: string, request: Request, env: Env): Promise<Response> {
+export async function handleNote(id: string, request: Request, env: Env, session: Session): Promise<Response> {
   checkId(id);
   const body = await readJson(request, 8192);
   const raw = isRecord(body) && typeof body.text === 'string' ? body.text : '';
@@ -281,7 +282,7 @@ export async function handleNote(id: string, request: Request, env: Env): Promis
   if (!order) throw new HttpError(404, NOT_FOUND);
   const now = nowIso();
   await env.DB.batch([
-    eventStatement(env, id, { type: 'note', message: note, actor: 'admin', at: now }),
+    eventStatement(env, id, { type: 'note', message: note, actor: 'admin', actorName: session.name, at: now }),
     env.DB.prepare('UPDATE orders SET updated_at = ? WHERE id = ?').bind(now, id),
   ]);
   return adminOrderResponse(env, id);

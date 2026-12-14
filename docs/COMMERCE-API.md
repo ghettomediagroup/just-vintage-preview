@@ -23,7 +23,11 @@ Print spec builder: `src/lib/productionSpec.ts` (the Worker must use it so the o
 
 Vars: `APP_URL` (Worker origin), `ALLOWED_ORIGINS`.
 Secrets (all optional except the admin pair):
-- `ADMIN_PASSWORD`: admin sign-in password. `SESSION_SECRET`: HMAC key for the admin cookie.
+- `ADMIN_PASSWORD`: owner sign-in password. `SESSION_SECRET`: HMAC key for the admin cookie.
+- `PRODUCTION_PASSWORD` (optional): sign-in for the partner who prints and ships. Same admin, minus
+  changing store settings. Must differ from `ADMIN_PASSWORD` or it is ignored.
+- `OWNER_NAME`, `PRODUCTION_NAME` (optional): display names in the admin bar and on each order's
+  history. Kept as secrets so personal names stay out of this public repository.
 - `STRIPE_SECRET_KEY`: enables stripe mode (test or live key; a restricted key with Checkout
   Sessions write is enough). `STRIPE_API_BASE`: test only, points at a fake Stripe.
 - `RESEND_KEY`, `OWNER_EMAIL`, `EMAIL_FROM`: order alert email to the owner. Fail-soft.
@@ -80,8 +84,13 @@ Cookie `jv_admin` = `<expiry>.<hmac>`; HttpOnly, Secure, SameSite=Strict, Path=/
 All admin routes except login return 401 `{ "error": "Please sign in." }` without a valid cookie.
 State-changing admin requests must come from the Worker origin (`Origin` header check).
 
-- `POST /api/admin/login { password }` -> sets cookie (constant-time compare).
-- `POST /api/admin/logout`, `GET /api/admin/session -> { signedIn }`.
+- `POST /api/admin/login { password }` -> `{ signedIn, role, name }` and sets the cookie. The password
+  decides the role: `owner` or `production` (constant-time compare against both).
+- `POST /api/admin/logout`, `GET /api/admin/session -> { signedIn, role?, name? }`.
+- Cookie `jv_admin=<role>.<expiry>.<hmac>`; the HMAC covers the role, expiry and a hash of that role's
+  password, so changing one password signs out only that person.
+- Admin changes to an order (status, tracking, notes) record `actorName` on the event. Customers never
+  see it.
 - `GET /api/admin/stats -> AdminStats`.
 - `GET /api/admin/orders?status=open|all|<OrderStatus>&q=<text>` -> `{ orders: AdminOrderSummary[] }`,
   newest first, up to 200. `open` = everything except delivered and cancelled. `q` matches id, name,
@@ -96,7 +105,8 @@ State-changing admin requests must come from the Worker origin (`Origin` header 
 - `POST /api/admin/orders/:id/notes { text }` -> AdminOrder (internal note event, 1 to 1000 chars).
 - `GET /api/admin/orders.csv` -> CSV of orders and items (one row per item; RFC 4180 quoting).
 - `GET /api/admin/settings -> StoreSettings & { stripeConfigured, emailConfigured }`.
-- `PUT /api/admin/settings (StoreSettings) -> StoreSettings`, validated with `pricingError`.
+- `PUT /api/admin/settings (StoreSettings) -> StoreSettings`, validated with `pricingError`. Owner only:
+  production gets 403 "Only the owner can change store settings."
 
 ## Customer-visible timeline
 
@@ -132,7 +142,7 @@ SESSION_SECRET="output of: openssl rand -hex 32"
 Tests: `npm run test:api` starts its own `wrangler dev --local` on port 8787 with a temporary config,
 `.dev.vars` and D1 state (the project's own `.dev.vars` and `.wrangler/state` are not touched), points
 `STRIPE_API_BASE` and `RESEND_API_BASE` at a fake Stripe and Resend, and checks the behavior in this
-document. Stop any other process on port 8787 first.
+document. If another server already uses port 8787, run `JV_API_TEST_PORT=8797 npm run test:api`.
 
 Implementation notes:
 
@@ -153,5 +163,6 @@ Implementation notes:
   not run them as formulas.
 
 Deploy checklist (lead): `npx wrangler d1 create just-vintage`, put its id in `wrangler.jsonc`,
-`npx wrangler d1 execute just-vintage --remote --file db/schema.sql`, set the secrets with
+`npx wrangler d1 execute just-vintage --remote --file db/schema.sql` (a database created before
+2026-12-13 also needs `db/migrations/0002_event_actor_name.sql`), set the secrets with
 `npx wrangler secret put <NAME>`, then `npm run build && npx wrangler deploy`.

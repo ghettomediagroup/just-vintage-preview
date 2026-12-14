@@ -58,7 +58,8 @@ CREATE TABLE IF NOT EXISTS order_events (
   type      TEXT NOT NULL CHECK (type IN ('created','status','note','tracking','payment','system')),
   status    TEXT,
   message   TEXT NOT NULL,
-  actor     TEXT NOT NULL CHECK (actor IN ('customer','admin','system'))
+  actor     TEXT NOT NULL CHECK (actor IN ('customer','admin','system')),
+  actor_name TEXT                                      -- admin events: who was signed in (owner or production)
 );
 CREATE INDEX IF NOT EXISTS idx_order_events_order ON order_events (order_id, at);
 

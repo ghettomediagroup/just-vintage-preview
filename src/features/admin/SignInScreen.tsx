@@ -3,6 +3,7 @@ import { useEffect, useId, useLayoutEffect, useRef, useState, type FormEvent, ty
 import { Link } from 'react-router';
 import { Wordmark } from '../../components/Wordmark';
 import { api, ApiError } from '../../lib/api';
+import type { AdminSession } from '../../types/commerce';
 import { adminTitle, STORE_ADMIN_URL } from './format';
 
 function AuthFrame({ children, title }: { children: ReactNode; title: string }) {
@@ -41,7 +42,7 @@ export function signInError(err: unknown): string {
 export interface SignInScreenProps {
   /** A message from the previous session, e.g. "Please sign in again." */
   notice?: string | null;
-  onSignedIn: () => void;
+  onSignedIn: (session: AdminSession) => void;
 }
 
 export function SignInScreen({ notice, onSignedIn }: SignInScreenProps) {
@@ -69,8 +70,8 @@ export function SignInScreen({ notice, onSignedIn }: SignInScreenProps) {
     setBusy(true);
     setError(null);
     try {
-      await api.admin.login(password);
-      onSignedIn();
+      const session = await api.admin.login(password);
+      onSignedIn(session);
     } catch (err) {
       setError(signInError(err));
       setBusy(false);
@@ -82,7 +83,7 @@ export function SignInScreen({ notice, onSignedIn }: SignInScreenProps) {
   return (
     <AuthFrame title="Sign in">
       <h1 className="adm-auth__title">Sign in to the store admin</h1>
-      <p className="adm-auth__lede">Orders, printing and store settings for Just Vintage, Not Forgotten.</p>
+      <p className="adm-auth__lede">Orders, printing and store settings for Just Vintage, Not Forgotten. Sign in with your own password.</p>
       {notice && !error && (
         <p className="adm-alert adm-alert--info" role="status" data-testid="signin-notice">
           {notice}

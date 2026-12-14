@@ -10,6 +10,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { Link, Route, Routes, useLocation } from 'react-router';
 import { ADMIN_ON_THIS_ORIGIN, api, ApiError } from '../../lib/api';
+import type { AdminRole, AdminSession } from '../../types/commerce';
 import { AdminProvider, SessionExpiredError, errorMessage, usePageHeading, type AdminContextValue } from './adminContext';
 import { AdminLayout } from './AdminLayout';
 import { DashboardPage } from './DashboardPage';
@@ -36,9 +37,14 @@ function useNoIndex() {
 type Phase =
   | { name: 'checking' }
   | { name: 'signed-out'; notice: string | null }
-  | { name: 'signed-in'; focusOnStart: boolean }
+  | { name: 'signed-in'; focusOnStart: boolean; role: AdminRole; userName: string }
   | { name: 'no-server' }
   | { name: 'unavailable'; message: string };
+
+/** Older servers answer without a role; they only had the owner sign-in. */
+function signedIn(session: AdminSession, focusOnStart: boolean): Phase {
+  return { name: 'signed-in', focusOnStart, role: session.role ?? 'owner', userName: session.name ?? 'Owner' };
+}
 
 const onStoreServer = () => typeof window !== 'undefined' && STORE_ADMIN_URL.startsWith(window.location.origin + '/');
 
@@ -55,8 +61,8 @@ function AdminGate() {
   useEffect(() => {
     let live = true;
     api.admin.session().then(
-      ({ signedIn }) => {
-        if (live) setPhase(signedIn ? { name: 'signed-in', focusOnStart: false } : { name: 'signed-out', notice: null });
+      (session) => {
+        if (live) setPhase(session.signedIn ? signedIn(session, false) : { name: 'signed-out', notice: null });
       },
       (err: unknown) => {
         if (!live) return;
@@ -90,19 +96,29 @@ function AdminGate() {
         />
       );
     case 'signed-out':
-      return <SignInScreen notice={phase.notice} onSignedIn={() => setPhase({ name: 'signed-in', focusOnStart: true })} />;
+      return <SignInScreen notice={phase.notice} onSignedIn={(session) => setPhase(signedIn(session, true))} />;
     case 'signed-in':
-      return <AdminShell focusOnStart={phase.focusOnStart} onExpired={onExpired} onSignedOut={onSignedOut} />;
+      return (
+        <AdminShell
+          focusOnStart={phase.focusOnStart}
+          role={phase.role}
+          userName={phase.userName}
+          onExpired={onExpired}
+          onSignedOut={onSignedOut}
+        />
+      );
   }
 }
 
 interface AdminShellProps {
   focusOnStart: boolean;
+  role: AdminRole;
+  userName: string;
   onExpired: () => void;
   onSignedOut: () => void;
 }
 
-function AdminShell({ focusOnStart, onExpired, onSignedOut }: AdminShellProps) {
+function AdminShell({ focusOnStart, role, userName, onExpired, onSignedOut }: AdminShellProps) {
   const location = useLocation();
   const initialPath = useRef(location.pathname);
   const moved = useRef(focusOnStart);
@@ -157,8 +173,8 @@ function AdminShell({ focusOnStart, onExpired, onSignedOut }: AdminShellProps) {
   const shouldFocusHeading = useCallback(() => moved.current, []);
 
   const value = useMemo<AdminContextValue>(
-    () => ({ call, toPrint, setToPrint, refreshToPrint, signOut, shouldFocusHeading }),
-    [call, toPrint, refreshToPrint, signOut, shouldFocusHeading],
+    () => ({ call, toPrint, setToPrint, refreshToPrint, signOut, shouldFocusHeading, role, userName }),
+    [call, toPrint, refreshToPrint, signOut, shouldFocusHeading, role, userName],
   );
 
   return (
@@ -169,11 +185,29 @@ function AdminShell({ focusOnStart, onExpired, onSignedOut }: AdminShellProps) {
           <Route index element={<DashboardPage />} />
           <Route path="orders" element={<OrdersPage />} />
           <Route path="orders/:orderId" element={<OrderPage />} />
-          <Route path="settings" element={<SettingsPage />} />
+          <Route path="settings" element={role === 'owner' ? <SettingsPage /> : <OwnerOnly />} />
           <Route path="*" element={<AdminNotFound />} />
         </Route>
       </Routes>
     </AdminProvider>
+  );
+}
+
+/** Store settings (prices, payments, ordering on or off) belong to the owner. */
+function OwnerOnly() {
+  const heading = usePageHeading('Settings');
+  return (
+    <section className="adm-page" data-testid="owner-only">
+      <h1 ref={heading} tabIndex={-1} className="adm-page__title">
+        Settings
+      </h1>
+      <p>Store settings (prices, shipping, payments and turning ordering on or off) are changed by the owner.</p>
+      <p>
+        <Link to="/admin/orders" className="btn btn-primary">
+          Go to orders
+        </Link>
+      </p>
+    </section>
   );
 }
 

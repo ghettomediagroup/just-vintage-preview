@@ -5,6 +5,7 @@
  */
 import type {
   AdminOrder,
+  AdminSession,
   AdminOrderSummary,
   AdminStats,
   CheckoutRequest,
@@ -76,8 +77,8 @@ export const api = {
     request<{ order: PublicOrder; token: string }>('/api/orders/lookup', { method: 'POST', body: JSON.stringify({ orderId, email }) }),
 
   admin: {
-    session: () => request<{ signedIn: boolean }>('/api/admin/session'),
-    login: (password: string) => request<{ signedIn: true }>('/api/admin/login', { method: 'POST', body: JSON.stringify({ password }) }),
+    session: () => request<AdminSession>('/api/admin/session'),
+    login: (password: string) => request<AdminSession>('/api/admin/login', { method: 'POST', body: JSON.stringify({ password }) }),
     logout: () => request<{ signedIn: false }>('/api/admin/logout', { method: 'POST' }),
     stats: () => request<AdminStats>('/api/admin/stats'),
     orders: (params: { status?: OrderStatus | 'open' | 'all'; q?: string } = {}) => {

@@ -16,6 +16,9 @@ back collar. Payments and fulfillment are not connected yet; designs are saved i
 - **Store (full, with cart and orders):** https://just-vintage.ghettomediagroup.workers.dev
 - **Owner admin:** https://just-vintage.ghettomediagroup.workers.dev/admin (password in the owner's Keychain,
   "Just Vintage store admin password")
+- **Production sign-in** (the partner who prints and ships): same address, own password (Keychain item
+  `just-vintage-production-password`). Orders, print sheets, status, tracking and notes; no store
+  settings. Each order's history shows who made each change.
 - **GitHub Pages copy:** https://ghettomediagroup.github.io/just-vintage-preview/ (same site; its cart and
   order pages use the store server above)
 

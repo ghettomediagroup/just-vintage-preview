@@ -95,8 +95,14 @@ on the About page and in `research/portraits/`. Notes:
 The store is built and live in demo mode at https://just-vintage.ghettomediagroup.workers.dev, with
 the admin at /admin. Decisions needed before real sales:
 
-- **Prices are placeholders:** $34 per shirt, +$3 for 2XL, +$5 for 3XL, $6.95 flat shipping, free
-  over $100, no sales tax. Change them in the admin under Settings.
+- **Prices (set 2026-12-12 from the production partner's costs):** $38 per shirt, +$3 for 2XL, +$5 for
+  3XL, $6.95 flat shipping (until the partner quotes a flat fee), free over $100, no sales tax. The cost
+  breakdown is kept in `docs/private/business-notes.md`, which is not committed. Change prices in the
+  admin under Settings.
+- **Production sign-in (added 2026-12-13):** the partner who prints and ships has a separate admin
+  password. It sees every order, prints production sheets, marks orders printing and shipped, adds
+  tracking and notes. It cannot change prices, shipping, payment mode or pause ordering. Each order's
+  history shows who made each change.
 - **Sales tax:** depends on where the business is registered. Set the rate in Settings, or use
   Stripe Tax once Stripe is connected.
 - **Stripe:** the brand needs its own Stripe account. Then add the key as a server secret and pick

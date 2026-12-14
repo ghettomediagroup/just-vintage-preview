@@ -124,6 +124,21 @@ export interface OrderEvent {
   status?: OrderStatus;
   message: string;
   actor: 'customer' | 'admin' | 'system';
+  /** For admin events: who was signed in (the owner's or the production partner's name). */
+  actorName?: string;
+}
+
+/**
+ * Who is signed in to the admin. The owner can do everything; production (the partner who
+ * prints and ships) works orders but cannot change store settings.
+ */
+export type AdminRole = 'owner' | 'production';
+
+export interface AdminSession {
+  signedIn: boolean;
+  role?: AdminRole;
+  /** Display name for the signed-in person, e.g. "Dwayne" or "Mario". */
+  name?: string;
 }
 
 export interface Tracking {

@@ -12,7 +12,8 @@ import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 export const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '../..');
-export const PORT = 8787;
+/** Set JV_API_TEST_PORT to run beside another local server that already uses 8787. */
+export const PORT = Number(process.env.JV_API_TEST_PORT) || 8787;
 export const BASE = `http://127.0.0.1:${PORT}`;
 
 const CHILD_ENV = { ...process.env, WRANGLER_SEND_METRICS: 'false', CI: '1', NO_COLOR: '1', FORCE_COLOR: '0' };
@@ -152,7 +153,7 @@ export interface WorkerOptions {
 
 /** Starts `wrangler dev --local` on port 8787 with a temporary config built from wrangler.jsonc. */
 export async function startWorker(options: WorkerOptions): Promise<Worker> {
-  if (await portInUse(PORT)) throw new Error(`Port ${PORT} is already in use. Stop the other wrangler dev first.`);
+  if (await portInUse(PORT)) throw new Error(`Port ${PORT} is already in use. Stop the other server or set JV_API_TEST_PORT.`);
   const dir = mkdtempSync(join(tmpdir(), 'jv-api-'));
   const configDir = join(dir, 'config');
   const state = join(dir, 'state');

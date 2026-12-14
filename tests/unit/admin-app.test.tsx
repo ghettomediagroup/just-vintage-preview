@@ -77,6 +77,41 @@ describe('sign-in', () => {
     await waitFor(() => expect(heading).toHaveFocus());
   });
 
+  it('signs the production partner in without Settings, and shows who is signed in', async () => {
+    const user = userEvent.setup();
+    admin.session.mockResolvedValue({ signedIn: false });
+    admin.login.mockResolvedValueOnce({ signedIn: true, role: 'production', name: 'Print Partner' });
+    renderAdmin('/admin');
+    await user.type(await screen.findByLabelText('Password'), 'partner password');
+    await user.click(screen.getByRole('button', { name: 'Sign in' }));
+    await screen.findByRole('heading', { level: 1, name: 'Dashboard' });
+
+    expect(screen.getByTestId('signed-in-as')).toHaveTextContent('Print Partner');
+    expect(screen.getByTestId('signed-in-as')).toHaveTextContent('Production');
+    const nav = screen.getByRole('navigation', { name: 'Admin' });
+    expect(within(nav).getByRole('link', { name: /Orders/ })).toBeInTheDocument();
+    expect(within(nav).queryByRole('link', { name: /Settings/ })).not.toBeInTheDocument();
+    // The demo banner tells the partner not to print, without a Settings link.
+    const banner = await screen.findByTestId('demo-banner');
+    expect(banner).toHaveTextContent('Do not print demo orders.');
+    expect(within(banner).queryByRole('link')).not.toBeInTheDocument();
+  });
+
+  it('shows a plain owner-only page when production opens Settings directly', async () => {
+    admin.session.mockResolvedValue({ signedIn: true, role: 'production', name: 'Print Partner' });
+    renderAdmin('/admin/settings');
+    expect(await screen.findByTestId('owner-only')).toHaveTextContent('changed by the owner');
+    expect(admin.settings).not.toHaveBeenCalled();
+  });
+
+  it('the owner sees Settings and their own name', async () => {
+    admin.session.mockResolvedValue({ signedIn: true, role: 'owner', name: 'Owner Tester' });
+    renderAdmin('/admin');
+    await screen.findByRole('heading', { level: 1, name: 'Dashboard' });
+    expect(screen.getByTestId('signed-in-as')).toHaveTextContent('Owner Tester');
+    expect(within(screen.getByRole('navigation', { name: 'Admin' })).getByRole('link', { name: /Settings/ })).toBeInTheDocument();
+  });
+
   it('explains rate limits and a store server without a password set', () => {
     expect(signInError(new ApiError('Too many sign-in attempts. Please wait 15 minutes and try again.', 429))).toBe(
       'Too many sign-in attempts. Please wait 15 minutes and try again.',

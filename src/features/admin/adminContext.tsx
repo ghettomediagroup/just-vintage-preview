@@ -6,6 +6,7 @@
 import { createContext, useCallback, useContext, useEffect, useLayoutEffect, useRef, useState, type RefObject } from 'react';
 import { useLocation } from 'react-router';
 import { ApiError } from '../../lib/api';
+import type { AdminRole } from '../../types/commerce';
 import { adminTitle } from './format';
 
 /** Thrown in place of a 401 after the admin has returned to the sign-in screen. Callers ignore it. */
@@ -26,6 +27,10 @@ export interface AdminContextValue {
   signOut: () => Promise<void>;
   /** True once the owner has moved between admin pages (or just signed in), so a new page's heading takes focus. */
   shouldFocusHeading: () => boolean;
+  /** Owner: everything. Production: orders, printing and shipping, no store settings. */
+  role: AdminRole;
+  /** Display name of whoever is signed in. */
+  userName: string;
 }
 
 const AdminContext = createContext<AdminContextValue | null>(null);

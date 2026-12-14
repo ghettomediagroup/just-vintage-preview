@@ -83,6 +83,7 @@ interface EventRow {
   status: string | null;
   message: string;
   actor: OrderEvent['actor'];
+  actor_name: string | null;
 }
 
 export interface OrderBundle {
@@ -99,7 +100,7 @@ export async function loadBundle(env: Env, id: string): Promise<OrderBundle | nu
   const [orders, items, events] = await env.DB.batch([
     env.DB.prepare('SELECT * FROM orders WHERE id = ?').bind(id),
     env.DB.prepare('SELECT qty, unit_price_cents, snapshot_json FROM order_items WHERE order_id = ? ORDER BY position').bind(id),
-    env.DB.prepare('SELECT at, type, status, message, actor FROM order_events WHERE order_id = ? ORDER BY id').bind(id),
+    env.DB.prepare('SELECT at, type, status, message, actor, actor_name FROM order_events WHERE order_id = ? ORDER BY id').bind(id),
   ]);
   const order = (orders?.results as OrderRow[] | undefined)?.[0];
   if (!order) return null;
@@ -112,6 +113,7 @@ export async function loadBundle(env: Env, id: string): Promise<OrderBundle | nu
       ...(isOrderStatus(e.status) ? { status: e.status } : {}),
       message: e.message,
       actor: e.actor,
+      ...(e.actor_name ? { actorName: e.actor_name } : {}),
     })),
   };
 }
@@ -215,17 +217,20 @@ export interface NewEvent {
   status?: OrderStatus;
   message: string;
   actor: OrderEvent['actor'];
+  /** Who was signed in, for admin events. */
+  actorName?: string;
   at?: string;
 }
 
 export function eventStatement(env: Env, orderId: string, e: NewEvent): D1PreparedStatement {
-  return env.DB.prepare('INSERT INTO order_events (order_id, at, type, status, message, actor) VALUES (?, ?, ?, ?, ?, ?)').bind(
+  return env.DB.prepare('INSERT INTO order_events (order_id, at, type, status, message, actor, actor_name) VALUES (?, ?, ?, ?, ?, ?, ?)').bind(
     orderId,
     e.at ?? nowIso(),
     e.type,
     e.status ?? null,
     e.message.slice(0, 1000),
     e.actor,
+    e.actorName?.slice(0, 40) ?? null,
   );
 }
 
